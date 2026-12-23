@@ -1,0 +1,13 @@
+quantity,value
+fit rows,181038.0
+running rows (thickness now > 0),156370.0
+running rows with the formula defined,156370.0
+thickness: share within 0.1 um,0.970058195306005
+thickness: share within 1%,0.9976593975826565
+thickness: R2,0.9999625112514586
+weight per meter: share within 1% of throughput / haul-off setpoint,0.9847349235786915
+rows where (thickness = 0) differs from (m = 0),0.0
+line starts,700.0
+first row after a start: median thickness / setpoint,2.157196029776675
+first row after a start: median haul-off setpoint (m/min),6.0
+steady running: median haul-off setpoint (m/min),76.69999694824219

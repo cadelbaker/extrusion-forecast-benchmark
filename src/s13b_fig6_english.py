@@ -17,29 +17,29 @@ CM = 1 / 2.54
 TWO = 17 * CM
 MID = "0.45"
 
-# PLC tag (after removing the ST110_VAR prefix) -> English label.
-# Ex = extrusion layer/extruder, Dos = dosing unit, Soll = setpoint, Ist = actual, Trichter = hopper,
-# Vorwahl = preselection, Geblaese = blower, Auslastung = load, HeizungZone = heating zone, Regler Y = controller output,
-# IBC = internal bubble cooling (to be confirmed by the author), LM = weight per meter, SDicke = film thickness.
+# PLC tag (after removing the ST110_VAR prefix) -> English label, from the dataset's legend file.
+# Legend: extruders 1-3 are A-C; Dos[2], Dos[3] are components 1, 2; IBC[1] supply air, IBC[2] exhaust air,
+# IBC[3] air ring; station 113 is winder 1. PnSpeedHMI is not in the legend (read as primary nip speed, like PnTensVis);
+# USBRegelung is a position in mm whose abbreviation the legend does not expand.
 EN = {
-    "Ex_2_Dos_2_SollAnteil": "Extruder 2, dosing unit 2: share setpoint",
-    "Trichter_10_Vorwahl": "Hopper 10: preselection",
-    "Geblaese_1_Auslastung": "Blower 1: load",
-    "ST113_VARPnSpeedHMI": "Station 113: speed (HMI)",
-    "Trichter_2_Vorwahl": "Hopper 2: preselection",
-    "ST113_VARCntStart": "Station 113: start counter",
-    "Ex_2_SollLM": "Extruder 2: weight-per-meter setpoint",
-    "Trichter_3_Vorwahl": "Hopper 3: preselection",
-    "IBC_2_Soll_n_Visu": "IBC blower 2: speed setpoint",
-    "Extr_3_HeizungZone_7_ActEffectPower": "Extruder 3, heating zone 7: power",
+    "Ex_2_Dos_2_SollAnteil": "Extruder B, component 1: share setpoint",
+    "Trichter_10_Vorwahl": "Hopper B3: preselection",
+    "Geblaese_1_Auslastung": "Pellet blower 1 (extruder A): load",
+    "ST113_VARPnSpeedHMI": "Winder 1: primary nip speed",
+    "Trichter_2_Vorwahl": "Hopper A2: preselection",
+    "ST113_VARCntStart": "Winder 1: meter counter start",
+    "Ex_2_SollLM": "Extruder B: weight-per-meter setpoint",
+    "Trichter_3_Vorwahl": "Hopper A3: preselection",
+    "IBC_2_Soll_n_Visu": "Exhaust-air blower: setpoint",
+    "Extr_3_HeizungZone_7_ActEffectPower": "Extruder C, heating zone 7: power",
     "Ex_0_SDickeSoll": "Film thickness setpoint",
     "st_y_now": "Film thickness now",
-    "Ex_2_Dos_3_IstDurchsatz": "Extruder 2, dosing unit 3: actual throughput",
-    "USBRegelungIstwert": "USB control: actual value",
-    "Extr_2_HeizungZone_2_Regler_Y": "Extruder 2, heating zone 2: controller output",
+    "Ex_2_Dos_3_IstDurchsatz": "Extruder B, component 2: actual throughput",
+    "USBRegelungIstwert": "USB position: actual value (mm)",
+    "Extr_2_HeizungZone_2_Regler_Y": "Extruder B, heating zone 2: controller output",
     "st_y_minus_sp": "Thickness now minus setpoint",
-    "IBC_1_Ist_n_Calc": "IBC blower 1: actual speed",
-    "IBC_3_Ist_n_Calc": "IBC blower 3: actual speed",
+    "IBC_1_Ist_n_Calc": "Supply-air blower: actual",
+    "IBC_3_Ist_n_Calc": "Air-ring blower: actual",
 }
 
 

@@ -33,6 +33,7 @@ from s4_factorial import DEFAULT, STATE, state_features
 warnings.filterwarnings("ignore", category=UserWarning)
 RATIOS = [0.10, 0.05, 0.20]
 THR = 0.5
+STEP_SECONDS = 130        # logging interval
 LOOKBACK_MIN = 60
 SHAP_ROWS = 3000
 SHAP_TAUS = (0.025, 0.5, 0.975)
@@ -61,7 +62,7 @@ def part_a(D, out):
     lag = float(np.median(me["lag_minutes"])) if "lag_minutes" in me else 10.0
     m = V.scored_mask(me) & (me["regime_now"].to_numpy() != "off") & (sp > 0)
     idx = np.flatnonzero(m)
-    hours = len(idx) * float(np.median(np.diff(tmin[idx]))) / 60
+    hours = len(idx) * STEP_SECONDS / 3600      # timestamps are cut to the minute, so their median step (2 min) is too short
     rng = np.random.default_rng(V.BOOT_SEED)
     rows = []
     for r in RATIOS:
@@ -158,6 +159,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", type=int, default=None, metavar="FOLD")
     ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--alerts-only", action="store_true", help="recompute alerts.csv from the stored forecasts; no refit")
     args = ap.parse_args()
     dry = args.dry_run is not None
     k = args.dry_run if dry else V.FINAL_FOLD
@@ -168,6 +170,9 @@ def main():
     d = joblib.load(src)
     D = {"y": d["y"], "meta": d["meta"], "forecasts": d["finalists"]}
     A = part_a(D, out)
+    if args.alerts_only:
+        print(A[A.r == 0.10].round(3).to_string())
+        return
     S, gate = part_b(k, not dry, D, out, args.quick)
     V.save_run_config(out, "s12_ops.py", {"fold": k, "dry_run": dry, "ratios": RATIOS, "threshold": THR,
                                           "lookback_min": LOOKBACK_MIN, "shap_rows_per_regime": SHAP_ROWS,

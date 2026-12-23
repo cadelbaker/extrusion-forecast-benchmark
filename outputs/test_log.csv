@@ -5,3 +5,4 @@ utc,model,script,selected_on,post_hoc,note
 2026-12-18T21:42:04+00:00,model|qrf,s11_test.py,rolling folds 1-5; frozen in outputs\stage10\finalists.json (2026-12-18T15:00:53-06:00 24d179e),False,best_single
 2026-12-18T21:42:04+00:00,model|ngb_g1,s11_test.py,rolling folds 1-5; frozen in outputs\stage10\finalists.json (2026-12-18T15:00:53-06:00 24d179e),False,ngb_alone
 2026-12-18T21:42:04+00:00,model|lgb_g0,s11_test.py,rolling folds 1-5; frozen in outputs\stage10\finalists.json (2026-12-18T15:00:53-06:00 24d179e),False,lgb_alone
+2026-12-23T20:51:43+00:00,six stored finalists,s16_alerts_groups.py,none; stored stage-11 forecasts,True,"stricter alerts and regrouped scores; no new forecast"

@@ -1,8 +1,8 @@
 # extrusion-forecast-benchmark
 
-Code and results for the journal study **"Benchmarking probabilistic film-thickness forecasts on an industrial extrusion line"** (manuscript in preparation for MDPI *Processes*).
+Code and results for the journal study **"Regime-Change Prediction in Probabilistic Film-Thickness Forecasting: A Benchmark Against a No-Model Baseline on an Industrial Blown-Film Line"** (manuscript in preparation for MDPI *Processes*).
 
-The study compares probabilistic 10-minute-ahead forecasts of overall film thickness on a three-layer extrusion line: seven learned models (LightGBM, NGBoost, quantile regression forest, XGBoost, CatBoost quantile and Gaussian, and their ensembles), regime-wise conformal corrections, and floor mixtures that switch to a learned model when a regime change is predicted, all against a no-model floor. Every choice is made on five rolling-origin folds; the finalists were frozen and committed before a single scoring of the held-out test month.
+The study compares probabilistic 10-minute-ahead forecasts of the PLC-calculated average film thickness on a three-layer blown-film line: six learned models (LightGBM, NGBoost, quantile regression forest, XGBoost, CatBoost quantile and Gaussian, and their ensembles), regime-wise conformal corrections, and floor mixtures that switch to a learned model when a regime change is predicted, all against a no-model floor. Every choice is made on five rolling-origin folds; the finalists were frozen and committed before they were scored on the held-out test month (which earlier coursework had also used; see `PROVENANCE.md`).
 
 ## Data
 
@@ -40,6 +40,9 @@ Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most s
 | 11 | `s11_test.py` | **Single** test run of the frozen finalists, H1/H2 with Holm correction |
 | 12 | `s12_ops.py` | Out-of-tolerance alerts and SHAP |
 | 13 | `s13_figures.py`, `s13b_fig6_english.py` | Paper figures and tables |
+| 14 | `s14_target_formula.py` | Checks that a material balance reproduces the reported thickness (training rows only) |
+| 15 | `s15_classifier_floor.py`, `s15b_breakdown.py` | Post hoc, folds 1-5 only: mixtures driven by the change classifier with no learned thickness model |
+| 16 | `s16_alerts_groups.py` | Post hoc: alerts without stops, starts and setpoint changes; results by groups known at the forecast time (stored test forecasts, no new test forecast) |
 
 ## Test-set rule
 
@@ -49,7 +52,12 @@ The original freeze and test-run commits, and the earlier use of this month in a
 
 ## Results
 
-`outputs\stage1` to `outputs\stage13` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
+`outputs\stage1` to `outputs\stage16` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
+
+## Corrections after the test run
+
+- 2026-12-23: false alarms per hour in `outputs\stage12\alerts.csv` were 8.3% too high, because the hours were counted at 2 min per row instead of 130 s. `s12_ops.py --alerts-only` recomputed them from the stored forecasts; nothing was refitted or rescored, and all other alert columns are unchanged.
+- 2026-12-23: Figure 6 labels now follow the dataset's legend file.
 
 ## License
 
