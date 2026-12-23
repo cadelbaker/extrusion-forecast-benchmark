@@ -1,0 +1,12 @@
+% Pre-registered tests on the test set
+\begin{tabular}{lllrrrrrrr}
+\toprule
+hypothesis & a & b & a\_mean & b\_mean & diff & ci\_lo & ci\_hi & dm\_p & holm\_p \\
+\midrule
+H1 & Floor + QRF & Floor (no model) & 2.614 & 2.784 & -0.171 & -0.273 & -0.061 & 0.000 & 0.000 \\
+H2 & Floor + QRF & Floor + top-3 ensemble & 2.614 & 2.622 & -0.008 & -0.057 & 0.061 & 0.622 & 0.622 \\
+H2 & Floor + QRF & QRF alone & 2.614 & 2.991 & -0.377 & -0.710 & -0.176 & 0.000 & 0.000 \\
+H2 & Floor + QRF & NGBoost alone & 2.614 & 2.986 & -0.372 & -0.468 & -0.282 & 0.000 & 0.000 \\
+H2 & Floor + QRF & LightGBM alone & 2.614 & 2.823 & -0.209 & -0.296 & -0.129 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}

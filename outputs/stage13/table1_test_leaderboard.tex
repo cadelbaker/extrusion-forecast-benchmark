@@ -1,0 +1,16 @@
+% Test set, all scored rows
+\begin{tabular}{lrrrrrrrr}
+\toprule
+model & n & CRPS & mae & cov50 & cov80 & cov95 & width95 & winkler95 \\
+\midrule
+Floor + QRF & 22629 & 2.614 & 3.077 & 0.627 & 0.904 & 0.975 & 29.172 & 53.838 \\
+Floor + top-3 ensemble & 22629 & 2.622 & 3.055 & 0.667 & 0.902 & 0.971 & 29.473 & 56.133 \\
+Floor (no model) & 22629 & 2.784 & 3.105 & 0.594 & 0.875 & 0.963 & 20.185 & 61.794 \\
+frozen (class paper): LightGBM quantile & 22629 & 2.794 & 3.288 & 0.731 & 0.936 & 0.975 & 27.486 & 53.387 \\
+LightGBM alone & 22629 & 2.823 & 3.343 & 0.713 & 0.912 & 0.974 & 25.428 & 52.835 \\
+frozen (class paper): NGBoost (frozen, 5 seeds) & 22629 & 2.915 & 3.296 & 0.914 & 0.951 & 0.964 & 14.236 & 66.835 \\
+NGBoost alone & 22629 & 2.986 & 3.366 & 0.905 & 0.949 & 0.963 & 14.487 & 68.300 \\
+QRF alone & 22629 & 2.991 & 3.629 & 0.637 & 0.917 & 0.985 & 52.567 & 66.943 \\
+frozen (class paper): Persistence + empirical quantiles & 22629 & 3.495 & 4.091 & 0.575 & 0.835 & 0.958 & 23.373 & 68.794 \\
+\bottomrule
+\end{tabular}

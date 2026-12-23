@@ -1,0 +1,63 @@
+{
+  "frozen_utc": "2026-12-18T21:00:52+00:00",
+  "code_commit_at_freeze": "55f703e8b3076925c7268d5f03d92eb6e980d74c",
+  "source": "outputs\\stage9\\candidates.csv",
+  "rule": "before any stage-9 result was seen:\n  primary          the forecast with the lowest mean eval CRPS over folds 1-5 among all stage-9 candidates\n  floor            the stage-2 hybrid floor (no learned model): the reference every claim is made against\n  ngb_alone        NGBoost alone (model|ngb_g1): the model of the class paper\n  lgb_alone        LightGBM alone (model|lgb_g0): the frozen comparison model's design\n  best_single      the best single learned model used alone (family \"model\")\n  best_mixture     the best floor mixture of a single model (family \"mix\")\n  best_ensemble    the best forecast that uses an ensemble (vinc_*)\nDuplicates collapse to one entry that keeps every role.",
+  "finalists": {
+    "mix|qrf": [
+      "primary",
+      "best_mixture"
+    ],
+    "mix|vinc_top3": [
+      "best_ensemble"
+    ],
+    "floor": [
+      "floor"
+    ],
+    "model|qrf": [
+      "best_single"
+    ],
+    "model|ngb_g1": [
+      "ngb_alone"
+    ],
+    "model|lgb_g0": [
+      "lgb_alone"
+    ]
+  },
+  "primary": "mix|qrf",
+  "hypotheses": {
+    "H1": [
+      "mix|qrf",
+      "floor"
+    ],
+    "H2": [
+      [
+        "mix|qrf",
+        "mix|vinc_top3"
+      ],
+      [
+        "mix|qrf",
+        "model|qrf"
+      ],
+      [
+        "mix|qrf",
+        "model|ngb_g1"
+      ],
+      [
+        "mix|qrf",
+        "model|lgb_g0"
+      ]
+    ]
+  },
+  "metric": "crps_grid, all scored rows",
+  "test": "Diebold-Mariano (Newey-West), Holm over H1 + H2",
+  "intervals": "95% percentile block bootstrap, 200-row blocks, 1,000 resamples, seed 42",
+  "rolling_mean_crps": {
+    "mix|qrf": 2.1557,
+    "mix|vinc_top3": 2.1884,
+    "floor": 2.2993,
+    "model|qrf": 2.4057,
+    "model|ngb_g1": 2.4929,
+    "model|lgb_g0": 2.5618
+  }
+}

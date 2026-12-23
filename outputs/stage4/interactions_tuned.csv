@@ -1,0 +1,25 @@
+interaction,group,n,diff_of_diffs,ci_lo,ci_hi
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",all,40723,0.047473545671031056,-0.026789506439786812,0.1258826083950446
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",running,35866,0.19959204345957224,0.13515689841331938,0.27262784774635584
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",changing,2352,0.4214318195636224,0.03012308097566866,0.8069716894978668
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",unchanged,38371,0.02455129031684755,-0.05421682728898824,0.10813301885626429
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",now:steady,32385,0.12700255525919205,0.06426733763656206,0.20332732473505163
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",now:recipe_change,1143,-0.20950461794933642,-0.38587776424805764,-0.028738097738862642
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",now:startup,2340,-0.12623340865384708,-0.25407740374085047,-0.005608017568031742
+"(learner: ngb minus lgb) at gate = 1, minus the same at gate = 0",now:off,4855,-0.33879765131646605,-0.7088263259008749,0.03935723642454741
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",all,40723,-0.025261987009406472,-0.05560643173526365,0.007866026019375756
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",running,35866,-0.05023382829786614,-0.06673804582847079,-0.03624851403545469
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",changing,2352,-0.5407784864977504,-0.7260445363505584,-0.36356950779069114
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",unchanged,38371,0.006337262600887373,-0.02688329425255695,0.041286296002381984
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",now:steady,32385,-0.027209250772548158,-0.041135907929359394,-0.014519083066004032
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",now:recipe_change,1143,-0.09068355929522981,-0.18218521002047403,-0.016094044276791578
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",now:startup,2340,-0.005469054799743823,-0.06075774263860549,0.05058975776862422
+"(learner: ngb minus lgb) at tuning = tuned, minus the same at tuning = default",now:off,4855,-0.006410589950409764,-0.25697434851330136,0.2359308206670065
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",all,40723,-0.02113786237225214,-0.05535152904535788,0.016944438053057245
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",running,35866,-0.014871574611411947,-0.03421131110852741,0.005777107433645821
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",changing,2352,1.0072613190372597,0.8312067533910099,1.2177524228619192
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",unchanged,38371,-0.08417491834356307,-0.12118111663882478,-0.04155360383329912
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",now:steady,32385,-0.04528649124176573,-0.06706604374571067,-0.026639321588064573
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",now:recipe_change,1143,0.06138020439907321,-0.011221346805207642,0.14718321385939237
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",now:startup,2340,-0.01823556381713213,-0.06245179488446238,0.02726666987072119
+"(gate: 1 minus 0) at tuning = tuned, minus the same at tuning = default",now:off,4855,0.11911833062478017,-0.14533321587388565,0.4172522470470353

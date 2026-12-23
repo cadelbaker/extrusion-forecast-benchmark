@@ -1,0 +1,181 @@
+model,fold,part,group,n,bin_lo,bin_hi,density
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.0,0.1,0.21079146228291132
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.1,0.2,0.05877413937867338
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.2,0.30000000000000004,0.14450483892350524
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.30000000000000004,0.4,0.30182509169649563
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.4,0.5,3.623668743647532
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.5,0.6000000000000001,4.462415484555216
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.6000000000000001,0.7000000000000001,0.437049803349684
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.7000000000000001,0.8,0.3332007600866145
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.8,0.9,0.15113350125944583
+"NGBoost (frozen, 5 seeds)",0,eval,all,22629,0.9,1.0,0.27663617481992137
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.0,0.1,0.05
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.1,0.2,0.039285714285714285
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.2,0.30000000000000004,0.058673469387755105
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.30000000000000004,0.4,0.2576530612244898
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.4,0.5,3.5341836734693874
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.5,0.6000000000000001,4.849489795918368
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.6000000000000001,0.7000000000000001,0.43163265306122445
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.7000000000000001,0.8,0.28520408163265304
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.8,0.9,0.17448979591836736
+"NGBoost (frozen, 5 seeds)",0,eval,running,19600,0.9,1.0,0.3193877551020408
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.0,0.1,0.17367722578039352
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.1,0.2,0.024234031504240958
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.2,0.30000000000000004,0.038082049506664356
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.30000000000000004,0.4,0.18060123478160522
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.4,0.5,3.7568518839074487
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.5,0.6000000000000001,5.188390744907968
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.6000000000000001,0.7000000000000001,0.37562748831573484
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.7000000000000001,0.8,0.13155617102302233
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.8,0.9,0.05885407651029947
+"NGBoost (frozen, 5 seeds)",0,eval,now:steady,17331,0.9,1.0,0.0721250937626219
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.0,0.1,0.9904534606205251
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.1,0.2,0.09546539379474941
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.2,0.30000000000000004,0.13126491646778043
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.30000000000000004,0.4,1.062052505966587
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.4,0.5,1.6945107398568018
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.5,0.6000000000000001,1.6587112171837708
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.6000000000000001,0.7000000000000001,1.0501193317422435
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.7000000000000001,0.8,1.7183770883054892
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.8,0.9,0.9427207637231504
+"NGBoost (frozen, 5 seeds)",0,eval,now:recipe_change,838,0.9,1.0,0.6563245823389021
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.0,0.1,0.573025856044724
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.1,0.2,0.2655485674353599
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.2,0.30000000000000004,0.33542976939203356
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.30000000000000004,0.4,0.7127882599580713
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.4,0.5,1.8937805730258561
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.5,0.6000000000000001,2.606568832983927
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.6000000000000001,0.7000000000000001,0.7337526205450734
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.7000000000000001,0.8,1.2508735150244585
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.8,0.9,1.0062893081761006
+"NGBoost (frozen, 5 seeds)",0,eval,now:startup,1431,0.9,1.0,0.6219426974143956
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.0,0.1,0.036315615714757346
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.1,0.2,0.14856388246946187
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.2,0.30000000000000004,0.6668867613073621
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.30000000000000004,0.4,0.590954110267415
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.4,0.5,4.212611422911852
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.5,0.6000000000000001,1.9610432485968967
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.6000000000000001,0.7000000000000001,0.4787058435127105
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.7000000000000001,0.8,0.6701881809177946
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.8,0.9,0.05612413337735226
+"NGBoost (frozen, 5 seeds)",0,eval,now:off,3029,0.9,1.0,1.1786068009243975
+LightGBM quantile,0,eval,all,22629,0.0,0.1,0.31950152459233727
+LightGBM quantile,0,eval,all,22629,0.1,0.2,0.6191170621768527
+LightGBM quantile,0,eval,all,22629,0.2,0.30000000000000004,0.5143841972689911
+LightGBM quantile,0,eval,all,22629,0.30000000000000004,0.4,0.7516903088956649
+LightGBM quantile,0,eval,all,22629,0.4,0.5,1.8988908038357861
+LightGBM quantile,0,eval,all,22629,0.5,0.6000000000000001,3.2590923151707987
+LightGBM quantile,0,eval,all,22629,0.6000000000000001,0.7000000000000001,0.7463873790269124
+LightGBM quantile,0,eval,all,22629,0.7000000000000001,0.8,0.7490388439612885
+LightGBM quantile,0,eval,all,22629,0.8,0.9,0.8228379513014273
+LightGBM quantile,0,eval,all,22629,0.9,1.0,0.3190596137699412
+LightGBM quantile,0,eval,running,19600,0.0,0.1,0.0836734693877551
+LightGBM quantile,0,eval,running,19600,0.1,0.2,0.5887755102040816
+LightGBM quantile,0,eval,running,19600,0.2,0.30000000000000004,0.3336734693877551
+LightGBM quantile,0,eval,running,19600,0.30000000000000004,0.4,0.6188775510204082
+LightGBM quantile,0,eval,running,19600,0.4,0.5,1.9198979591836736
+LightGBM quantile,0,eval,running,19600,0.5,0.6000000000000001,3.461224489795918
+LightGBM quantile,0,eval,running,19600,0.6000000000000001,0.7000000000000001,0.8219387755102041
+LightGBM quantile,0,eval,running,19600,0.7000000000000001,0.8,0.8586734693877551
+LightGBM quantile,0,eval,running,19600,0.8,0.9,0.9448979591836735
+LightGBM quantile,0,eval,running,19600,0.9,1.0,0.3683673469387755
+LightGBM quantile,0,eval,now:steady,17331,0.0,0.1,0.1956032542842306
+LightGBM quantile,0,eval,now:steady,17331,0.1,0.2,0.5948877733541054
+LightGBM quantile,0,eval,now:steady,17331,0.2,0.30000000000000004,0.3190814148058393
+LightGBM quantile,0,eval,now:steady,17331,0.30000000000000004,0.4,0.5862327621025908
+LightGBM quantile,0,eval,now:steady,17331,0.4,0.5,1.9641105533437195
+LightGBM quantile,0,eval,now:steady,17331,0.5,0.6000000000000001,3.6801107841440195
+LightGBM quantile,0,eval,now:steady,17331,0.6000000000000001,0.7000000000000001,0.7916450291385378
+LightGBM quantile,0,eval,now:steady,17331,0.7000000000000001,0.8,0.7841440193872252
+LightGBM quantile,0,eval,now:steady,17331,0.8,0.9,0.8631931221510587
+LightGBM quantile,0,eval,now:steady,17331,0.9,1.0,0.22099128728867348
+LightGBM quantile,0,eval,now:recipe_change,838,0.0,0.1,1.0859188544152745
+LightGBM quantile,0,eval,now:recipe_change,838,0.1,0.2,0.6443914081145585
+LightGBM quantile,0,eval,now:recipe_change,838,0.2,0.30000000000000004,0.38186157517899766
+LightGBM quantile,0,eval,now:recipe_change,838,0.30000000000000004,0.4,0.7517899761336516
+LightGBM quantile,0,eval,now:recipe_change,838,0.4,0.5,1.6467780429594272
+LightGBM quantile,0,eval,now:recipe_change,838,0.5,0.6000000000000001,1.8257756563245822
+LightGBM quantile,0,eval,now:recipe_change,838,0.6000000000000001,0.7000000000000001,0.9069212410501193
+LightGBM quantile,0,eval,now:recipe_change,838,0.7000000000000001,0.8,1.3484486873508352
+LightGBM quantile,0,eval,now:recipe_change,838,0.8,0.9,0.9069212410501193
+LightGBM quantile,0,eval,now:recipe_change,838,0.9,1.0,0.5011933174224343
+LightGBM quantile,0,eval,now:startup,1431,0.0,0.1,0.5520614954577219
+LightGBM quantile,0,eval,now:startup,1431,0.1,0.2,0.7896575821104123
+LightGBM quantile,0,eval,now:startup,1431,0.2,0.30000000000000004,0.48218029350104824
+LightGBM quantile,0,eval,now:startup,1431,0.30000000000000004,0.4,0.9364081062194269
+LightGBM quantile,0,eval,now:startup,1431,0.4,0.5,1.530398322851153
+LightGBM quantile,0,eval,now:startup,1431,0.5,0.6000000000000001,1.7470300489168413
+LightGBM quantile,0,eval,now:startup,1431,0.6000000000000001,0.7000000000000001,1.0412299091544375
+LightGBM quantile,0,eval,now:startup,1431,0.7000000000000001,0.8,1.1530398322851152
+LightGBM quantile,0,eval,now:startup,1431,0.8,0.9,1.1809923130677848
+LightGBM quantile,0,eval,now:startup,1431,0.9,1.0,0.5870020964360587
+LightGBM quantile,0,eval,now:off,3029,0.0,0.1,0.706503796632552
+LightGBM quantile,0,eval,now:off,3029,0.1,0.2,0.6701881809177946
+LightGBM quantile,0,eval,now:off,3029,0.2,0.30000000000000004,1.6837240013205679
+LightGBM quantile,0,eval,now:off,3029,0.30000000000000004,0.4,1.6110927698910533
+LightGBM quantile,0,eval,now:off,3029,0.4,0.5,1.7695609111918125
+LightGBM quantile,0,eval,now:off,3029,0.5,0.6000000000000001,1.9610432485968967
+LightGBM quantile,0,eval,now:off,3029,0.6000000000000001,0.7000000000000001,0.3037306041597887
+LightGBM quantile,0,eval,now:off,3029,0.7000000000000001,0.8,0.1914823374050842
+LightGBM quantile,0,eval,now:off,3029,0.8,0.9,0.3994717728623308
+LightGBM quantile,0,eval,now:off,3029,0.9,1.0,0.7032023770221195
+Persistence + empirical quantiles,0,eval,all,22629,0.0,0.1,0.8056034292279818
+Persistence + empirical quantiles,0,eval,all,22629,0.1,0.2,0.08705643201201997
+Persistence + empirical quantiles,0,eval,all,22629,0.2,0.30000000000000004,1.3946705554819039
+Persistence + empirical quantiles,0,eval,all,22629,0.30000000000000004,0.4,0.07114764240576252
+Persistence + empirical quantiles,0,eval,all,22629,0.4,0.5,0.12285120862609925
+Persistence + empirical quantiles,0,eval,all,22629,0.5,0.6000000000000001,0.07600866145211896
+Persistence + empirical quantiles,0,eval,all,22629,0.6000000000000001,0.7000000000000001,0.09501082681514869
+Persistence + empirical quantiles,0,eval,all,22629,0.7000000000000001,0.8,3.817667594679394
+Persistence + empirical quantiles,0,eval,all,22629,0.8,0.9,1.4773078792699634
+Persistence + empirical quantiles,0,eval,all,22629,0.9,1.0,2.052675770029608
+Persistence + empirical quantiles,0,eval,running,19600,0.0,0.1,0.7535714285714286
+Persistence + empirical quantiles,0,eval,running,19600,0.1,0.2,0.08877551020408164
+Persistence + empirical quantiles,0,eval,running,19600,0.2,0.30000000000000004,1.6
+Persistence + empirical quantiles,0,eval,running,19600,0.30000000000000004,0.4,0.08214285714285714
+Persistence + empirical quantiles,0,eval,running,19600,0.4,0.5,0.14183673469387756
+Persistence + empirical quantiles,0,eval,running,19600,0.5,0.6000000000000001,0.08775510204081632
+Persistence + empirical quantiles,0,eval,running,19600,0.6000000000000001,0.7000000000000001,0.1096938775510204
+Persistence + empirical quantiles,0,eval,running,19600,0.7000000000000001,0.8,4.407653061224489
+Persistence + empirical quantiles,0,eval,running,19600,0.8,0.9,0.35867346938775513
+Persistence + empirical quantiles,0,eval,running,19600,0.9,1.0,2.3698979591836737
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.0,0.1,0.9255092031619641
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.1,0.2,0.0
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.2,0.30000000000000004,1.693497201546362
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.30000000000000004,0.4,0.0
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.4,0.5,0.0
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.5,0.6000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.6000000000000001,0.7000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.7000000000000001,0.8,4.861808320350817
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.8,0.9,0.17310022503029254
+Persistence + empirical quantiles,0,eval,now:steady,17331,0.9,1.0,2.346085049910565
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.0,0.1,1.062052505966587
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.1,0.2,0.7159904534606205
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.2,0.30000000000000004,1.0143198090692125
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.30000000000000004,0.4,0.0
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.4,0.5,1.5393794749403342
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.5,0.6000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.6000000000000001,0.7000000000000001,2.5656324582338903
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.7000000000000001,0.8,0.07159904534606205
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.8,0.9,1.909307875894988
+Persistence + empirical quantiles,0,eval,now:recipe_change,838,0.9,1.0,1.1217183770883055
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.0,0.1,0.9084556254367575
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.1,0.2,0.957372466806429
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.2,0.30000000000000004,0.9503843466107618
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.30000000000000004,0.4,1.1250873515024458
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.4,0.5,1.0412299091544375
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.5,0.6000000000000001,1.2019566736547869
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.6000000000000001,0.7000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.7000000000000001,0.8,1.4465408805031446
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.8,0.9,1.2438853948287911
+Persistence + empirical quantiles,0,eval,now:startup,1431,0.9,1.0,1.1250873515024458
+Persistence + empirical quantiles,0,eval,now:off,3029,0.0,0.1,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.1,0.2,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.2,0.30000000000000004,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.30000000000000004,0.4,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.4,0.5,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.5,0.6000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.6000000000000001,0.7000000000000001,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.7000000000000001,0.8,0.0
+Persistence + empirical quantiles,0,eval,now:off,3029,0.8,0.9,8.930340046219875
+Persistence + empirical quantiles,0,eval,now:off,3029,0.9,1.0,1.0696599537801255

@@ -1,0 +1,3 @@
+fold,cell,max_abs_diff_cal,max_abs_diff_eval,eval_crps_stage4,eval_crps_refit,same_iterations,verdict
+1,lgb__gate1__all+state,0.0,0.0,2.3746536264304514,2.3746536264304514,True,identical
+1,ngb__gate1__top100,238.35079956054688,506.5658264160156,2.2589150502064776,2.263128010391429,False,different

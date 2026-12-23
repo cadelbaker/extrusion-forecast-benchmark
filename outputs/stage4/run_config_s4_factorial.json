@@ -1,0 +1,159 @@
+{
+  "script": "s4_factorial.py",
+  "utc": "2026-11-12T20:08:31+00:00",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "seed": 42,
+  "taus": [
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+  ],
+  "levels": [
+    0.5,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "bootstrap": {
+    "block_rows": 200,
+    "n_boot": 1000,
+    "seed": 42,
+    "blocks": "fixed, non-overlapping, time order",
+    "interval": "percentile"
+  },
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "ngboost": "0.5.11",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "extra": {
+    "default": {
+      "lgb": {
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 50,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 0.0
+      },
+      "ngb": {
+        "learning_rate": 0.04,
+        "depth": 3,
+        "leaf": 100,
+        "col_sample": 0.8,
+        "minibatch_frac": 0.8
+      }
+    },
+    "space": {
+      "lgb": {
+        "learning_rate": [
+          0.03,
+          0.05,
+          0.1
+        ],
+        "num_leaves": [
+          15,
+          31,
+          63
+        ],
+        "min_child_samples": [
+          20,
+          50,
+          200
+        ],
+        "colsample_bytree": [
+          0.3,
+          0.5,
+          0.8
+        ],
+        "reg_lambda": [
+          0.0,
+          5.0,
+          20.0
+        ]
+      },
+      "ngb": {
+        "learning_rate": [
+          0.02,
+          0.04,
+          0.08
+        ],
+        "depth": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "leaf": [
+          50,
+          100,
+          200
+        ],
+        "col_sample": [
+          0.5,
+          0.8,
+          1.0
+        ],
+        "minibatch_frac": [
+          0.5,
+          0.8,
+          1.0
+        ]
+      }
+    },
+    "trials": 6,
+    "tune_rows": 20000,
+    "lgb_tree_cap": {
+      "default": 600,
+      "tuned": 2000
+    },
+    "folds": [
+      3,
+      5
+    ],
+    "features": [
+      "top100",
+      "all+state"
+    ],
+    "learners": [
+      "lgb",
+      "ngb"
+    ],
+    "tunes": [
+      "tuned"
+    ],
+    "proxy_levels": [
+      0.025,
+      0.25,
+      0.5,
+      0.75,
+      0.975
+    ],
+    "quick": false,
+    "early_stopping": "last 10% of the fit rows of each gate, 20-row gap"
+  }
+}

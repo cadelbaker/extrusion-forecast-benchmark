@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/
+artifacts/
+artifacts_v2/
+logs/
+*.zip
+outputs/*_quick/
+*.joblib

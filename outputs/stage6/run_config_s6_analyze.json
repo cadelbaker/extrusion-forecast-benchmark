@@ -1,0 +1,91 @@
+{
+  "script": "s6_analyze.py",
+  "utc": "2026-11-17T00:25:41+00:00",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "seed": 42,
+  "taus": [
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+  ],
+  "levels": [
+    0.5,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "bootstrap": {
+    "block_rows": 200,
+    "n_boot": 1000,
+    "seed": 42,
+    "blocks": "fixed, non-overlapping, time order",
+    "interval": "percentile"
+  },
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "ngboost": "0.5.11",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "extra": {
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "cells": [
+      "lgb__gate0__all+state",
+      "lgb__gate1__all+state",
+      "ngb__gate1__top100"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "w_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "gap_rows": 20,
+    "selection": "weights on first half of cal, candidate scored on second half, then weights on all cal",
+    "change_probability": "stage-5 full classifier, seed 42 (not varied)"
+  }
+}

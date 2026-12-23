@@ -1,0 +1,36 @@
+check,ok,detail
+fold 1: last fit target precedes first cal row,True,63 min
+fold 1: last cal target precedes first eval row,True,31 min
+fold 1: eval ends before the test set starts,True,2018-12-30 07:05:00
+fold 2: last fit target precedes first cal row,True,31 min
+fold 2: last cal target precedes first eval row,True,13864 min
+fold 2: eval ends before the test set starts,True,2019-02-10 02:17:00
+fold 3: last fit target precedes first cal row,True,13864 min
+fold 3: last cal target precedes first eval row,True,31 min
+fold 3: eval ends before the test set starts,True,2019-03-16 20:43:00
+fold 4: last fit target precedes first cal row,True,31 min
+fold 4: last cal target precedes first eval row,True,31 min
+fold 4: eval ends before the test set starts,True,2019-04-16 13:57:00
+fold 5: last fit target precedes first cal row,True,31 min
+fold 5: last cal target precedes first eval row,True,31 min
+fold 5: eval ends before the test set starts,True,2019-05-22 04:23:00
+fold 0 fit: same rows as frozen train,True,181038 vs 181038
+fold 0 fit: targets identical,True,
+fold 0 fit: regime_now identical,True,
+fold 0 fit: regime_target identical,True,
+fold 0 fit: feature matrix identical,True,344 features
+fold 0 cal: same rows as frozen val,True,22614 vs 22614
+fold 0 cal: targets identical,True,
+fold 0 cal: regime_now identical,True,
+fold 0 cal: regime_target identical,True,
+fold 0 cal: feature matrix identical,True,344 features
+fold 0 eval: same rows as frozen test,True,22633 vs 22633
+fold 0 eval: targets identical,True,
+fold 0 eval: regime_now identical,True,
+fold 0 eval: regime_target identical,True,
+fold 0 eval: feature matrix identical,True,344 features
+"new harness reproduces frozen test scores: NGBoost (frozen, 5 seeds)",True,"CRPS 2.915, Winkler 66.84, cov95 0.964"
+new harness reproduces frozen test scores: LightGBM quantile,True,"CRPS 2.794, Winkler 53.39, cov95 0.975"
+new harness reproduces frozen test scores: Persistence + empirical quantiles,True,"CRPS 3.495, Winkler 68.79, cov95 0.958"
+"paired NGBoost - LightGBM CRPS, harness settings (1,000 draws, seed 42)",True,"+0.121 (+0.028 to +0.217), DM p = 0.001"
+"paired NGBoost - LightGBM CRPS, frozen settings (2,000 draws, seed 0); reported +0.121 (+0.028 to +0.211)",True,+0.121 (+0.028 to +0.211)

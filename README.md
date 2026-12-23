@@ -1,0 +1,50 @@
+# extrusion-forecast-benchmark
+
+Code and results for the journal study **"Benchmarking probabilistic film-thickness forecasts on an industrial extrusion line"** (manuscript in preparation for MDPI *Processes*).
+
+The study compares probabilistic 10-minute-ahead forecasts of overall film thickness on a three-layer extrusion line: seven learned models (LightGBM, NGBoost, quantile regression forest, XGBoost, CatBoost quantile and Gaussian, and their ensembles), regime-wise conformal corrections, and floor mixtures that switch to a learned model when a regime change is predicted, all against a no-model floor. Every choice is made on five rolling-origin folds; the finalists were frozen and committed before a single scoring of the held-out test month.
+
+## Data
+
+The data are the public Kaggle dataset "Find a defect in the production extrusion line" (`extrusion.csv`). It is not redistributed here. Download it from
+https://www.kaggle.com/datasets/podsyp/find-a-defect-in-the-production-extrusion-line
+and place it at `data/extrusion.csv`.
+
+## Setup (Windows, Python 3.11)
+
+```
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+## Run order
+
+Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most scripts accept `--quick` for a fast layout check; see each script's docstring.
+
+| Stage | Script(s) | What it does |
+|---|---|---|
+| 1 | `s1_folds.py` | Rolling-origin folds 1-5 and the final split (fold 0) |
+| 2 | `s2_floors.py` | No-model floors |
+| 3 | `s3_conformal.py` | Conformal and recalibration variants |
+| 4 | `s4_factorial.py`, `s4_analyze.py`, `s4b_switch.py`, `s4c_tuned.py` | LightGBM / NGBoost factorial, floor switch, tuned cells |
+| 5 | `s5_anticipate.py`, `s5b_blend.py`, `s5c_extend.py` | Change classifier and floor mixtures |
+| 6 | `s6_seeds.py`, `s6_analyze.py`, `s6_verify42.py` | Seed stability (42-46) |
+| 7 | `s7_zoo.py`, `s7_analyze.py` | QRF, XGBoost, CatBoost (quantile and Gaussian) |
+| 8 | `s8_horizon.py` | Horizon sweep, 2-20 min |
+| 9 | `s9_ensemble.py` | All 26 candidates per fold |
+| 10 | `s10_freeze.py` | Pre-declared selection rule; writes `outputs\stage10\finalists.json` |
+| 11 | `s11_test.py` | **Single** test run of the frozen finalists, H1/H2 with Holm correction |
+| 12 | `s12_ops.py` | Out-of-tolerance alerts and SHAP |
+| 13 | `s13_figures.py`, `s13b_fig6_english.py` | Paper figures and tables |
+
+## Test-set rule
+
+The test month (fold 0 evaluation block) is refused by `v2_common.load_fold` unless `final=True`, and every access is logged to `outputs\test_log.csv`. `s11_test.py` was run once, after `finalists.json` was committed; it refuses to run again. Anything scored on the test set after that is post hoc.
+
+## Results
+
+`outputs\stage1` to `outputs\stage13` hold the result tables, run configurations, figures and the test log used in the paper.
+
+## License
+
+MIT (see `LICENSE`).

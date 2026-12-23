@@ -1,0 +1,1081 @@
+base,part,model,fold,group,n,cov95,width95,crps_grid
+NGBoost (frozen),val second half,none,0,trans:steady->recipe_change,110,0.4818181818181818,9.47425324141855,7.872847347385908
+NGBoost (frozen),val second half,none,0,trans:steady->off,139,0.014388489208633094,11.73180018728048,33.422890701076845
+NGBoost (frozen),val second half,none,0,trans:recipe_change->steady,106,1.0,17.377262015347473,1.0828717692534728
+NGBoost (frozen),val second half,none,0,trans:recipe_change->off,21,0.2857142857142857,42.25803298393443,29.965501846425045
+NGBoost (frozen),val second half,none,0,trans:startup->steady,140,1.0,16.112076657506936,1.1465523485727471
+NGBoost (frozen),val second half,none,0,trans:startup->recipe_change,20,1.0,11.748436487107352,0.4944789377500413
+NGBoost (frozen),val second half,none,0,trans:startup->off,38,0.34210526315789475,63.23898916035688,34.59671339722592
+NGBoost (frozen),val second half,none,0,trans:off->startup,198,0.3787878787878788,83.26931906828509,71.56513701488582
+NGBoost (frozen),val second half,cqr,0,trans:steady->recipe_change,110,0.4818181818181818,9.47425324141855,8.016850028074558
+NGBoost (frozen),val second half,cqr,0,trans:steady->off,139,0.014388489208633094,11.73180018728048,33.59934878206744
+NGBoost (frozen),val second half,cqr,0,trans:recipe_change->steady,106,1.0,17.377262015347473,0.9856422779303915
+NGBoost (frozen),val second half,cqr,0,trans:recipe_change->off,21,0.2857142857142857,42.25803298393443,30.142057279013617
+NGBoost (frozen),val second half,cqr,0,trans:startup->steady,140,1.0,16.112076657506936,1.063279813066776
+NGBoost (frozen),val second half,cqr,0,trans:startup->recipe_change,20,1.0,11.748436487107352,0.3719966275940837
+NGBoost (frozen),val second half,cqr,0,trans:startup->off,38,0.34210526315789475,63.23898916035688,34.773268829814484
+NGBoost (frozen),val second half,cqr,0,trans:off->startup,198,0.3787878787878788,83.26931906828509,71.70061358126885
+NGBoost (frozen),val second half,cqr|regime,0,trans:steady->recipe_change,110,0.2909090909090909,7.09267037731496,8.107820932651554
+NGBoost (frozen),val second half,cqr|regime,0,trans:steady->off,139,0.0,9.351200931481394,33.73324092957383
+NGBoost (frozen),val second half,cqr|regime,0,trans:recipe_change->steady,106,1.0,37.75278680182122,0.8320619830781139
+NGBoost (frozen),val second half,cqr|regime,0,trans:recipe_change->off,21,0.38095238095238093,59.04522093827102,30.520158750056805
+NGBoost (frozen),val second half,cqr|regime,0,trans:startup->steady,140,1.0,16.112076657506936,0.9378763964762786
+NGBoost (frozen),val second half,cqr|regime,0,trans:startup->recipe_change,20,1.0,11.748436487107352,0.1704410400574218
+NGBoost (frozen),val second half,cqr|regime,0,trans:startup->off,38,0.34210526315789475,63.23898916035688,35.41121447425608
+NGBoost (frozen),val second half,cqr|regime,0,trans:off->startup,198,0.5656565656565656,103.576499813449,71.28928773637129
+NGBoost (frozen),val second half,shift,0,trans:steady->recipe_change,110,0.45454545454545453,8.399112785004926,8.03541549119963
+NGBoost (frozen),val second half,shift,0,trans:steady->off,139,0.014388489208633094,10.65665973086686,33.493615775600055
+NGBoost (frozen),val second half,shift,0,trans:recipe_change->steady,106,1.0,16.302121558933855,0.9906220069816917
+NGBoost (frozen),val second half,shift,0,trans:recipe_change->off,21,0.2857142857142857,41.18289252752082,30.036256436120077
+NGBoost (frozen),val second half,shift,0,trans:startup->steady,140,1.0,15.03693620109332,1.071628215556237
+NGBoost (frozen),val second half,shift,0,trans:startup->recipe_change,20,1.0,10.673296030693733,0.37608150959710307
+NGBoost (frozen),val second half,shift,0,trans:startup->off,38,0.34210526315789475,62.16384870394324,34.66746798692094
+NGBoost (frozen),val second half,shift,0,trans:off->startup,198,0.37373737373737376,82.19417861187146,71.8503837327961
+NGBoost (frozen),val second half,shift|regime,0,trans:steady->recipe_change,110,0.2727272727272727,7.055559134357372,8.109893097121581
+NGBoost (frozen),val second half,shift|regime,0,trans:steady->off,139,0.0,9.314093839208587,33.73316530124972
+NGBoost (frozen),val second half,shift|regime,0,trans:recipe_change->steady,106,1.0,34.83265163808389,0.922008323506906
+NGBoost (frozen),val second half,shift|regime,0,trans:recipe_change->off,21,0.47619047619047616,50.93407132507267,29.142995197996107
+NGBoost (frozen),val second half,shift|regime,0,trans:startup->steady,140,1.0,25.819600834476507,0.9326319570725323
+NGBoost (frozen),val second half,shift|regime,0,trans:startup->recipe_change,20,1.0,21.45596066407692,0.18614940063743995
+NGBoost (frozen),val second half,shift|regime,0,trans:startup->off,38,0.5,67.5305185204907,35.08406569713307
+NGBoost (frozen),val second half,shift|regime,0,trans:off->startup,198,0.8131313131313131,131.26752929125874,69.77149033120646
+NGBoost (frozen),val second half,shift|regime+time,0,trans:steady->recipe_change,110,0.35454545454545455,10.931462690414367,8.098723564321759
+NGBoost (frozen),val second half,shift|regime+time,0,trans:steady->off,139,0.05755395683453238,11.756485787738669,33.67402279285275
+NGBoost (frozen),val second half,shift|regime+time,0,trans:recipe_change->steady,106,1.0,16.302121558933855,0.9906220069816917
+NGBoost (frozen),val second half,shift|regime+time,0,trans:recipe_change->off,21,0.2857142857142857,41.18289252752082,30.036256436120077
+NGBoost (frozen),val second half,shift|regime+time,0,trans:startup->steady,140,1.0,30.731769551671785,0.9452352626081861
+NGBoost (frozen),val second half,shift|regime+time,0,trans:startup->recipe_change,20,1.0,27.027196064443963,0.2133038797385729
+NGBoost (frozen),val second half,shift|regime+time,0,trans:startup->off,38,0.47368421052631576,69.10526443944728,34.8259359554327
+NGBoost (frozen),val second half,shift|regime+time,0,trans:off->startup,198,0.7373737373737373,137.6724856323539,66.95161667619557
+NGBoost (frozen),val second half,scale|regime,0,trans:steady->recipe_change,110,0.05454545454545454,0.9512163563236392,8.465994190813205
+NGBoost (frozen),val second half,scale|regime,0,trans:steady->off,139,0.0,1.177874386814581,34.388626661956465
+NGBoost (frozen),val second half,scale|regime,0,trans:recipe_change->steady,106,1.0,17.23902536162464,1.0796236599871025
+NGBoost (frozen),val second half,scale|regime,0,trans:recipe_change->off,21,0.0,41.92186903201561,29.998631501247647
+NGBoost (frozen),val second half,scale|regime,0,trans:startup->steady,140,1.0,10.731852572005769,1.0631018887843615
+NGBoost (frozen),val second half,scale|regime,0,trans:startup->recipe_change,20,1.0,7.825340644246819,0.34196238166610077
+NGBoost (frozen),val second half,scale|regime,0,trans:startup->off,38,0.0,42.12191407092235,36.669986507656034
+NGBoost (frozen),val second half,scale|regime,0,trans:off->startup,198,0.7626262626262627,144.4926850918119,61.94098307944668
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:steady->recipe_change,110,0.11818181818181818,1.9612488637764753,8.448313132189991
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:steady->off,139,0.0,2.1879068942674174,34.37165232002555
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:recipe_change->steady,106,1.0,34.9065698348372,0.9232528819283979
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:recipe_change->off,21,0.42857142857142855,50.83696130413767,29.150600706404795
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:startup->steady,140,0.9928571428571429,30.49193224674617,0.9951473217283077
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:startup->recipe_change,20,1.0,27.585420318987225,0.2597084010979871
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:startup->off,38,0.42105263157894735,59.54210816521935,36.11201907389541
+NGBoost (frozen),val second half,scale+shift|regime,0,trans:off->startup,198,0.7929292929292929,147.94675024199202,63.99947498301944
+NGBoost (frozen),val second half,aci(0.005),0,trans:steady->recipe_change,110,0.4818181818181818,8.529280188183966,8.087265057783355
+NGBoost (frozen),val second half,aci(0.005),0,trans:steady->off,139,0.014388489208633094,10.490614341027932,33.71047208445986
+NGBoost (frozen),val second half,aci(0.005),0,trans:recipe_change->steady,106,1.0,19.47175545716409,0.9973183688839776
+NGBoost (frozen),val second half,aci(0.005),0,trans:recipe_change->off,21,0.0,40.403082594624706,30.306742425856772
+NGBoost (frozen),val second half,aci(0.005),0,trans:startup->steady,140,1.0,23.70969614232989,1.079287007427317
+NGBoost (frozen),val second half,aci(0.005),0,trans:startup->recipe_change,20,1.0,24.957631591656273,0.37979253588296663
+NGBoost (frozen),val second half,aci(0.005),0,trans:startup->off,38,0.34210526315789475,65.58165763580865,34.752409794588836
+NGBoost (frozen),val second half,aci(0.005),0,trans:off->startup,198,0.3787878787878788,84.81379581798227,71.69842795502798
+NGBoost (frozen),val second half,aci(0.02),0,trans:steady->recipe_change,110,0.5181818181818182,36.82027356113386,8.040728500775604
+NGBoost (frozen),val second half,aci(0.02),0,trans:steady->off,139,0.014388489208633094,10.259981974828534,33.69747383321995
+NGBoost (frozen),val second half,aci(0.02),0,trans:recipe_change->steady,106,1.0,77.73385443793737,1.1259449740257983
+NGBoost (frozen),val second half,aci(0.02),0,trans:recipe_change->off,21,0.23809523809523808,40.57183446451,30.221284354294873
+NGBoost (frozen),val second half,aci(0.02),0,trans:startup->steady,140,1.0,231.53535132078275,2.0900695961636457
+NGBoost (frozen),val second half,aci(0.02),0,trans:startup->recipe_change,20,1.0,282.6204282377718,0.9737950258414323
+NGBoost (frozen),val second half,aci(0.02),0,trans:startup->off,38,0.868421052631579,229.48426568833588,34.166223206008475
+NGBoost (frozen),val second half,aci(0.02),0,trans:off->startup,198,0.5808080808080808,158.8743980050701,70.84590588448559
+LightGBM (frozen),val second half,none,0,trans:steady->recipe_change,110,0.7181818181818181,25.216081560118074,8.058205942444765
+LightGBM (frozen),val second half,none,0,trans:steady->off,139,0.1366906474820144,19.054714198717573,32.2883594912511
+LightGBM (frozen),val second half,none,0,trans:recipe_change->steady,106,1.0,13.659208339963989,0.17531179154404167
+LightGBM (frozen),val second half,none,0,trans:recipe_change->off,21,0.5238095238095238,55.121774456428675,32.56879468176557
+LightGBM (frozen),val second half,none,0,trans:startup->steady,140,0.9857142857142858,15.777747256045437,0.2942123757425466
+LightGBM (frozen),val second half,none,0,trans:startup->recipe_change,20,1.0,7.670848232803354,0.036315101472134195
+LightGBM (frozen),val second half,none,0,trans:startup->off,38,0.13157894736842105,58.71125153214925,35.35915110791308
+LightGBM (frozen),val second half,none,0,trans:off->startup,198,0.8737373737373737,131.64850289768546,55.8887938596544
+LightGBM (frozen),val second half,cqr,0,trans:steady->recipe_change,110,0.7181818181818181,25.216081560118074,8.059285870935032
+LightGBM (frozen),val second half,cqr,0,trans:steady->off,139,0.1366906474820144,19.054714198717573,32.28982938090625
+LightGBM (frozen),val second half,cqr,0,trans:recipe_change->steady,106,1.0,13.659208339963989,0.17496356182527503
+LightGBM (frozen),val second half,cqr,0,trans:recipe_change->off,21,0.5238095238095238,55.121774456428675,32.570283814932075
+LightGBM (frozen),val second half,cqr,0,trans:startup->steady,140,0.9857142857142858,15.777747256045437,0.29389631063715216
+LightGBM (frozen),val second half,cqr,0,trans:startup->recipe_change,20,1.0,7.670848232803354,0.035772471331500896
+LightGBM (frozen),val second half,cqr,0,trans:startup->off,38,0.13157894736842105,58.71125153214925,35.36064443512629
+LightGBM (frozen),val second half,cqr,0,trans:off->startup,198,0.8737373737373737,131.64850289768546,55.88942816840555
+LightGBM (frozen),val second half,cqr|regime,0,trans:steady->recipe_change,110,0.7181818181818181,24.958889137332257,8.066687495276708
+LightGBM (frozen),val second half,cqr|regime,0,trans:steady->off,139,0.0,18.81337481241815,32.30542183649951
+LightGBM (frozen),val second half,cqr|regime,0,trans:recipe_change->steady,106,1.0,13.659208339963989,0.1735625750207364
+LightGBM (frozen),val second half,cqr|regime,0,trans:recipe_change->off,21,0.5238095238095238,55.121774456428675,32.57910380463651
+LightGBM (frozen),val second half,cqr|regime,0,trans:startup->steady,140,1.0,17.261008086152362,0.29321208856975717
+LightGBM (frozen),val second half,cqr|regime,0,trans:startup->recipe_change,20,1.0,9.154109062910276,0.034452251754515315
+LightGBM (frozen),val second half,cqr|regime,0,trans:startup->off,38,0.15789473684210525,60.08672854047324,35.35636248982991
+LightGBM (frozen),val second half,cqr|regime,0,trans:off->startup,198,0.8737373737373737,131.64850289768546,55.8887938596544
+LightGBM (frozen),val second half,shift,0,trans:steady->recipe_change,110,0.7181818181818181,25.092298716471557,8.063964964635877
+LightGBM (frozen),val second half,shift,0,trans:steady->off,139,0.1366906474820144,18.941816234066536,32.28628967494836
+LightGBM (frozen),val second half,shift,0,trans:recipe_change->steady,106,0.9905660377358491,13.536626079145499,0.17402534769946895
+LightGBM (frozen),val second half,shift,0,trans:recipe_change->off,21,0.5238095238095238,54.99641487789851,32.56705246925547
+LightGBM (frozen),val second half,shift,0,trans:startup->steady,140,0.95,15.664720905574534,0.2934908836165716
+LightGBM (frozen),val second half,shift,0,trans:startup->recipe_change,20,1.0,7.549469776679311,0.03517035542822496
+LightGBM (frozen),val second half,shift,0,trans:startup->off,38,0.13157894736842105,58.59140052669143,35.357424533289645
+LightGBM (frozen),val second half,shift,0,trans:off->startup,198,0.8737373737373737,131.5231433191553,55.89405494371279
+LightGBM (frozen),val second half,shift|regime,0,trans:steady->recipe_change,110,0.6454545454545455,23.238501382762852,8.067576298137794
+LightGBM (frozen),val second half,shift|regime,0,trans:steady->off,139,0.0,17.08324727811038,32.3752549928444
+LightGBM (frozen),val second half,shift|regime,0,trans:recipe_change->steady,106,0.9905660377358491,14.359481692614072,0.17685058094570366
+LightGBM (frozen),val second half,shift|regime,0,trans:recipe_change->off,21,0.5238095238095238,55.382851455810496,32.52959654285439
+LightGBM (frozen),val second half,shift|regime,0,trans:startup->steady,140,0.9857142857142858,17.901890861860316,0.2959083544620592
+LightGBM (frozen),val second half,shift|regime,0,trans:startup->recipe_change,20,1.0,9.793494619752368,0.03566478089855128
+LightGBM (frozen),val second half,shift|regime,0,trans:startup->off,38,0.2631578947368421,60.45073689459255,35.31385847256045
+LightGBM (frozen),val second half,shift|regime,0,trans:off->startup,198,0.8838383838383839,135.36357933280473,59.06873811237962
+LightGBM (frozen),val second half,shift|regime+time,0,trans:steady->recipe_change,110,0.6454545454545455,25.70061766980432,8.068119969426169
+LightGBM (frozen),val second half,shift|regime+time,0,trans:steady->off,139,0.014388489208633094,18.862461436447433,32.32850834389027
+LightGBM (frozen),val second half,shift|regime+time,0,trans:recipe_change->steady,106,0.9905660377358491,13.536626079145499,0.17402534769946895
+LightGBM (frozen),val second half,shift|regime+time,0,trans:recipe_change->off,21,0.5238095238095238,54.99641487789851,32.56705246925547
+LightGBM (frozen),val second half,shift|regime+time,0,trans:startup->steady,140,0.9857142857142858,27.234577640607338,0.30266701992142697
+LightGBM (frozen),val second half,shift|regime+time,0,trans:startup->recipe_change,20,1.0,20.13798325841778,0.0429946976763866
+LightGBM (frozen),val second half,shift|regime+time,0,trans:startup->off,38,0.2631578947368421,62.60156715199357,35.26032587185279
+LightGBM (frozen),val second half,shift|regime+time,0,trans:off->startup,198,0.8737373737373737,139.76472811722616,58.63619771465688
+LightGBM (frozen),val second half,scale|regime,0,trans:steady->recipe_change,110,0.7181818181818181,25.01548685585488,8.05952418096614
+LightGBM (frozen),val second half,scale|regime,0,trans:steady->off,139,0.0,18.90313336129052,32.30557129739294
+LightGBM (frozen),val second half,scale|regime,0,trans:recipe_change->steady,106,1.0,27.676551165859525,0.2930978194111651
+LightGBM (frozen),val second half,scale|regime,0,trans:recipe_change->off,21,0.7619047619047619,83.50770239348569,29.46239162707495
+LightGBM (frozen),val second half,scale|regime,0,trans:startup->steady,140,0.9857142857142858,15.652234791421611,0.29269196383037743
+LightGBM (frozen),val second half,scale|regime,0,trans:startup->recipe_change,20,1.0,7.6098263992151916,0.03613052806053804
+LightGBM (frozen),val second half,scale|regime,0,trans:startup->off,38,0.0,58.24420172070509,35.402522543281115
+LightGBM (frozen),val second half,scale|regime,0,trans:off->startup,198,0.7828282828282829,118.2211660567132,57.68737537407752
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:steady->recipe_change,110,0.6454545454545455,23.053812723698424,8.068891831221874
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:steady->off,139,0.0,16.94745733649845,32.391706592111255
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:recipe_change->steady,106,1.0,27.343236631299042,0.28010105532472884
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:recipe_change->off,21,0.7619047619047619,83.16738271290146,29.483367739269717
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:startup->steady,140,0.9857142857142858,18.17314251208476,0.29499784619807723
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:startup->recipe_change,20,1.0,10.129410682668567,0.03606542433534501
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:startup->off,38,0.2631578947368421,60.36078620488912,35.345664405453476
+LightGBM (frozen),val second half,scale+shift|regime,0,trans:off->startup,198,0.8787878787878788,132.6923393895905,60.725733321604736
+LightGBM (frozen),val second half,aci(0.005),0,trans:steady->recipe_change,110,0.7181818181818181,25.04846231078676,8.0659925898233
+LightGBM (frozen),val second half,aci(0.005),0,trans:steady->off,139,0.06474820143884892,18.87117067512966,32.299123904816845
+LightGBM (frozen),val second half,aci(0.005),0,trans:recipe_change->steady,106,1.0,13.538831095441534,0.175696825302827
+LightGBM (frozen),val second half,aci(0.005),0,trans:recipe_change->off,21,0.047619047619047616,54.87265115818788,32.57915347164915
+LightGBM (frozen),val second half,aci(0.005),0,trans:startup->steady,140,0.9714285714285714,15.788009373424487,0.29630275889732655
+LightGBM (frozen),val second half,aci(0.005),0,trans:startup->recipe_change,20,1.0,7.670848232803354,0.0346919083559865
+LightGBM (frozen),val second half,aci(0.005),0,trans:startup->off,38,0.23684210526315788,60.18504414438292,35.326758505713926
+LightGBM (frozen),val second half,aci(0.005),0,trans:off->startup,198,0.8737373737373737,131.9975547298971,55.889997729708476
+LightGBM (frozen),val second half,aci(0.02),0,trans:steady->recipe_change,110,0.7181818181818181,28.60557279636561,8.057188297306334
+LightGBM (frozen),val second half,aci(0.02),0,trans:steady->off,139,0.08633093525179857,21.960553853076032,32.1362494554761
+LightGBM (frozen),val second half,aci(0.02),0,trans:recipe_change->steady,106,1.0,20.071885257589777,0.20559869193026592
+LightGBM (frozen),val second half,aci(0.02),0,trans:recipe_change->off,21,0.14285714285714285,54.49441455034035,32.448037041906275
+LightGBM (frozen),val second half,aci(0.02),0,trans:startup->steady,140,1.0,97.68152453961336,0.6295624265560623
+LightGBM (frozen),val second half,aci(0.02),0,trans:startup->recipe_change,20,1.0,62.3550932795507,0.07537349428715782
+LightGBM (frozen),val second half,aci(0.02),0,trans:startup->off,38,0.3684210526315789,145.57606157837677,35.27073166630788
+LightGBM (frozen),val second half,aci(0.02),0,trans:off->startup,198,0.898989898989899,204.70731484166984,56.1075455515281
+floor persist|regime+time,val second half,none,0,trans:steady->recipe_change,110,0.2636363636363636,2.7370454545454557,8.476483380681817
+floor persist|regime+time,val second half,none,0,trans:steady->off,139,0.0,1.1093525179856156,34.35206744604317
+floor persist|regime+time,val second half,none,0,trans:recipe_change->steady,106,1.0,36.10988207547169,0.2799808814858495
+floor persist|regime+time,val second half,none,0,trans:recipe_change->off,21,0.38095238095238093,52.59761904761905,45.29000744047618
+floor persist|regime+time,val second half,none,0,trans:startup->steady,140,0.9928571428571429,33.34233928571428,0.6213688727678577
+floor persist|regime+time,val second half,none,0,trans:startup->recipe_change,20,1.0,32.217875,0.1425517968750002
+floor persist|regime+time,val second half,none,0,trans:startup->off,38,0.7105263157894737,92.37375,35.88270629111843
+floor persist|regime+time,val second half,none,0,trans:off->startup,198,0.8232323232323232,123.18411616161617,70.09324673295454
+floor persist|regime+time,val second half,cqr,0,trans:steady->recipe_change,110,0.2636363636363636,2.7370454545454557,8.476483380681817
+floor persist|regime+time,val second half,cqr,0,trans:steady->off,139,0.0,1.1093525179856156,34.35206744604317
+floor persist|regime+time,val second half,cqr,0,trans:recipe_change->steady,106,1.0,36.10988207547169,0.2799808814858495
+floor persist|regime+time,val second half,cqr,0,trans:recipe_change->off,21,0.38095238095238093,52.59761904761905,45.29000744047618
+floor persist|regime+time,val second half,cqr,0,trans:startup->steady,140,0.9928571428571429,33.34233928571428,0.6213688727678577
+floor persist|regime+time,val second half,cqr,0,trans:startup->recipe_change,20,1.0,32.217875,0.1425517968750002
+floor persist|regime+time,val second half,cqr,0,trans:startup->off,38,0.7105263157894737,92.37375,35.88270629111843
+floor persist|regime+time,val second half,cqr,0,trans:off->startup,198,0.8232323232323232,123.18411616161617,70.09324673295454
+floor persist|regime+time,val second half,cqr|regime,0,trans:steady->recipe_change,110,0.2636363636363636,2.7370454545454557,8.476483380681817
+floor persist|regime+time,val second half,cqr|regime,0,trans:steady->off,139,0.0,1.1093525179856156,34.35206744604317
+floor persist|regime+time,val second half,cqr|regime,0,trans:recipe_change->steady,106,1.0,36.10988207547169,0.2758605984669816
+floor persist|regime+time,val second half,cqr|regime,0,trans:recipe_change->off,21,0.38095238095238093,52.59761904761905,45.32890029761904
+floor persist|regime+time,val second half,cqr|regime,0,trans:startup->steady,140,1.0,34.13046428571428,0.6355652901785717
+floor persist|regime+time,val second half,cqr|regime,0,trans:startup->recipe_change,20,1.0,32.7375,0.15906546874999997
+floor persist|regime+time,val second half,cqr|regime,0,trans:startup->off,38,0.7105263157894737,93.01078947368421,35.828136266447366
+floor persist|regime+time,val second half,cqr|regime,0,trans:off->startup,198,0.8232323232323232,123.18411616161617,70.09324673295454
+floor persist|regime+time,val second half,shift,0,trans:steady->recipe_change,110,0.2636363636363636,2.7370454545454557,8.476483380681817
+floor persist|regime+time,val second half,shift,0,trans:steady->off,139,0.0,1.1093525179856156,34.35206744604317
+floor persist|regime+time,val second half,shift,0,trans:recipe_change->steady,106,1.0,36.10988207547169,0.2799808814858495
+floor persist|regime+time,val second half,shift,0,trans:recipe_change->off,21,0.38095238095238093,52.59761904761905,45.29000744047618
+floor persist|regime+time,val second half,shift,0,trans:startup->steady,140,0.9928571428571429,33.34233928571428,0.6213688727678577
+floor persist|regime+time,val second half,shift,0,trans:startup->recipe_change,20,1.0,32.217875,0.1425517968750002
+floor persist|regime+time,val second half,shift,0,trans:startup->off,38,0.7105263157894737,92.37375,35.88270629111843
+floor persist|regime+time,val second half,shift,0,trans:off->startup,198,0.8232323232323232,123.18411616161617,70.09324673295454
+floor persist|regime+time,val second half,shift|regime,0,trans:steady->recipe_change,110,0.2636363636363636,2.6370454545454614,8.479470880681816
+floor persist|regime+time,val second half,shift|regime,0,trans:steady->off,139,0.0,1.009352517985621,34.36200494604317
+floor persist|regime+time,val second half,shift|regime,0,trans:recipe_change->steady,106,0.9433962264150944,34.65988207547169,0.2739880748820759
+floor persist|regime+time,val second half,shift|regime,0,trans:recipe_change->off,21,0.38095238095238093,51.147619047619045,45.33304404761905
+floor persist|regime+time,val second half,shift|regime,0,trans:startup->steady,140,1.0,33.842339285714274,0.6684657477678575
+floor persist|regime+time,val second half,shift|regime,0,trans:startup->recipe_change,20,1.0,32.717874999999985,0.2080392968750004
+floor persist|regime+time,val second half,shift|regime,0,trans:startup->off,38,0.7105263157894737,92.87374999999997,35.48858392269738
+floor persist|regime+time,val second half,shift|regime,0,trans:off->startup,198,0.8888888888888888,144.0339911616163,70.0324288202336
+floor persist|regime+time,val second half,shift|regime+time,0,trans:steady->recipe_change,110,0.14545454545454545,5.907659090909093,8.474678139204544
+floor persist|regime+time,val second half,shift|regime+time,0,trans:steady->off,139,0.050359712230215826,3.3111870503597163,34.30027003147482
+floor persist|regime+time,val second half,shift|regime+time,0,trans:recipe_change->steady,106,1.0,36.10988207547169,0.2799808814858495
+floor persist|regime+time,val second half,shift|regime+time,0,trans:recipe_change->off,21,0.38095238095238093,52.59761904761905,45.29000744047618
+floor persist|regime+time,val second half,shift|regime+time,0,trans:startup->steady,140,0.9928571428571429,34.31591071428572,0.6348759263392862
+floor persist|regime+time,val second half,shift|regime+time,0,trans:startup->recipe_change,20,1.0,33.21662500000001,0.16101226562500018
+floor persist|regime+time,val second half,shift|regime+time,0,trans:startup->off,38,0.7105263157894737,92.72789473684213,35.49999802631579
+floor persist|regime+time,val second half,shift|regime+time,0,trans:off->startup,198,0.8282828282828283,128.96452020202017,72.07044313446968
+floor persist|regime+time,val second half,scale|regime,0,trans:steady->recipe_change,110,0.2636363636363636,2.715272173784108,8.476857941722823
+floor persist|regime+time,val second half,scale|regime,0,trans:steady->off,139,0.0,1.1005275845899005,34.3525703656627
+floor persist|regime+time,val second half,scale|regime,0,trans:recipe_change->steady,106,1.0,48.199713582487085,0.4849011720025794
+floor persist|regime+time,val second half,scale|regime,0,trans:recipe_change->off,21,1.0,72.61800481064046,41.44280893663847
+floor persist|regime+time,val second half,scale|regime,0,trans:startup->steady,140,1.0,36.899422900915226,0.6376709745566642
+floor persist|regime+time,val second half,scale|regime,0,trans:startup->recipe_change,20,1.0,32.393359224754555,0.163818740739539
+floor persist|regime+time,val second half,scale|regime,0,trans:startup->off,38,0.8421052631578947,104.42970754004769,34.872890763670604
+floor persist|regime+time,val second half,scale|regime,0,trans:off->startup,198,0.8080808080808081,122.20418272935584,70.18140546156009
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:steady->recipe_change,110,0.2636363636363636,2.6216361983859495,8.479505870387392
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:steady->off,139,0.0,1.006891609191743,34.362078294002075
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:recipe_change->steady,106,0.9433962264150944,44.47071409113483,0.44148408729471783
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:recipe_change->off,21,1.0,68.88900531928819,41.63079897715764
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:startup->steady,140,1.0,37.00979564318855,0.6397177428634978
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:startup->recipe_change,20,1.0,32.50373196702789,0.166167490297166
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:startup->off,38,0.8421052631578947,104.54008028232101,34.847547913779906
+floor persist|regime+time,val second half,scale+shift|regime,0,trans:off->startup,198,0.8888888888888888,144.13797143888922,70.1163853884207
+floor persist|regime+time,val second half,aci(0.005),0,trans:steady->recipe_change,110,0.4636363636363636,13.747818181818173,8.125061505681817
+floor persist|regime+time,val second half,aci(0.005),0,trans:steady->off,139,0.0,14.647697841726613,33.82541823291367
+floor persist|regime+time,val second half,aci(0.005),0,trans:recipe_change->steady,106,1.0,41.729339622641504,0.5310597877358494
+floor persist|regime+time,val second half,aci(0.005),0,trans:recipe_change->off,21,0.14285714285714285,53.30083333333333,44.99756837797619
+floor persist|regime+time,val second half,aci(0.005),0,trans:startup->steady,140,0.9928571428571429,37.63203571428572,0.737535379464286
+floor persist|regime+time,val second half,aci(0.005),0,trans:startup->recipe_change,20,1.0,35.12199999999999,0.20584328125000032
+floor persist|regime+time,val second half,aci(0.005),0,trans:startup->off,38,0.7105263157894737,94.09815789473684,35.829332648026316
+floor persist|regime+time,val second half,aci(0.005),0,trans:off->startup,198,0.8232323232323232,123.88260101010103,68.85901257891415
+floor persist|regime+time,val second half,aci(0.02),0,trans:steady->recipe_change,110,0.7181818181818181,39.44086363636364,7.959084971590907
+floor persist|regime+time,val second half,aci(0.02),0,trans:steady->off,139,0.0,25.315683453237405,33.417984712230215
+floor persist|regime+time,val second half,aci(0.02),0,trans:recipe_change->steady,106,1.0,97.78455188679244,0.8435263413915097
+floor persist|regime+time,val second half,aci(0.02),0,trans:recipe_change->off,21,0.6666666666666666,135.45988095238093,44.76009918154762
+floor persist|regime+time,val second half,aci(0.02),0,trans:startup->steady,140,1.0,124.41517857142857,1.0206639508928574
+floor persist|regime+time,val second half,aci(0.02),0,trans:startup->recipe_change,20,1.0,57.27662499999999,0.2585528906250002
+floor persist|regime+time,val second half,aci(0.02),0,trans:startup->off,38,0.7368421052631579,132.1666447368421,35.876129070723685
+floor persist|regime+time,val second half,aci(0.02),0,trans:off->startup,198,0.8434343434343434,168.57885101010095,68.24700237531566
+floor persist|regime,eval,none,1,trans:steady->recipe_change,121,0.0743801652892562,1.2000000000000026,9.871232438016529
+floor persist|regime,eval,none,1,trans:steady->startup,1,0.0,1.2000000000000028,98.664125
+floor persist|regime,eval,none,1,trans:steady->off,237,0.0,1.2000000000000026,33.404494198312236
+floor persist|regime,eval,none,1,trans:recipe_change->steady,189,1.0,41.560079365079346,0.32982690145502663
+floor persist|regime,eval,none,1,trans:recipe_change->off,32,0.6875,51.92703124999997,48.02449736328125
+floor persist|regime,eval,none,1,trans:startup->steady,165,1.0,66.13856060606064,3.594955918560607
+floor persist|regime,eval,none,1,trans:startup->recipe_change,100,1.0,63.98450000000002,3.5506578125
+floor persist|regime,eval,none,1,trans:startup->off,38,0.6842105263157895,101.17197368421051,63.00646866776317
+floor persist|regime,eval,none,1,trans:off->startup,302,0.7384105960264901,118.88750000000003,79.83033179842715
+floor persist|regime,eval,cqr,1,trans:steady->recipe_change,121,0.0743801652892562,1.2000000000000026,9.871232438016529
+floor persist|regime,eval,cqr,1,trans:steady->startup,1,0.0,1.2000000000000028,98.664125
+floor persist|regime,eval,cqr,1,trans:steady->off,237,0.0,1.2000000000000026,33.404494198312236
+floor persist|regime,eval,cqr,1,trans:recipe_change->steady,189,1.0,41.560079365079346,0.32982690145502663
+floor persist|regime,eval,cqr,1,trans:recipe_change->off,32,0.6875,51.92703124999997,48.02449736328125
+floor persist|regime,eval,cqr,1,trans:startup->steady,165,1.0,66.13856060606064,3.594955918560607
+floor persist|regime,eval,cqr,1,trans:startup->recipe_change,100,1.0,63.98450000000002,3.5506578125
+floor persist|regime,eval,cqr,1,trans:startup->off,38,0.6842105263157895,101.17197368421051,63.00646866776317
+floor persist|regime,eval,cqr,1,trans:off->startup,302,0.7384105960264901,118.88750000000003,79.83033179842715
+floor persist|regime,eval,cqr|regime,1,trans:steady->recipe_change,121,0.06611570247933884,0.7999999999999972,9.88188533057851
+floor persist|regime,eval,cqr|regime,1,trans:steady->startup,1,0.0,0.7999999999999972,98.675625
+floor persist|regime,eval,cqr|regime,1,trans:steady->off,237,0.0,0.7999999999999973,33.41599419831224
+floor persist|regime,eval,cqr|regime,1,trans:recipe_change->steady,189,1.0,41.560079365079346,0.34081433531746064
+floor persist|regime,eval,cqr|regime,1,trans:recipe_change->off,32,0.6875,51.92703124999997,47.94446611328125
+floor persist|regime,eval,cqr|regime,1,trans:startup->steady,165,1.0,66.13856060606064,3.594955918560607
+floor persist|regime,eval,cqr|regime,1,trans:startup->recipe_change,100,1.0,63.98450000000002,3.5506578124999995
+floor persist|regime,eval,cqr|regime,1,trans:startup->off,38,0.6842105263157895,101.17197368421051,63.00646866776317
+floor persist|regime,eval,cqr|regime,1,trans:off->startup,302,0.7384105960264901,118.88750000000003,79.83033179842715
+floor persist|regime,eval,shift,1,trans:steady->recipe_change,121,0.06611570247933884,1.0,9.879389462809915
+floor persist|regime,eval,shift,1,trans:steady->startup,1,0.0,1.0,98.676125
+floor persist|regime,eval,shift,1,trans:steady->off,237,0.0,1.0,33.40399419831224
+floor persist|regime,eval,shift,1,trans:recipe_change->steady,189,1.0,41.36007936507933,0.3293269014550267
+floor persist|regime,eval,shift,1,trans:recipe_change->off,32,0.6875,51.727031249999975,48.023997363281254
+floor persist|regime,eval,shift,1,trans:startup->steady,165,1.0,65.93856060606062,3.5944559185606066
+floor persist|regime,eval,shift,1,trans:startup->recipe_change,100,1.0,63.784500000000016,3.5501578125
+floor persist|regime,eval,shift,1,trans:startup->off,38,0.6842105263157895,100.97197368421055,63.00596866776317
+floor persist|regime,eval,shift,1,trans:off->startup,302,0.7384105960264901,118.6875,79.83394603683776
+floor persist|regime,eval,shift|regime,1,trans:steady->recipe_change,121,0.06611570247933884,0.5,9.878643078512395
+floor persist|regime,eval,shift|regime,1,trans:steady->startup,1,0.0,0.5,98.66581249999999
+floor persist|regime,eval,shift|regime,1,trans:steady->off,237,0.0,0.5,33.43118169831224
+floor persist|regime,eval,shift|regime,1,trans:recipe_change->steady,189,1.0,44.31757936507936,0.49863499503968284
+floor persist|regime,eval,shift|regime,1,trans:recipe_change->off,32,0.6875,54.68453124999999,46.65220283203125
+floor persist|regime,eval,shift|regime,1,trans:startup->steady,165,1.0,54.141060606060634,4.091852556818182
+floor persist|regime,eval,shift|regime,1,trans:startup->recipe_change,100,1.0,51.98700000000004,4.043396875000001
+floor persist|regime,eval,shift|regime,1,trans:startup->off,38,0.7368421052631579,90.43052631578946,61.725258552631566
+floor persist|regime,eval,shift|regime,1,trans:off->startup,302,0.6324503311258278,103.29999999999997,87.434255794702
+floor persist|regime,eval,shift|regime+time,1,trans:steady->recipe_change,121,0.09090909090909091,1.190681818181818,9.876530952995868
+floor persist|regime,eval,shift|regime+time,1,trans:steady->startup,1,0.0,33.335,98.714021875
+floor persist|regime,eval,shift|regime+time,1,trans:steady->off,237,0.0379746835443038,2.7030801687763697,33.361306882911386
+floor persist|regime,eval,shift|regime+time,1,trans:recipe_change->steady,189,1.0,41.075410052910044,0.5013635995370375
+floor persist|regime,eval,shift|regime+time,1,trans:recipe_change->off,32,0.6875,60.070781249999996,46.11565927734375
+floor persist|regime,eval,shift|regime+time,1,trans:startup->steady,165,1.0,48.88639393939395,1.6941111174242427
+floor persist|regime,eval,shift|regime+time,1,trans:startup->recipe_change,100,1.0,47.07000000000001,1.6997025000000006
+floor persist|regime,eval,shift|regime+time,1,trans:startup->off,38,0.7894736842105263,106.96776315789474,41.475014226973684
+floor persist|regime,eval,shift|regime+time,1,trans:off->startup,302,0.7847682119205298,131.4566970198675,70.70856846543874
+floor persist|regime,eval,scale|regime,1,trans:steady->recipe_change,121,0.0743801652892562,1.190453963097246,9.871587020363503
+floor persist|regime,eval,scale|regime,1,trans:steady->startup,1,0.0,1.190453963097248,98.66445016188199
+floor persist|regime,eval,scale|regime,1,trans:steady->off,237,0.0,1.1904539630972455,33.405038123539924
+floor persist|regime,eval,scale|regime,1,trans:recipe_change->steady,189,1.0,47.47664174855136,0.472361129629296
+floor persist|regime,eval,scale|regime,1,trans:recipe_change->off,32,0.96875,61.77033926157606,46.08140122679019
+floor persist|regime,eval,scale|regime,1,trans:startup->steady,165,1.0,101.5482441771559,4.860216674711033
+floor persist|regime,eval,scale|regime,1,trans:startup->recipe_change,100,1.0,99.3941835710953,4.698880357844513
+floor persist|regime,eval,scale|regime,1,trans:startup->off,38,0.9736842105263158,148.909351148743,50.10964334339613
+floor persist|regime,eval,scale|regime,1,trans:off->startup,302,0.2947019867549669,79.18799977033851,83.67070251232171
+floor persist|regime,eval,scale+shift|regime,1,trans:steady->recipe_change,121,0.06611570247933884,0.5000000000000051,9.878643078512397
+floor persist|regime,eval,scale+shift|regime,1,trans:steady->startup,1,0.0,0.5000000000000071,98.66581249999999
+floor persist|regime,eval,scale+shift|regime,1,trans:steady->off,237,0.0,0.5000000000000047,33.43118169831224
+floor persist|regime,eval,scale+shift|regime,1,trans:recipe_change->steady,189,1.0,45.10772486772486,0.5057451019471172
+floor persist|regime,eval,scale+shift|regime,1,trans:recipe_change->off,32,0.96875,59.401422380749544,45.740155469190015
+floor persist|regime,eval,scale+shift|regime,1,trans:startup->steady,165,1.0,54.14106060606066,1.53593686545008
+floor persist|regime,eval,scale+shift|regime,1,trans:startup->recipe_change,100,1.0,51.98700000000007,1.3464173918934381
+floor persist|regime,eval,scale+shift|regime,1,trans:startup->off,38,0.9736842105263158,101.62072020922669,60.842712969707186
+floor persist|regime,eval,scale+shift|regime,1,trans:off->startup,302,0.6324503311258278,103.29999999999997,87.434255794702
+floor persist|regime,eval,aci(0.005),1,trans:steady->recipe_change,121,0.09090909090909091,1.180991735537187,9.868658574380165
+floor persist|regime,eval,aci(0.005),1,trans:steady->startup,1,0.0,1.2000000000000028,98.65962499999999
+floor persist|regime,eval,aci(0.005),1,trans:steady->off,237,0.0,1.9954641350210962,33.36666984440928
+floor persist|regime,eval,aci(0.005),1,trans:recipe_change->steady,189,1.0,41.5423677248677,0.3787962714947096
+floor persist|regime,eval,aci(0.005),1,trans:recipe_change->off,32,0.53125,51.795781249999976,48.02464580078125
+floor persist|regime,eval,aci(0.005),1,trans:startup->steady,165,1.0,66.08401515151517,3.5994195549242423
+floor persist|regime,eval,aci(0.005),1,trans:startup->recipe_change,100,1.0,63.98450000000002,3.5500765624999993
+floor persist|regime,eval,aci(0.005),1,trans:startup->off,38,0.631578947368421,101.0825,63.02476800986842
+floor persist|regime,eval,aci(0.005),1,trans:off->startup,302,0.7384105960264901,118.83783112582785,79.71482641763245
+floor persist|regime,eval,aci(0.02),1,trans:steady->recipe_change,121,0.256198347107438,8.502479338842978,9.8175423553719
+floor persist|regime,eval,aci(0.02),1,trans:steady->startup,1,0.0,1.2000000000000028,98.664125
+floor persist|regime,eval,aci(0.02),1,trans:steady->off,237,0.0759493670886076,30.450738396624473,32.98549320938819
+floor persist|regime,eval,aci(0.02),1,trans:recipe_change->steady,189,1.0,102.46394179894176,0.5891033564814823
+floor persist|regime,eval,aci(0.02),1,trans:recipe_change->off,32,0.5,69.48296874999997,47.982032128906255
+floor persist|regime,eval,aci(0.02),1,trans:startup->steady,165,1.0,165.06974242424243,3.902637301136363
+floor persist|regime,eval,aci(0.02),1,trans:startup->recipe_change,100,1.0,187.39845000000003,3.7846907499999998
+floor persist|regime,eval,aci(0.02),1,trans:startup->off,38,0.7894736842105263,214.516052631579,62.18986134868421
+floor persist|regime,eval,aci(0.02),1,trans:off->startup,302,0.8211920529801324,186.19935430463582,79.26855506001655
+floor persist|regime+time,eval,none,1,trans:steady->recipe_change,121,0.11570247933884298,2.823553719008267,9.870092510330577
+floor persist|regime+time,eval,none,1,trans:steady->startup,1,0.0,1.9750000000000014,98.633609375
+floor persist|regime+time,eval,none,1,trans:steady->off,237,0.02531645569620253,3.682341772151899,33.340829443565404
+floor persist|regime+time,eval,none,1,trans:recipe_change->steady,189,1.0,26.658677248677243,0.2930256944444447
+floor persist|regime+time,eval,none,1,trans:recipe_change->off,32,0.5625,54.008593749999996,45.59880595703125
+floor persist|regime+time,eval,none,1,trans:startup->steady,165,1.0,22.801303030303014,0.1325611174242424
+floor persist|regime+time,eval,none,1,trans:startup->recipe_change,100,1.0,22.375999999999976,0.16464500000000004
+floor persist|regime+time,eval,none,1,trans:startup->off,38,0.8157894736842105,115.00546052631577,44.92541953124999
+floor persist|regime+time,eval,none,1,trans:off->startup,302,0.8112582781456954,130.7605877483443,67.58783025144866
+floor persist|regime+time,eval,cqr,1,trans:steady->recipe_change,121,0.11570247933884298,2.823553719008267,9.870092510330577
+floor persist|regime+time,eval,cqr,1,trans:steady->startup,1,0.0,1.9750000000000014,98.633609375
+floor persist|regime+time,eval,cqr,1,trans:steady->off,237,0.02531645569620253,3.682341772151899,33.340829443565404
+floor persist|regime+time,eval,cqr,1,trans:recipe_change->steady,189,1.0,26.658677248677243,0.2930256944444447
+floor persist|regime+time,eval,cqr,1,trans:recipe_change->off,32,0.5625,54.008593749999996,45.59880595703125
+floor persist|regime+time,eval,cqr,1,trans:startup->steady,165,1.0,22.801303030303014,0.1325611174242424
+floor persist|regime+time,eval,cqr,1,trans:startup->recipe_change,100,1.0,22.375999999999976,0.16464500000000004
+floor persist|regime+time,eval,cqr,1,trans:startup->off,38,0.8157894736842105,115.00546052631577,44.92541953124999
+floor persist|regime+time,eval,cqr,1,trans:off->startup,302,0.8112582781456954,130.7605877483443,67.58783025144866
+floor persist|regime+time,eval,cqr|regime,1,trans:steady->recipe_change,121,0.08264462809917356,2.4235537190082757,9.880642097107437
+floor persist|regime+time,eval,cqr|regime,1,trans:steady->startup,1,0.0,1.57500000000001,98.64510937499999
+floor persist|regime+time,eval,cqr|regime,1,trans:steady->off,237,0.0,3.2823417721519084,33.3523294435654
+floor persist|regime+time,eval,cqr|regime,1,trans:recipe_change->steady,189,1.0,35.79518518518517,0.30424990079365094
+floor persist|regime+time,eval,cqr|regime,1,trans:recipe_change->off,32,0.6875,62.58359374999999,45.512591113281246
+floor persist|regime+time,eval,cqr|regime,1,trans:startup->steady,165,1.0,22.959484848484834,0.1308599810606062
+floor persist|regime+time,eval,cqr|regime,1,trans:startup->recipe_change,100,1.0,22.534999999999986,0.1633443750000002
+floor persist|regime+time,eval,cqr|regime,1,trans:startup->off,38,0.8157894736842105,115.12388157894733,44.931506702302634
+floor persist|regime+time,eval,cqr|regime,1,trans:off->startup,302,0.8112582781456954,130.7605877483443,67.58783025144866
+floor persist|regime+time,eval,shift,1,trans:steady->recipe_change,121,0.11570247933884298,2.823553719008267,9.870092510330577
+floor persist|regime+time,eval,shift,1,trans:steady->startup,1,0.0,1.9750000000000014,98.633609375
+floor persist|regime+time,eval,shift,1,trans:steady->off,237,0.02531645569620253,3.682341772151899,33.340829443565404
+floor persist|regime+time,eval,shift,1,trans:recipe_change->steady,189,1.0,26.658677248677243,0.2930256944444447
+floor persist|regime+time,eval,shift,1,trans:recipe_change->off,32,0.5625,54.008593749999996,45.59880595703125
+floor persist|regime+time,eval,shift,1,trans:startup->steady,165,1.0,22.801303030303014,0.1325611174242424
+floor persist|regime+time,eval,shift,1,trans:startup->recipe_change,100,1.0,22.375999999999976,0.16464500000000004
+floor persist|regime+time,eval,shift,1,trans:startup->off,38,0.8157894736842105,115.00546052631577,44.92541953124999
+floor persist|regime+time,eval,shift,1,trans:off->startup,302,0.8112582781456954,130.7605877483443,67.58783025144866
+floor persist|regime+time,eval,shift|regime,1,trans:steady->recipe_change,121,0.0743801652892562,2.323553719008267,9.87629757231405
+floor persist|regime+time,eval,shift|regime,1,trans:steady->startup,1,0.0,1.4750000000000014,98.634921875
+floor persist|regime+time,eval,shift|regime,1,trans:steady->off,237,0.0,3.182341772151899,33.36259974947257
+floor persist|regime+time,eval,shift|regime,1,trans:recipe_change->steady,189,1.0,34.026439153439156,0.32035286706349264
+floor persist|regime+time,eval,shift|regime,1,trans:recipe_change->off,32,0.78125,58.9514375,45.1299925
+floor persist|regime+time,eval,shift|regime,1,trans:startup->steady,165,0.9757575757575757,23.27781818181819,0.14776969696969705
+floor persist|regime+time,eval,shift|regime,1,trans:startup->recipe_change,100,0.98,22.89100000000001,0.17856437500000022
+floor persist|regime+time,eval,shift|regime,1,trans:startup->off,38,0.8157894736842105,114.92677631578947,44.81188528782896
+floor persist|regime+time,eval,shift|regime,1,trans:off->startup,302,0.8112582781456954,130.7605877483443,67.58783025144866
+floor persist|regime+time,eval,shift|regime+time,1,trans:steady->recipe_change,121,0.09090909090909091,1.1873760330578509,9.876528886880166
+floor persist|regime+time,eval,shift|regime+time,1,trans:steady->startup,1,0.0,33.33500000000001,98.714021875
+floor persist|regime+time,eval,shift|regime+time,1,trans:steady->off,237,0.0379746835443038,2.6963291139240484,33.36147143987342
+floor persist|regime+time,eval,shift|regime+time,1,trans:recipe_change->steady,189,1.0,40.618862433862425,0.5211828869047623
+floor persist|regime+time,eval,shift|regime+time,1,trans:recipe_change->off,32,0.75,61.57875,45.697548242187494
+floor persist|regime+time,eval,shift|regime+time,1,trans:startup->steady,165,1.0,23.283606060606058,0.16346513257575807
+floor persist|regime+time,eval,shift|regime+time,1,trans:startup->recipe_change,100,1.0,22.873999999999995,0.19585750000000043
+floor persist|regime+time,eval,shift|regime+time,1,trans:startup->off,38,0.8157894736842105,100.93124999999999,43.218119103618434
+floor persist|regime+time,eval,shift|regime+time,1,trans:off->startup,302,0.7847682119205298,131.4566970198675,70.70856846543874
+floor persist|regime+time,eval,scale|regime,1,trans:steady->recipe_change,121,0.09917355371900827,2.8010922623427903,9.870451558753441
+floor persist|regime+time,eval,scale|regime,1,trans:steady->startup,1,0.0,1.9592888142642124,98.63417728961731
+floor persist|regime+time,eval,scale|regime,1,trans:steady->off,237,0.0,3.653048630113958,33.34187982387493
+floor persist|regime+time,eval,scale|regime,1,trans:recipe_change->steady,189,1.0,28.400036531233415,0.3319663720944181
+floor persist|regime+time,eval,scale|regime,1,trans:recipe_change->off,32,0.75,58.96418671218556,44.807521759302446
+floor persist|regime+time,eval,scale|regime,1,trans:startup->steady,165,1.0,22.619917963504477,0.13192254134230344
+floor persist|regime+time,eval,scale|regime,1,trans:startup->recipe_change,100,1.0,22.19799823188656,0.16405875400870937
+floor persist|regime+time,eval,scale|regime,1,trans:startup->off,38,0.02631578947368421,114.09058855114671,45.01168850237468
+floor persist|regime+time,eval,scale|regime,1,trans:off->startup,302,0.804635761589404,129.72038325161762,67.69629289536353
+floor persist|regime+time,eval,scale+shift|regime,1,trans:steady->recipe_change,121,0.0743801652892562,2.30904729309509,9.876315244727149
+floor persist|regime+time,eval,scale+shift|regime,1,trans:steady->startup,1,0.0,1.4672438450165117,98.63516761087182
+floor persist|regime+time,eval,scale+shift|regime,1,trans:steady->off,237,0.0,3.1610036608662577,33.36314532098465
+floor persist|regime+time,eval,scale+shift|regime,1,trans:recipe_change->steady,189,1.0,30.398104409753813,0.33694286050431305
+floor persist|regime+time,eval,scale+shift|regime,1,trans:recipe_change->off,32,0.78125,59.644001829347715,44.672935583783094
+floor persist|regime+time,eval,scale+shift|regime,1,trans:startup->steady,165,0.9757575757575757,23.378300344804305,0.15526233269169354
+floor persist|regime+time,eval,scale+shift|regime,1,trans:startup->recipe_change,100,0.98,22.994622230579445,0.1843219390548466
+floor persist|regime+time,eval,scale+shift|regime,1,trans:startup->off,38,0.8157894736842105,114.36150491446334,44.82845525969418
+floor persist|regime+time,eval,scale+shift|regime,1,trans:off->startup,302,0.804635761589404,129.72038325161762,67.69629289536353
+floor persist|regime+time,eval,aci(0.005),1,trans:steady->recipe_change,121,0.4132231404958678,15.25239669421487,9.630952737603305
+floor persist|regime+time,eval,aci(0.005),1,trans:steady->startup,1,0.0,10.189999999999984,98.4934
+floor persist|regime+time,eval,aci(0.005),1,trans:steady->off,237,0.004219409282700422,16.55962025316455,32.88481145833334
+floor persist|regime+time,eval,aci(0.005),1,trans:recipe_change->steady,189,1.0,36.33359788359787,0.5516406746031748
+floor persist|regime+time,eval,aci(0.005),1,trans:recipe_change->off,32,0.3125,54.64554687499999,45.352084619140626
+floor persist|regime+time,eval,aci(0.005),1,trans:startup->steady,165,1.0,29.091060606060598,0.23691865530302994
+floor persist|regime+time,eval,aci(0.005),1,trans:startup->recipe_change,100,1.0,25.29699999999999,0.21267743749999987
+floor persist|regime+time,eval,aci(0.005),1,trans:startup->off,38,0.7105263157894737,115.39967105263156,45.01141986019737
+floor persist|regime+time,eval,aci(0.005),1,trans:off->startup,302,0.8112582781456954,130.71356788079464,66.49036915873346
+floor persist|regime+time,eval,aci(0.02),1,trans:steady->recipe_change,121,0.5702479338842975,28.461322314049582,9.432854183884299
+floor persist|regime+time,eval,aci(0.02),1,trans:steady->startup,1,0.0,10.189999999999984,98.4934
+floor persist|regime+time,eval,aci(0.02),1,trans:steady->off,237,0.10548523206751055,38.32939873417721,32.22755129878692
+floor persist|regime+time,eval,aci(0.02),1,trans:recipe_change->steady,189,1.0,45.26038359788359,0.863205861441799
+floor persist|regime+time,eval,aci(0.02),1,trans:recipe_change->off,32,0.375,55.44671874999999,45.03237060546875
+floor persist|regime+time,eval,aci(0.02),1,trans:startup->steady,165,1.0,101.32828787878788,0.45579222537878755
+floor persist|regime+time,eval,aci(0.02),1,trans:startup->recipe_change,100,1.0,55.2936,0.3076495312499999
+floor persist|regime+time,eval,aci(0.02),1,trans:startup->off,38,0.8157894736842105,207.62493421052628,45.255424300986846
+floor persist|regime+time,eval,aci(0.02),1,trans:off->startup,302,0.847682119205298,171.28290562913898,65.6993021678394
+floor persist|regime,eval,none,2,trans:steady->recipe_change,138,0.057971014492753624,1.100000000000002,12.974424818840578
+floor persist|regime,eval,none,2,trans:steady->off,194,0.0,1.1000000000000014,39.39627899484536
+floor persist|regime,eval,none,2,trans:recipe_change->steady,155,0.9935483870967742,47.60722580645156,0.5267650000000001
+floor persist|regime,eval,none,2,trans:recipe_change->off,52,0.5769230769230769,57.03346153846148,54.50005552884615
+floor persist|regime,eval,none,2,trans:startup->steady,186,1.0,69.42142473118275,3.596787079973118
+floor persist|regime,eval,none,2,trans:startup->recipe_change,70,1.0,68.06107142857135,3.646797098214285
+floor persist|regime,eval,none,2,trans:startup->off,72,0.9444444444444444,88.96458333333327,37.36625963541667
+floor persist|regime,eval,none,2,trans:off->startup,328,0.8871951219512195,115.17999999999994,74.5301594512195
+floor persist|regime,eval,cqr,2,trans:steady->recipe_change,138,0.057971014492753624,1.100000000000002,12.974424818840578
+floor persist|regime,eval,cqr,2,trans:steady->off,194,0.0,1.1000000000000014,39.39627899484536
+floor persist|regime,eval,cqr,2,trans:recipe_change->steady,155,0.9935483870967742,47.60722580645156,0.5267650000000001
+floor persist|regime,eval,cqr,2,trans:recipe_change->off,52,0.5769230769230769,57.03346153846148,54.50005552884615
+floor persist|regime,eval,cqr,2,trans:startup->steady,186,1.0,69.42142473118275,3.596787079973118
+floor persist|regime,eval,cqr,2,trans:startup->recipe_change,70,1.0,68.06107142857135,3.646797098214285
+floor persist|regime,eval,cqr,2,trans:startup->off,72,0.9444444444444444,88.96458333333327,37.36625963541667
+floor persist|regime,eval,cqr,2,trans:off->startup,328,0.8871951219512195,115.17999999999994,74.5301594512195
+floor persist|regime,eval,cqr|regime,2,trans:steady->recipe_change,138,0.050724637681159424,0.7000000000000122,12.985290760869564
+floor persist|regime,eval,cqr|regime,2,trans:steady->off,194,0.0,0.7000000000000105,39.407778994845366
+floor persist|regime,eval,cqr|regime,2,trans:recipe_change->steady,155,0.9935483870967742,47.60722580645156,0.5127456451612901
+floor persist|regime,eval,cqr|regime,2,trans:recipe_change->off,52,0.5769230769230769,57.03346153846148,54.62870264423078
+floor persist|regime,eval,cqr|regime,2,trans:startup->steady,186,1.0,71.71392473118273,3.5908838709677413
+floor persist|regime,eval,cqr|regime,2,trans:startup->recipe_change,70,1.0,70.35357142857137,3.644058482142857
+floor persist|regime,eval,cqr|regime,2,trans:startup->off,72,0.9444444444444444,91.38444444444437,37.39326163194445
+floor persist|regime,eval,cqr|regime,2,trans:off->startup,328,0.8871951219512195,115.17999999999994,74.5301594512195
+floor persist|regime,eval,shift,2,trans:steady->recipe_change,138,0.057971014492753624,0.9000000000000086,12.980627717391304
+floor persist|regime,eval,shift,2,trans:steady->off,194,0.0,0.9000000000000066,39.39577899484536
+floor persist|regime,eval,shift,2,trans:recipe_change->steady,155,0.9935483870967742,47.40722580645156,0.5263940322580646
+floor persist|regime,eval,shift,2,trans:recipe_change->off,52,0.5769230769230769,56.833461538461506,54.49955552884615
+floor persist|regime,eval,shift,2,trans:startup->steady,186,1.0,69.22142473118274,3.5962870799731186
+floor persist|regime,eval,shift,2,trans:startup->recipe_change,70,1.0,67.86107142857138,3.6462970982142857
+floor persist|regime,eval,shift,2,trans:startup->off,72,0.9444444444444444,88.76458333333328,37.365759635416666
+floor persist|regime,eval,shift,2,trans:off->startup,328,0.8841463414634146,114.97999999999992,74.53271737804877
+floor persist|regime,eval,shift|regime,2,trans:steady->recipe_change,138,0.050724637681159424,0.5000000000000029,12.989151268115943
+floor persist|regime,eval,shift|regime,2,trans:steady->off,194,0.0,0.5000000000000008,39.42015399484536
+floor persist|regime,eval,shift|regime,2,trans:recipe_change->steady,155,0.9870967741935484,40.487225806451605,0.45708999999999994
+floor persist|regime,eval,shift|regime,2,trans:recipe_change->off,52,0.5769230769230769,50.007884615384604,55.50259651442308
+floor persist|regime,eval,shift|regime,2,trans:startup->steady,186,1.0,48.49892473118281,3.1106319892473118
+floor persist|regime,eval,shift|regime,2,trans:startup->recipe_change,70,1.0,47.13857142857144,3.1738419642857134
+floor persist|regime,eval,shift|regime,2,trans:startup->off,72,1.0,68.25416666666668,38.33617864583333
+floor persist|regime,eval,shift|regime,2,trans:off->startup,328,0.9451219512195121,139.50999999999976,67.99656661585365
+floor persist|regime,eval,shift|regime+time,2,trans:steady->recipe_change,138,0.07971014492753623,2.3860144927536266,12.99116535326087
+floor persist|regime,eval,shift|regime+time,2,trans:steady->off,194,0.020618556701030927,3.32688144329897,39.28702015141753
+floor persist|regime,eval,shift|regime+time,2,trans:recipe_change->steady,155,0.9870967741935484,37.409354838709675,0.490149072580645
+floor persist|regime,eval,shift|regime+time,2,trans:recipe_change->off,52,0.5192307692307693,54.09480769230769,53.788450120192316
+floor persist|regime,eval,shift|regime+time,2,trans:startup->steady,186,0.978494623655914,30.795806451612904,0.5250294018817206
+floor persist|regime,eval,shift|regime+time,2,trans:startup->recipe_change,70,0.8285714285714286,29.152,0.6083592857142854
+floor persist|regime,eval,shift|regime+time,2,trans:startup->off,72,0.3472222222222222,51.65238715277778,33.37800684136285
+floor persist|regime,eval,shift|regime+time,2,trans:off->startup,328,0.8414634146341463,127.75490853658536,64.61791011814024
+floor persist|regime,eval,scale|regime,2,trans:steady->recipe_change,138,0.050724637681159424,1.0912494661724714,12.974821381446969
+floor persist|regime,eval,scale|regime,2,trans:steady->off,194,0.0,1.0912494661724732,39.3968035296856
+floor persist|regime,eval,scale|regime,2,trans:recipe_change->steady,155,0.9935483870967742,51.407410424701425,0.5827057557487016
+floor persist|regime,eval,scale|regime,2,trans:recipe_change->off,52,0.7884615384615384,62.925390567535295,53.61388704231014
+floor persist|regime,eval,scale|regime,2,trans:startup->steady,186,1.0,123.16222679498148,5.514041180868832
+floor persist|regime,eval,scale|regime,2,trans:startup->recipe_change,70,1.0,121.80187349237013,5.455697549066372
+floor persist|regime,eval,scale|regime,2,trans:startup->off,72,1.0,142.91746873046534,27.600539517954434
+floor persist|regime,eval,scale|regime,2,trans:off->startup,328,0.9451219512195121,139.4480750499542,73.39638473219567
+floor persist|regime,eval,scale+shift|regime,2,trans:steady->recipe_change,138,0.050724637681159424,0.5000000000000007,12.989151268115942
+floor persist|regime,eval,scale+shift|regime,2,trans:steady->off,194,0.0,0.5000000000000022,39.42015399484536
+floor persist|regime,eval,scale+shift|regime,2,trans:recipe_change->steady,155,0.9870967741935484,42.55758844032811,0.42728013514712715
+floor persist|regime,eval,scale+shift|regime,2,trans:recipe_change->off,52,0.7884615384615384,54.32760918840916,55.52013352241559
+floor persist|regime,eval,scale+shift|regime,2,trans:startup->steady,186,1.0,48.49892473118283,1.4753157844631466
+floor persist|regime,eval,scale+shift|regime,2,trans:startup->recipe_change,70,1.0,47.13857142857147,1.4443324405499496
+floor persist|regime,eval,scale+shift|regime,2,trans:startup->off,72,1.0,68.25416666666669,42.60040933354453
+floor persist|regime,eval,scale+shift|regime,2,trans:off->startup,328,0.9451219512195121,139.50999999999976,67.99656661585365
+floor persist|regime,eval,aci(0.005),2,trans:steady->recipe_change,138,0.21739130434782608,9.973442028985517,12.865063111413043
+floor persist|regime,eval,aci(0.005),2,trans:steady->off,194,0.0,3.9308505154639213,39.3061471810567
+floor persist|regime,eval,aci(0.005),2,trans:recipe_change->steady,155,0.9935483870967742,78.97372580645157,0.600781925403226
+floor persist|regime,eval,aci(0.005),2,trans:recipe_change->off,52,0.5192307692307693,64.44596153846148,53.86662548076924
+floor persist|regime,eval,aci(0.005),2,trans:startup->steady,186,1.0,72.94775537634403,3.6109290742607527
+floor persist|regime,eval,aci(0.005),2,trans:startup->recipe_change,70,1.0,126.05332142857135,3.693708861607142
+floor persist|regime,eval,aci(0.005),2,trans:startup->off,72,0.9305555555555556,95.04291666666661,37.09875451388889
+floor persist|regime,eval,aci(0.005),2,trans:off->startup,328,0.8932926829268293,136.29420731707307,74.42369056783537
+floor persist|regime,eval,aci(0.02),2,trans:steady->recipe_change,138,0.32608695652173914,73.05456521739131,12.903549048913044
+floor persist|regime,eval,aci(0.02),2,trans:steady->off,194,0.12371134020618557,58.32548969072165,39.016710180412375
+floor persist|regime,eval,aci(0.02),2,trans:recipe_change->steady,155,0.9935483870967742,245.54006451612898,1.2524125806451614
+floor persist|regime,eval,aci(0.02),2,trans:recipe_change->off,52,0.6538461538461539,239.40413461538452,53.20283191105769
+floor persist|regime,eval,aci(0.02),2,trans:startup->steady,186,1.0,180.37654569892467,3.754281039986559
+floor persist|regime,eval,aci(0.02),2,trans:startup->recipe_change,70,1.0,203.60253571428566,3.871371495535714
+floor persist|regime,eval,aci(0.02),2,trans:startup->off,72,1.0,326.7051736111111,38.10776868489583
+floor persist|regime,eval,aci(0.02),2,trans:off->startup,328,0.9176829268292683,277.4179954268292,74.38652690072409
+floor persist|regime+time,eval,none,2,trans:steady->recipe_change,138,0.10144927536231885,3.1055797101449207,12.968572010869567
+floor persist|regime+time,eval,none,2,trans:steady->off,194,0.020618556701030927,3.1781314432989625,39.34770198936855
+floor persist|regime+time,eval,none,2,trans:recipe_change->steady,155,0.9870967741935484,37.99414516129032,0.5508090826612903
+floor persist|regime+time,eval,none,2,trans:recipe_change->off,52,0.5769230769230769,58.032403846153834,52.28867157451923
+floor persist|regime+time,eval,none,2,trans:startup->steady,186,0.9838709677419355,33.488454301075265,0.15689748823924757
+floor persist|regime+time,eval,none,2,trans:startup->recipe_change,70,0.9142857142857143,32.760214285714284,0.3196076339285715
+floor persist|regime+time,eval,none,2,trans:startup->off,72,0.7638888888888888,74.46184027777774,32.36094108072918
+floor persist|regime+time,eval,none,2,trans:off->startup,328,0.8323170731707317,119.69820884146341,63.72279811833079
+floor persist|regime+time,eval,cqr,2,trans:steady->recipe_change,138,0.10144927536231885,3.1055797101449207,12.968572010869567
+floor persist|regime+time,eval,cqr,2,trans:steady->off,194,0.020618556701030927,3.1781314432989625,39.34770198936855
+floor persist|regime+time,eval,cqr,2,trans:recipe_change->steady,155,0.9870967741935484,37.99414516129032,0.5508090826612903
+floor persist|regime+time,eval,cqr,2,trans:recipe_change->off,52,0.5769230769230769,58.032403846153834,52.28867157451923
+floor persist|regime+time,eval,cqr,2,trans:startup->steady,186,0.9838709677419355,33.488454301075265,0.15689748823924757
+floor persist|regime+time,eval,cqr,2,trans:startup->recipe_change,70,0.9142857142857143,32.760214285714284,0.3196076339285715
+floor persist|regime+time,eval,cqr,2,trans:startup->off,72,0.7638888888888888,74.46184027777774,32.36094108072918
+floor persist|regime+time,eval,cqr,2,trans:off->startup,328,0.8323170731707317,119.69820884146341,63.72279811833079
+floor persist|regime+time,eval,cqr|regime,2,trans:steady->recipe_change,138,0.09420289855072464,2.705579710144939,12.979213768115942
+floor persist|regime+time,eval,cqr|regime,2,trans:steady->off,194,0.0,2.7781314432989803,39.35920198936856
+floor persist|regime+time,eval,cqr|regime,2,trans:recipe_change->steady,155,0.9870967741935484,37.99414516129032,0.546270372983871
+floor persist|regime+time,eval,cqr|regime,2,trans:recipe_change->off,52,0.5769230769230769,58.032403846153834,52.34245522836539
+floor persist|regime+time,eval,cqr|regime,2,trans:startup->steady,186,0.978494623655914,33.08845430107528,0.1560124075940864
+floor persist|regime+time,eval,cqr|regime,2,trans:startup->recipe_change,70,0.9,32.360214285714285,0.3215576339285713
+floor persist|regime+time,eval,cqr|regime,2,trans:startup->off,72,0.25,74.12434027777775,32.3911103515625
+floor persist|regime+time,eval,cqr|regime,2,trans:off->startup,328,0.8323170731707317,119.69820884146341,63.72279811833079
+floor persist|regime+time,eval,shift,2,trans:steady->recipe_change,138,0.10144927536231885,3.1055797101449207,12.968572010869567
+floor persist|regime+time,eval,shift,2,trans:steady->off,194,0.020618556701030927,3.1781314432989625,39.34770198936855
+floor persist|regime+time,eval,shift,2,trans:recipe_change->steady,155,0.9870967741935484,37.99414516129032,0.5508090826612903
+floor persist|regime+time,eval,shift,2,trans:recipe_change->off,52,0.5769230769230769,58.032403846153834,52.28867157451923
+floor persist|regime+time,eval,shift,2,trans:startup->steady,186,0.9838709677419355,33.488454301075265,0.15689748823924757
+floor persist|regime+time,eval,shift,2,trans:startup->recipe_change,70,0.9142857142857143,32.760214285714284,0.3196076339285715
+floor persist|regime+time,eval,shift,2,trans:startup->off,72,0.7638888888888888,74.46184027777774,32.36094108072918
+floor persist|regime+time,eval,shift,2,trans:off->startup,328,0.8323170731707317,119.69820884146341,63.72279811833079
+floor persist|regime+time,eval,shift|regime,2,trans:steady->recipe_change,138,0.09420289855072464,2.7055797101449297,12.981083333333334
+floor persist|regime+time,eval,shift|regime,2,trans:steady->off,194,0.0,2.7781314432989714,39.366689102770614
+floor persist|regime+time,eval,shift|regime,2,trans:recipe_change->steady,155,0.967741935483871,37.19414516129032,0.5479098891129028
+floor persist|regime+time,eval,shift|regime,2,trans:recipe_change->off,52,0.5769230769230769,57.23240384615384,52.31741195913461
+floor persist|regime+time,eval,shift|regime,2,trans:startup->steady,186,0.9086021505376344,33.088454301075274,0.15681953125000045
+floor persist|regime+time,eval,shift|regime,2,trans:startup->recipe_change,70,0.8285714285714286,32.36021428571428,0.32280763392857154
+floor persist|regime+time,eval,shift|regime,2,trans:startup->off,72,0.7638888888888888,74.06184027777775,32.367246636284726
+floor persist|regime+time,eval,shift|regime,2,trans:off->startup,328,0.8384146341463414,127.6967088414634,63.649124924733236
+floor persist|regime+time,eval,shift|regime+time,2,trans:steady->recipe_change,138,0.07971014492753623,2.427681159420291,12.991191394927537
+floor persist|regime+time,eval,shift|regime+time,2,trans:steady->off,194,0.02577319587628866,3.3419587628865983,39.286652641752575
+floor persist|regime+time,eval,shift|regime+time,2,trans:recipe_change->steady,155,0.9870967741935484,34.113474999999994,0.49424271219758054
+floor persist|regime+time,eval,shift|regime+time,2,trans:recipe_change->off,52,0.5769230769230769,53.0990048076923,52.9957032481971
+floor persist|regime+time,eval,shift|regime+time,2,trans:startup->steady,186,0.978494623655914,24.527163978494624,0.11693599630376375
+floor persist|regime+time,eval,shift|regime+time,2,trans:startup->recipe_change,70,0.8285714285714286,23.561357142857144,0.2807892410714284
+floor persist|regime+time,eval,shift|regime+time,2,trans:startup->off,72,0.3055555555555556,55.447951388888896,33.2321962890625
+floor persist|regime+time,eval,shift|regime+time,2,trans:off->startup,328,0.8414634146341463,127.75490853658536,64.61791011814024
+floor persist|regime+time,eval,scale|regime,2,trans:steady->recipe_change,138,0.10144927536231885,3.080874728047004,12.968998992101245
+floor persist|regime+time,eval,scale|regime,2,trans:steady->off,194,0.0,3.152849309932673,39.348612955781206
+floor persist|regime+time,eval,scale|regime,2,trans:recipe_change->steady,155,0.9870967741935484,37.691900568124964,0.5477985958192648
+floor persist|regime+time,eval,scale|regime,2,trans:recipe_change->off,52,0.0,57.5707542889279,52.34885124113067
+floor persist|regime+time,eval,scale|regime,2,trans:startup->steady,186,0.9838709677419355,35.13559855347332,0.16415986959362144
+floor persist|regime+time,eval,scale|regime,2,trans:startup->recipe_change,70,0.9142857142857143,34.202146863098605,0.3259622384051527
+floor persist|regime+time,eval,scale|regime,2,trans:startup->off,72,0.8472222222222222,78.22966274683948,31.744487326598207
+floor persist|regime+time,eval,scale|regime,2,trans:off->startup,328,0.8323170731707317,118.74600590913455,63.801163755098905
+floor persist|regime+time,eval,scale+shift|regime,2,trans:steady->recipe_change,138,0.09420289855072464,2.6880342557240806,12.981137281988444
+floor persist|regime+time,eval,scale+shift|regime,2,trans:steady->off,194,0.0,2.7600088376097496,39.36711441763124
+floor persist|regime+time,eval,scale+shift|regime,2,trans:recipe_change->steady,155,0.967741935483871,37.25600899761895,0.5463534025511487
+floor persist|regime+time,eval,scale+shift|regime,2,trans:recipe_change->off,52,0.46153846153846156,57.17152567860148,52.34236368803541
+floor persist|regime+time,eval,scale+shift|regime,2,trans:startup->steady,186,0.9193548387096774,34.687632810580446,0.1645917583539295
+floor persist|regime+time,eval,scale+shift|regime,2,trans:startup->recipe_change,70,0.8428571428571429,33.75418112020573,0.33048206802303737
+floor persist|regime+time,eval,scale+shift|regime,2,trans:startup->off,72,0.8472222222222222,77.78169700394659,31.75276919251212
+floor persist|regime+time,eval,scale+shift|regime,2,trans:off->startup,328,0.8384146341463414,127.6457198872195,63.71180810250424
+floor persist|regime+time,eval,aci(0.005),2,trans:steady->recipe_change,138,0.391304347826087,22.159764492753627,12.698340477807971
+floor persist|regime+time,eval,aci(0.005),2,trans:steady->off,194,0.010309278350515464,21.102396907216498,38.757115625000004
+floor persist|regime+time,eval,aci(0.005),2,trans:recipe_change->steady,155,0.9935483870967742,73.216,0.8371651814516128
+floor persist|regime+time,eval,aci(0.005),2,trans:recipe_change->off,52,0.5384615384615384,69.18413461538461,51.19292530048075
+floor persist|regime+time,eval,aci(0.005),2,trans:startup->steady,186,1.0,57.75315860215055,0.26480136928763454
+floor persist|regime+time,eval,aci(0.005),2,trans:startup->recipe_change,70,1.0,96.73428571428572,0.4278718750000001
+floor persist|regime+time,eval,aci(0.005),2,trans:startup->off,72,0.7777777777777778,201.34670138888885,32.23410705295139
+floor persist|regime+time,eval,aci(0.005),2,trans:off->startup,328,0.8445121951219512,168.90271341463415,62.84470085746951
+floor persist|regime+time,eval,aci(0.02),2,trans:steady->recipe_change,138,0.5434782608695652,131.08389492753625,12.776376234148552
+floor persist|regime+time,eval,aci(0.02),2,trans:steady->off,194,0.21649484536082475,98.83920103092784,38.16000075708763
+floor persist|regime+time,eval,aci(0.02),2,trans:recipe_change->steady,155,0.9935483870967742,260.92103225806454,1.589222741935484
+floor persist|regime+time,eval,aci(0.02),2,trans:recipe_change->off,52,0.6730769230769231,212.4027403846154,51.06991331129809
+floor persist|regime+time,eval,aci(0.02),2,trans:startup->steady,186,1.0,178.6133870967742,0.7513199596774196
+floor persist|regime+time,eval,aci(0.02),2,trans:startup->recipe_change,70,1.0,184.4049285714286,0.7183400446428575
+floor persist|regime+time,eval,aci(0.02),2,trans:startup->off,72,0.9305555555555556,322.35559027777776,31.824440993923613
+floor persist|regime+time,eval,aci(0.02),2,trans:off->startup,328,0.850609756097561,256.7256402439025,62.482798742378044
+floor persist|regime,eval,none,3,trans:steady->recipe_change,110,0.1,0.9999999999999858,10.55980681818182
+floor persist|regime,eval,none,3,trans:steady->off,198,0.0,0.9999999999999859,42.45948358585858
+floor persist|regime,eval,none,3,trans:recipe_change->steady,114,1.0,43.77934210526313,0.4039433936403513
+floor persist|regime,eval,none,3,trans:recipe_change->off,32,0.6875,52.79562499999997,49.061032226562496
+floor persist|regime,eval,none,3,trans:startup->steady,194,1.0,68.41752577319588,4.083426159793814
+floor persist|regime,eval,none,3,trans:startup->recipe_change,36,1.0,61.59722222222222,3.956698958333332
+floor persist|regime,eval,none,3,trans:startup->off,63,0.8888888888888888,94.35714285714288,43.740410912698415
+floor persist|regime,eval,none,3,trans:off->startup,291,0.8316151202749141,118.16250000000002,76.98530925150342
+floor persist|regime,eval,cqr,3,trans:steady->recipe_change,110,0.1,0.9999999999999858,10.55980681818182
+floor persist|regime,eval,cqr,3,trans:steady->off,198,0.0,0.9999999999999859,42.45948358585858
+floor persist|regime,eval,cqr,3,trans:recipe_change->steady,114,1.0,43.77934210526313,0.4039433936403513
+floor persist|regime,eval,cqr,3,trans:recipe_change->off,32,0.6875,52.79562499999997,49.061032226562496
+floor persist|regime,eval,cqr,3,trans:startup->steady,194,1.0,68.41752577319588,4.083426159793814
+floor persist|regime,eval,cqr,3,trans:startup->recipe_change,36,1.0,61.59722222222222,3.956698958333332
+floor persist|regime,eval,cqr,3,trans:startup->off,63,0.8888888888888888,94.35714285714288,43.740410912698415
+floor persist|regime,eval,cqr,3,trans:off->startup,291,0.8316151202749141,118.16250000000002,76.98530925150342
+floor persist|regime,eval,cqr|regime,3,trans:steady->recipe_change,110,0.1,1.0000000000000284,10.55980681818182
+floor persist|regime,eval,cqr|regime,3,trans:steady->off,198,0.0,1.0000000000000282,42.45948358585858
+floor persist|regime,eval,cqr|regime,3,trans:recipe_change->steady,114,1.0,48.43114035087718,0.4444546600877198
+floor persist|regime,eval,cqr|regime,3,trans:recipe_change->off,32,0.6875,57.98984375,48.71354912109375
+floor persist|regime,eval,cqr|regime,3,trans:startup->steady,194,1.0,68.41752577319588,4.080709664948452
+floor persist|regime,eval,cqr|regime,3,trans:startup->recipe_change,36,1.0,61.59722222222222,3.954157291666666
+floor persist|regime,eval,cqr|regime,3,trans:startup->off,63,0.8888888888888888,94.35714285714288,43.7472125
+floor persist|regime,eval,cqr|regime,3,trans:off->startup,291,0.8316151202749141,118.16250000000002,76.98530925150342
+floor persist|regime,eval,shift,3,trans:steady->recipe_change,110,0.1,0.9000000000000129,10.561357954545453
+floor persist|regime,eval,shift,3,trans:steady->off,198,0.0,0.9000000000000136,42.45942108585859
+floor persist|regime,eval,shift,3,trans:recipe_change->steady,114,1.0,43.67934210526314,0.4038808936403513
+floor persist|regime,eval,shift,3,trans:recipe_change->off,32,0.6875,52.69562499999999,49.060969726562504
+floor persist|regime,eval,shift,3,trans:startup->steady,194,1.0,68.31752577319591,4.083363659793814
+floor persist|regime,eval,shift,3,trans:startup->recipe_change,36,1.0,61.49722222222226,3.956636458333332
+floor persist|regime,eval,shift,3,trans:startup->off,63,0.8888888888888888,94.25714285714287,43.74034841269842
+floor persist|regime,eval,shift,3,trans:off->startup,291,0.8281786941580757,118.06250000000003,76.98567093535223
+floor persist|regime,eval,shift|regime,3,trans:steady->recipe_change,110,0.10909090909090909,1.1000000000000016,10.553471590909089
+floor persist|regime,eval,shift|regime,3,trans:steady->off,198,0.0,1.1000000000000023,42.45242108585859
+floor persist|regime,eval,shift|regime,3,trans:recipe_change->steady,114,1.0,42.45679824561401,0.5721638980263161
+floor persist|regime,eval,shift|regime,3,trans:recipe_change->off,32,0.78125,52.690234374999974,47.05686147460938
+floor persist|regime,eval,shift|regime,3,trans:startup->steady,194,1.0,51.69002577319576,4.207004268685567
+floor persist|regime,eval,shift|regime,3,trans:startup->recipe_change,36,1.0,44.86972222222209,4.076281076388891
+floor persist|regime,eval,shift|regime,3,trans:startup->off,63,0.8888888888888888,77.62964285714276,43.71543747519841
+floor persist|regime,eval,shift|regime,3,trans:off->startup,291,0.6735395189003437,102.10000000000002,83.86663509450172
+floor persist|regime,eval,shift|regime+time,3,trans:steady->recipe_change,110,0.12727272727272726,1.4023636363636391,10.551382727272726
+floor persist|regime,eval,shift|regime+time,3,trans:steady->off,198,0.0,1.4462373737373775,42.44362217487374
+floor persist|regime,eval,shift|regime+time,3,trans:recipe_change->steady,114,1.0,44.99190789473684,0.395886115679825
+floor persist|regime,eval,shift|regime+time,3,trans:recipe_change->off,32,0.6875,53.10789062499998,47.45952133789062
+floor persist|regime,eval,shift|regime+time,3,trans:startup->steady,194,0.9948453608247423,46.755412371134035,1.2810006121134019
+floor persist|regime,eval,shift|regime+time,3,trans:startup->recipe_change,36,1.0,38.69930555555556,1.004323871527778
+floor persist|regime,eval,shift|regime+time,3,trans:startup->off,63,0.9523809523809523,84.11484126984128,35.64736969246032
+floor persist|regime,eval,shift|regime+time,3,trans:off->startup,291,0.6632302405498282,97.65201030927835,71.63120969716495
+floor persist|regime,eval,scale|regime,3,trans:steady->recipe_change,110,0.1,0.9920449692476886,10.560146082163786
+floor persist|regime,eval,scale|regime,3,trans:steady->off,198,0.0,0.9920449692476884,42.459932050717235
+floor persist|regime,eval,scale|regime,3,trans:recipe_change->steady,114,1.0,67.48315789473672,0.9102346491228069
+floor persist|regime,eval,scale|regime,3,trans:recipe_change->off,32,0.96875,82.00437499999987,43.953365234375
+floor persist|regime,eval,scale|regime,3,trans:startup->steady,194,1.0,81.64541136619953,4.931454418335866
+floor persist|regime,eval,scale|regime,3,trans:startup->recipe_change,36,1.0,74.82510781522586,4.599535198623936
+floor persist|regime,eval,scale|regime,3,trans:startup->off,63,0.9682539682539683,110.8501515735581,38.06080642986799
+floor persist|regime,eval,scale|regime,3,trans:off->startup,291,0.6048109965635738,96.05211666433279,78.81514306425849
+floor persist|regime,eval,scale+shift|regime,3,trans:steady->recipe_change,110,0.1,1.0999999999999963,10.553471590909089
+floor persist|regime,eval,scale+shift|regime,3,trans:steady->off,198,0.0,1.0999999999999965,42.45242108585859
+floor persist|regime,eval,scale+shift|regime,3,trans:recipe_change->steady,114,1.0,44.72565789473681,0.6066293037280708
+floor persist|regime,eval,scale+shift|regime,3,trans:recipe_change->off,32,0.96875,59.24687499999998,45.590398046875
+floor persist|regime,eval,scale+shift|regime,3,trans:startup->steady,194,1.0,51.69002577319577,2.614308808085025
+floor persist|regime,eval,scale+shift|regime,3,trans:startup->recipe_change,36,1.0,44.86972222222211,2.2197613185863023
+floor persist|regime,eval,scale+shift|regime,3,trans:startup->off,63,0.9682539682539683,80.89476598055437,46.31854497482318
+floor persist|regime,eval,scale+shift|regime,3,trans:off->startup,291,0.6735395189003437,102.10000000000002,83.86663509450172
+floor persist|regime,eval,aci(0.005),3,trans:steady->recipe_change,110,0.11818181818181818,2.1945454545454526,10.533959318181818
+floor persist|regime,eval,aci(0.005),3,trans:steady->off,198,0.0,1.8272727272727336,42.42643661616162
+floor persist|regime,eval,aci(0.005),3,trans:recipe_change->steady,114,1.0,43.6789692982456,0.4563471902412284
+floor persist|regime,eval,aci(0.005),3,trans:recipe_change->off,32,0.6875,52.70187499999997,49.055278320312496
+floor persist|regime,eval,aci(0.005),3,trans:startup->steady,194,1.0,68.38917525773196,4.0907763530927825
+floor persist|regime,eval,aci(0.005),3,trans:startup->recipe_change,36,1.0,61.59722222222222,3.9659517361111103
+floor persist|regime,eval,aci(0.005),3,trans:startup->off,63,0.8888888888888888,94.35714285714288,43.757785119047625
+floor persist|regime,eval,aci(0.005),3,trans:off->startup,291,0.8316151202749141,118.13707044673541,76.74903828930412
+floor persist|regime,eval,aci(0.02),3,trans:steady->recipe_change,110,0.3181818181818182,13.999045454545454,10.41345803977273
+floor persist|regime,eval,aci(0.02),3,trans:steady->off,198,0.07575757575757576,40.63078282828283,42.06930648674242
+floor persist|regime,eval,aci(0.02),3,trans:recipe_change->steady,114,1.0,150.33247807017543,0.9972897889254393
+floor persist|regime,eval,aci(0.02),3,trans:recipe_change->off,32,0.59375,97.74562499999999,49.0726384765625
+floor persist|regime,eval,aci(0.02),3,trans:startup->steady,194,1.0,179.63041237113404,4.2888742912371125
+floor persist|regime,eval,aci(0.02),3,trans:startup->recipe_change,36,1.0,153.46319444444444,4.039129079861111
+floor persist|regime,eval,aci(0.02),3,trans:startup->off,63,0.8888888888888888,94.74444444444444,43.77773392857143
+floor persist|regime,eval,aci(0.02),3,trans:off->startup,291,0.8556701030927835,158.97375429553264,76.23431815399485
+floor persist|regime+time,eval,none,3,trans:steady->recipe_change,110,0.18181818181818182,2.8599318181818214,10.558440866477271
+floor persist|regime+time,eval,none,3,trans:steady->off,198,0.0,1.8597601010101041,42.43333753945707
+floor persist|regime+time,eval,none,3,trans:recipe_change->steady,114,0.9912280701754386,30.802478070175432,0.3131542900219302
+floor persist|regime+time,eval,none,3,trans:recipe_change->off,32,0.5625,42.6784375,48.6068521484375
+floor persist|regime+time,eval,none,3,trans:startup->steady,194,0.9845360824742269,33.82701030927835,0.30179059278350534
+floor persist|regime+time,eval,none,3,trans:startup->recipe_change,36,1.0,34.25833333333335,0.33640798611111156
+floor persist|regime+time,eval,none,3,trans:startup->off,63,0.8095238095238095,90.52496031746028,34.91339516369048
+floor persist|regime+time,eval,none,3,trans:off->startup,291,0.7766323024054983,117.6655068728522,67.64142988079897
+floor persist|regime+time,eval,cqr,3,trans:steady->recipe_change,110,0.18181818181818182,2.8599318181818214,10.558440866477271
+floor persist|regime+time,eval,cqr,3,trans:steady->off,198,0.0,1.8597601010101041,42.43333753945707
+floor persist|regime+time,eval,cqr,3,trans:recipe_change->steady,114,0.9912280701754386,30.802478070175432,0.3131542900219302
+floor persist|regime+time,eval,cqr,3,trans:recipe_change->off,32,0.5625,42.6784375,48.6068521484375
+floor persist|regime+time,eval,cqr,3,trans:startup->steady,194,0.9845360824742269,33.82701030927835,0.30179059278350534
+floor persist|regime+time,eval,cqr,3,trans:startup->recipe_change,36,1.0,34.25833333333335,0.33640798611111156
+floor persist|regime+time,eval,cqr,3,trans:startup->off,63,0.8095238095238095,90.52496031746028,34.91339516369048
+floor persist|regime+time,eval,cqr,3,trans:off->startup,291,0.7766323024054983,117.6655068728522,67.64142988079897
+floor persist|regime+time,eval,cqr|regime,3,trans:steady->recipe_change,110,0.18181818181818182,2.8599318181818214,10.558440866477271
+floor persist|regime+time,eval,cqr|regime,3,trans:steady->off,198,0.0,1.8597601010101041,42.43333753945707
+floor persist|regime+time,eval,cqr|regime,3,trans:recipe_change->steady,114,1.0,38.847960526315795,0.3330675849780705
+floor persist|regime+time,eval,cqr|regime,3,trans:recipe_change->off,32,0.5625,50.918906250000006,48.469778222656245
+floor persist|regime+time,eval,cqr|regime,3,trans:startup->steady,194,0.9845360824742269,33.82701030927835,0.3023859536082476
+floor persist|regime+time,eval,cqr|regime,3,trans:startup->recipe_change,36,1.0,34.25833333333335,0.33715798611111153
+floor persist|regime+time,eval,cqr|regime,3,trans:startup->off,63,0.8095238095238095,90.52496031746028,34.91003802083334
+floor persist|regime+time,eval,cqr|regime,3,trans:off->startup,291,0.7766323024054983,117.6655068728522,67.64142988079897
+floor persist|regime+time,eval,shift,3,trans:steady->recipe_change,110,0.18181818181818182,2.8599318181818214,10.558440866477271
+floor persist|regime+time,eval,shift,3,trans:steady->off,198,0.0,1.8597601010101041,42.43333753945707
+floor persist|regime+time,eval,shift,3,trans:recipe_change->steady,114,0.9912280701754386,30.802478070175432,0.3131542900219302
+floor persist|regime+time,eval,shift,3,trans:recipe_change->off,32,0.5625,42.6784375,48.6068521484375
+floor persist|regime+time,eval,shift,3,trans:startup->steady,194,0.9845360824742269,33.82701030927835,0.30179059278350534
+floor persist|regime+time,eval,shift,3,trans:startup->recipe_change,36,1.0,34.25833333333335,0.33640798611111156
+floor persist|regime+time,eval,shift,3,trans:startup->off,63,0.8095238095238095,90.52496031746028,34.91339516369048
+floor persist|regime+time,eval,shift,3,trans:off->startup,291,0.7766323024054983,117.6655068728522,67.64142988079897
+floor persist|regime+time,eval,shift|regime,3,trans:steady->recipe_change,110,0.18181818181818182,2.8599318181818214,10.558440866477271
+floor persist|regime+time,eval,shift|regime,3,trans:steady->off,198,0.0,1.8597601010101041,42.43333753945707
+floor persist|regime+time,eval,shift|regime,3,trans:recipe_change->steady,114,0.9912280701754386,35.36133388157891,0.41386625034265345
+floor persist|regime+time,eval,shift|regime,3,trans:recipe_change->off,32,0.5625,47.97487890624997,47.62066888916016
+floor persist|regime+time,eval,shift|regime,3,trans:startup->steady,194,0.979381443298969,33.72701030927835,0.30064432989690737
+floor persist|regime+time,eval,shift|regime,3,trans:startup->recipe_change,36,1.0,34.15833333333333,0.33628993055555595
+floor persist|regime+time,eval,shift|regime,3,trans:startup->off,63,0.8095238095238095,90.42496031746028,34.92788226686509
+floor persist|regime+time,eval,shift|regime,3,trans:off->startup,291,0.7766323024054983,117.6655068728522,67.64142988079897
+floor persist|regime+time,eval,shift|regime+time,3,trans:steady->recipe_change,110,0.12727272727272726,1.4393636363636388,10.551405852272728
+floor persist|regime+time,eval,shift|regime+time,3,trans:steady->off,198,0.0,1.4873484848484877,42.44262009154041
+floor persist|regime+time,eval,shift|regime+time,3,trans:recipe_change->steady,114,0.9912280701754386,35.026315789473685,0.33381864035087766
+floor persist|regime+time,eval,shift|regime+time,3,trans:recipe_change->off,32,0.5625,42.04890624999999,48.24456845703125
+floor persist|regime+time,eval,shift|regime+time,3,trans:startup->steady,194,0.9845360824742269,33.84737113402062,0.30858553479381456
+floor persist|regime+time,eval,shift|regime+time,3,trans:startup->recipe_change,36,1.0,34.27986111111111,0.34360720486111157
+floor persist|regime+time,eval,shift|regime+time,3,trans:startup->off,63,0.8095238095238095,82.46996031746035,36.68670336805556
+floor persist|regime+time,eval,shift|regime+time,3,trans:off->startup,291,0.6632302405498282,97.65201030927834,71.63120969716495
+floor persist|regime+time,eval,scale|regime,3,trans:steady->recipe_change,110,0.17272727272727273,2.837180972618708,10.55877110907018
+floor persist|regime+time,eval,scale|regime,3,trans:steady->off,198,0.0,1.8449656522146716,42.4339939969189
+floor persist|regime+time,eval,scale|regime,3,trans:recipe_change->steady,114,1.0,46.94301244019763,0.5865267063053282
+floor persist|regime+time,eval,scale|regime,3,trans:recipe_change->off,32,0.78125,75.34305237658944,44.5062143230692
+floor persist|regime+time,eval,scale|regime,3,trans:startup->steady,194,0.979381443298969,33.55791540200973,0.30110386142708634
+floor persist|regime+time,eval,scale|regime,3,trans:startup->recipe_change,36,1.0,33.9858072381442,0.3357128738666776
+floor persist|regime+time,eval,scale|regime,3,trans:startup->off,63,0.0,89.80483147428433,35.00474115352376
+floor persist|regime+time,eval,scale|regime,3,trans:off->startup,291,0.7216494845360825,105.66434954428452,68.94116434078745
+floor persist|regime+time,eval,scale+shift|regime,3,trans:steady->recipe_change,110,0.17272727272727273,2.844340500295782,10.558399618173855
+floor persist|regime+time,eval,scale+shift|regime,3,trans:steady->off,198,0.0,1.8521251798917473,42.43352813043048
+floor persist|regime+time,eval,scale+shift|regime,3,trans:recipe_change->steady,114,0.9912280701754386,44.31290480009571,0.5447180534250976
+floor persist|regime+time,eval,scale+shift|regime,3,trans:recipe_change->off,32,0.78125,72.71294473648751,44.576509003879366
+floor persist|regime+time,eval,scale+shift|regime,3,trans:startup->steady,194,0.979381443298969,33.810893080764586,0.3031966158168007
+floor persist|regime+time,eval,scale+shift|regime,3,trans:startup->recipe_change,36,1.0,34.19819918673798,0.3386554322100096
+floor persist|regime+time,eval,scale+shift|regime,3,trans:startup->off,63,0.6666666666666666,90.05203384228156,34.97085769812794
+floor persist|regime+time,eval,scale+shift|regime,3,trans:off->startup,291,0.7216494845360825,105.66434954428452,68.94116434078745
+floor persist|regime+time,eval,aci(0.005),3,trans:steady->recipe_change,110,0.4727272727272727,15.676909090909088,10.27288622159091
+floor persist|regime+time,eval,aci(0.005),3,trans:steady->off,198,0.0,14.120568181818179,42.01480565814394
+floor persist|regime+time,eval,aci(0.005),3,trans:recipe_change->steady,114,1.0,36.11265350877193,0.5453719435307021
+floor persist|regime+time,eval,aci(0.005),3,trans:recipe_change->off,32,0.5625,42.9459375,48.3100044921875
+floor persist|regime+time,eval,aci(0.005),3,trans:startup->steady,194,0.9896907216494846,37.16827319587629,0.3700334568298972
+floor persist|regime+time,eval,aci(0.005),3,trans:startup->recipe_change,36,1.0,38.411111111111126,0.481079166666667
+floor persist|regime+time,eval,aci(0.005),3,trans:startup->off,63,0.8095238095238095,91.37321428571427,34.87667968750001
+floor persist|regime+time,eval,aci(0.005),3,trans:off->startup,291,0.7800687285223368,119.92251718213058,66.38486811103952
+floor persist|regime+time,eval,aci(0.02),3,trans:steady->recipe_change,110,0.6363636363636364,53.831454545454555,10.10060775568182
+floor persist|regime+time,eval,aci(0.02),3,trans:steady->off,198,0.08585858585858586,63.89858585858585,41.32140604482323
+floor persist|regime+time,eval,aci(0.02),3,trans:recipe_change->steady,114,1.0,93.82916666666667,0.8398634320175442
+floor persist|regime+time,eval,aci(0.02),3,trans:recipe_change->off,32,0.5625,92.08570312500001,47.907928173828125
+floor persist|regime+time,eval,aci(0.02),3,trans:startup->steady,194,0.9948453608247423,137.04688144329896,0.559146858891753
+floor persist|regime+time,eval,aci(0.02),3,trans:startup->recipe_change,36,1.0,48.77708333333333,0.5856280381944449
+floor persist|regime+time,eval,aci(0.02),3,trans:startup->off,63,0.8412698412698413,96.38694444444442,34.841153546626984
+floor persist|regime+time,eval,aci(0.02),3,trans:off->startup,291,0.7903780068728522,147.46631443298966,65.63855209944158
+floor persist|regime,eval,none,4,trans:steady->recipe_change,135,0.08888888888888889,1.0,9.135106481481483
+floor persist|regime,eval,none,4,trans:steady->startup,4,0.0,1.0,73.104875
+floor persist|regime,eval,none,4,trans:steady->off,229,0.0,1.0,40.37089574235808
+floor persist|regime,eval,none,4,trans:recipe_change->steady,178,0.9943820224719101,46.698426966292075,0.47034452247191033
+floor persist|regime,eval,none,4,trans:recipe_change->off,40,0.575,58.19612499999994,50.572676953125
+floor persist|regime,eval,none,4,trans:startup->steady,190,1.0,68.1744736842102,4.234170624999999
+floor persist|regime,eval,none,4,trans:startup->recipe_change,83,1.0,71.19524096385511,4.2972536521084335
+floor persist|regime,eval,none,4,trans:startup->off,43,0.9767441860465116,89.35127906976713,37.30867594476744
+floor persist|regime,eval,none,4,trans:off->startup,311,0.7877813504823151,114.89999999999998,80.60972889871383
+floor persist|regime,eval,cqr,4,trans:steady->recipe_change,135,0.08888888888888889,1.0,9.135106481481483
+floor persist|regime,eval,cqr,4,trans:steady->startup,4,0.0,1.0,73.104875
+floor persist|regime,eval,cqr,4,trans:steady->off,229,0.0,1.0,40.37089574235808
+floor persist|regime,eval,cqr,4,trans:recipe_change->steady,178,0.9943820224719101,46.698426966292075,0.47034452247191033
+floor persist|regime,eval,cqr,4,trans:recipe_change->off,40,0.575,58.19612499999994,50.572676953125
+floor persist|regime,eval,cqr,4,trans:startup->steady,190,1.0,68.1744736842102,4.234170624999999
+floor persist|regime,eval,cqr,4,trans:startup->recipe_change,83,1.0,71.19524096385511,4.2972536521084335
+floor persist|regime,eval,cqr,4,trans:startup->off,43,0.9767441860465116,89.35127906976713,37.30867594476744
+floor persist|regime,eval,cqr,4,trans:off->startup,311,0.7877813504823151,114.89999999999998,80.60972889871383
+floor persist|regime,eval,cqr|regime,4,trans:steady->recipe_change,135,0.05925925925925926,0.6000000000000227,9.139523148148148
+floor persist|regime,eval,cqr|regime,4,trans:steady->startup,4,0.0,0.6000000000000227,73.109625
+floor persist|regime,eval,cqr|regime,4,trans:steady->off,229,0.0,0.6000000000000227,40.375645742358074
+floor persist|regime,eval,cqr|regime,4,trans:recipe_change->steady,178,1.0,53.867415730337086,0.5022261235955053
+floor persist|regime,eval,cqr|regime,4,trans:recipe_change->off,40,0.7,67.17000000000003,50.208113125
+floor persist|regime,eval,cqr|regime,4,trans:startup->steady,190,1.0,68.1744736842102,4.228444309210525
+floor persist|regime,eval,cqr|regime,4,trans:startup->recipe_change,83,1.0,71.19524096385511,4.290844013554217
+floor persist|regime,eval,cqr|regime,4,trans:startup->off,43,0.9767441860465116,89.35127906976713,37.32950152616279
+floor persist|regime,eval,cqr|regime,4,trans:off->startup,311,0.7877813504823151,114.89999999999998,80.60972889871383
+floor persist|regime,eval,shift,4,trans:steady->recipe_change,135,0.08888888888888889,0.8000000000000114,9.137981481481482
+floor persist|regime,eval,shift,4,trans:steady->startup,4,0.0,0.8000000000000114,73.1085
+floor persist|regime,eval,shift,4,trans:steady->off,229,0.0,0.8000000000000114,40.370770742358076
+floor persist|regime,eval,shift,4,trans:recipe_change->steady,178,0.9943820224719101,46.498426966292094,0.47024761235955065
+floor persist|regime,eval,shift,4,trans:recipe_change->off,40,0.575,57.99612499999995,50.572551953125
+floor persist|regime,eval,shift,4,trans:startup->steady,190,1.0,67.9744736842102,4.234045625
+floor persist|regime,eval,shift,4,trans:startup->recipe_change,83,1.0,70.99524096385508,4.297128652108433
+floor persist|regime,eval,shift,4,trans:startup->off,43,0.9767441860465116,89.15127906976711,37.30855094476744
+floor persist|regime,eval,shift,4,trans:off->startup,311,0.7877813504823151,114.70000000000003,80.61066499196141
+floor persist|regime,eval,shift|regime,4,trans:steady->recipe_change,135,0.05925925925925926,0.5000000000000073,9.140312499999999
+floor persist|regime,eval,shift|regime,4,trans:steady->startup,4,0.0,0.5000000000000053,73.1101875
+floor persist|regime,eval,shift|regime,4,trans:steady->off,229,0.0,0.500000000000008,40.37808324235809
+floor persist|regime,eval,shift|regime,4,trans:recipe_change->steady,178,1.0,56.00342696629212,0.4443653441011241
+floor persist|regime,eval,shift|regime,4,trans:recipe_change->off,40,0.575,67.50112499999999,50.972042578125
+floor persist|regime,eval,shift|regime,4,trans:startup->steady,190,1.0,53.96447368421052,4.911593388157895
+floor persist|regime,eval,shift|regime,4,trans:startup->recipe_change,83,1.0,56.98524096385542,4.982245820783133
+floor persist|regime,eval,shift|regime,4,trans:startup->off,43,0.9767441860465116,75.14127906976744,36.23240734011629
+floor persist|regime,eval,shift|regime,4,trans:off->startup,311,0.7459807073954984,109.7874999999999,81.32051417303053
+floor persist|regime,eval,shift|regime+time,4,trans:steady->recipe_change,135,0.05925925925925926,0.972444444444448,9.140804074074072
+floor persist|regime,eval,shift|regime+time,4,trans:steady->startup,4,0.0,0.5868750000000036,73.109335546875
+floor persist|regime,eval,shift|regime+time,4,trans:steady->off,229,0.0,3.7881768558951987,40.30304965201966
+floor persist|regime,eval,shift|regime+time,4,trans:recipe_change->steady,178,0.9943820224719101,43.401123595505595,0.3855075842696631
+floor persist|regime,eval,shift|regime+time,4,trans:recipe_change->off,40,0.575,56.65723437499996,51.44458866210938
+floor persist|regime,eval,shift|regime+time,4,trans:startup->steady,190,0.9947368421052631,46.42289473684204,1.3168805592105264
+floor persist|regime,eval,shift|regime+time,4,trans:startup->recipe_change,83,0.9759036144578314,49.41120481927705,1.372041792168675
+floor persist|regime,eval,shift|regime+time,4,trans:startup->off,43,1.0,76.41058139534881,31.79227202034884
+floor persist|regime,eval,shift|regime+time,4,trans:off->startup,311,0.7717041800643086,118.93749196141478,75.91907439710612
+floor persist|regime,eval,scale|regime,4,trans:steady->recipe_change,135,0.07407407407407407,0.9920449692477009,9.135469503417246
+floor persist|regime,eval,scale|regime,4,trans:steady->startup,4,0.0,0.9920449692477016,73.1052339707627
+floor persist|regime,eval,scale|regime,4,trans:steady->off,229,0.0,0.9920449692477017,40.37134420721674
+floor persist|regime,eval,scale|regime,4,trans:recipe_change->steady,178,0.9943820224719101,49.9234308127172,0.556455977141584
+floor persist|regime,eval,scale|regime,4,trans:recipe_change->off,40,0.85,65.37163373076146,49.21841467193023
+floor persist|regime,eval,scale|regime,4,trans:startup->steady,190,1.0,89.48735608651818,5.54351805415191
+floor persist|regime,eval,scale|regime,4,trans:startup->recipe_change,83,1.0,92.50812336616312,5.764769728830836
+floor persist|regime,eval,scale|regime,4,trans:startup->off,43,1.0,110.78044054184258,30.069702339484724
+floor persist|regime,eval,scale|regime,4,trans:off->startup,311,0.7813504823151125,113.98596696656092,80.68213883954539
+floor persist|regime,eval,scale+shift|regime,4,trans:steady->recipe_change,135,0.05925925925925926,0.5000000000000144,9.1403125
+floor persist|regime,eval,scale+shift|regime,4,trans:steady->startup,4,0.0,0.5000000000000115,73.1101875
+floor persist|regime,eval,scale+shift|regime,4,trans:steady->off,229,0.0,0.500000000000015,40.37808324235809
+floor persist|regime,eval,scale+shift|regime,4,trans:recipe_change->steady,178,1.0,57.039869057173064,0.4561671709357842
+floor persist|regime,eval,scale+shift|regime,4,trans:recipe_change->off,40,0.85,72.48807197521732,50.13849494943006
+floor persist|regime,eval,scale+shift|regime,4,trans:startup->steady,190,1.0,53.964473684210496,2.689643707617734
+floor persist|regime,eval,scale+shift|regime,4,trans:startup->recipe_change,83,1.0,56.9852409638554,3.014249686274178
+floor persist|regime,eval,scale+shift|regime,4,trans:startup->off,43,1.0,75.25755813953486,40.01939643085171
+floor persist|regime,eval,scale+shift|regime,4,trans:off->startup,311,0.7459807073954984,109.7874999999999,81.32051417303053
+floor persist|regime,eval,aci(0.005),4,trans:steady->recipe_change,135,0.17037037037037037,2.060000000000002,9.09088287037037
+floor persist|regime,eval,aci(0.005),4,trans:steady->startup,4,0.0,1.0,73.0840625
+floor persist|regime,eval,aci(0.005),4,trans:steady->off,229,0.0,1.6471615720524069,40.33286189956332
+floor persist|regime,eval,aci(0.005),4,trans:recipe_change->steady,178,0.9943820224719101,46.72463483146063,0.5755113939606743
+floor persist|regime,eval,aci(0.005),4,trans:recipe_change->off,40,0.275,58.038624999999946,50.542972265625004
+floor persist|regime,eval,aci(0.005),4,trans:startup->steady,190,1.0,70.19763157894704,4.245002861842105
+floor persist|regime,eval,aci(0.005),4,trans:startup->recipe_change,83,1.0,71.19765060240933,4.303712989457831
+floor persist|regime,eval,aci(0.005),4,trans:startup->off,43,0.9767441860465116,89.35127906976713,37.315960828488365
+floor persist|regime,eval,aci(0.005),4,trans:off->startup,311,0.7877813504823151,115.46467845659164,80.4154515976688
+floor persist|regime,eval,aci(0.02),4,trans:steady->recipe_change,135,0.362962962962963,30.925925925925927,9.008354629629629
+floor persist|regime,eval,aci(0.02),4,trans:steady->startup,4,0.0,8.34999999999999,72.8788125
+floor persist|regime,eval,aci(0.02),4,trans:steady->off,229,0.03056768558951965,17.772314410480355,40.12089961790393
+floor persist|regime,eval,aci(0.02),4,trans:recipe_change->steady,178,1.0,93.82938202247186,0.7270104634831462
+floor persist|regime,eval,aci(0.02),4,trans:recipe_change->off,40,0.45,96.62674999999996,49.959067968750006
+floor persist|regime,eval,aci(0.02),4,trans:startup->steady,190,1.0,190.90384210526284,4.445467828947368
+floor persist|regime,eval,aci(0.02),4,trans:startup->recipe_change,83,1.0,115.00837349397561,4.3465640436746975
+floor persist|regime,eval,aci(0.02),4,trans:startup->off,43,0.9767441860465116,105.18988372092994,37.32441984011628
+floor persist|regime,eval,aci(0.02),4,trans:off->startup,311,0.8295819935691319,176.3938906752412,79.90863122990353
+floor persist|regime+time,eval,none,4,trans:steady->recipe_change,135,0.15555555555555556,3.6056296296296355,9.130434999999999
+floor persist|regime+time,eval,none,4,trans:steady->startup,4,0.0,8.521875000000005,73.11015429687501
+floor persist|regime+time,eval,none,4,trans:steady->off,229,0.004366812227074236,2.172718340611356,40.334558822325334
+floor persist|regime+time,eval,none,4,trans:recipe_change->steady,178,1.0,37.47372191011234,0.43294776158707876
+floor persist|regime+time,eval,none,4,trans:recipe_change->off,40,0.6,62.756874999999965,48.379943046875
+floor persist|regime+time,eval,none,4,trans:startup->steady,190,0.9947368421052631,35.098000000000006,0.36811651315789484
+floor persist|regime+time,eval,none,4,trans:startup->recipe_change,83,0.9879518072289156,35.69897590361447,0.2869260165662656
+floor persist|regime+time,eval,none,4,trans:startup->off,43,0.6046511627906976,76.51616279069766,33.42792202034884
+floor persist|regime+time,eval,none,4,trans:off->startup,311,0.797427652733119,121.69957395498389,69.82245976185692
+floor persist|regime+time,eval,cqr,4,trans:steady->recipe_change,135,0.15555555555555556,3.6056296296296355,9.130434999999999
+floor persist|regime+time,eval,cqr,4,trans:steady->startup,4,0.0,8.521875000000005,73.11015429687501
+floor persist|regime+time,eval,cqr,4,trans:steady->off,229,0.004366812227074236,2.172718340611356,40.334558822325334
+floor persist|regime+time,eval,cqr,4,trans:recipe_change->steady,178,1.0,37.47372191011234,0.43294776158707876
+floor persist|regime+time,eval,cqr,4,trans:recipe_change->off,40,0.6,62.756874999999965,48.379943046875
+floor persist|regime+time,eval,cqr,4,trans:startup->steady,190,0.9947368421052631,35.098000000000006,0.36811651315789484
+floor persist|regime+time,eval,cqr,4,trans:startup->recipe_change,83,0.9879518072289156,35.69897590361447,0.2869260165662656
+floor persist|regime+time,eval,cqr,4,trans:startup->off,43,0.6046511627906976,76.51616279069766,33.42792202034884
+floor persist|regime+time,eval,cqr,4,trans:off->startup,311,0.797427652733119,121.69957395498389,69.82245976185692
+floor persist|regime+time,eval,cqr|regime,4,trans:steady->recipe_change,135,0.13333333333333333,3.4056296296296313,9.132476666666667
+floor persist|regime+time,eval,cqr|regime,4,trans:steady->startup,4,0.0,8.321875000000006,73.112529296875
+floor persist|regime+time,eval,cqr|regime,4,trans:steady->off,229,0.0,1.9727183406113546,40.33693382232533
+floor persist|regime+time,eval,cqr|regime,4,trans:recipe_change->steady,178,1.0,49.05532303370789,0.4420055389747192
+floor persist|regime+time,eval,cqr|regime,4,trans:recipe_change->off,40,0.625,74.83625000000004,48.293729687500004
+floor persist|regime+time,eval,cqr|regime,4,trans:startup->steady,190,0.9947368421052631,35.098000000000006,0.3687086184210527
+floor persist|regime+time,eval,cqr|regime,4,trans:startup->recipe_change,83,0.9879518072289156,35.69897590361447,0.28731457078313305
+floor persist|regime+time,eval,cqr|regime,4,trans:startup->off,43,0.6046511627906976,76.51616279069766,33.424651671511626
+floor persist|regime+time,eval,cqr|regime,4,trans:off->startup,311,0.797427652733119,121.69957395498389,69.82245976185692
+floor persist|regime+time,eval,shift,4,trans:steady->recipe_change,135,0.15555555555555556,3.6056296296296355,9.130434999999999
+floor persist|regime+time,eval,shift,4,trans:steady->startup,4,0.0,8.521875000000005,73.11015429687501
+floor persist|regime+time,eval,shift,4,trans:steady->off,229,0.004366812227074236,2.172718340611356,40.334558822325334
+floor persist|regime+time,eval,shift,4,trans:recipe_change->steady,178,1.0,37.47372191011234,0.43294776158707876
+floor persist|regime+time,eval,shift,4,trans:recipe_change->off,40,0.6,62.756874999999965,48.379943046875
+floor persist|regime+time,eval,shift,4,trans:startup->steady,190,0.9947368421052631,35.098000000000006,0.36811651315789484
+floor persist|regime+time,eval,shift,4,trans:startup->recipe_change,83,0.9879518072289156,35.69897590361447,0.2869260165662656
+floor persist|regime+time,eval,shift,4,trans:startup->off,43,0.6046511627906976,76.51616279069766,33.42792202034884
+floor persist|regime+time,eval,shift,4,trans:off->startup,311,0.797427652733119,121.69957395498389,69.82245976185692
+floor persist|regime+time,eval,shift|regime,4,trans:steady->recipe_change,135,0.13333333333333333,3.3056296296296304,9.133080833333334
+floor persist|regime+time,eval,shift|regime,4,trans:steady->startup,4,0.0,8.221874999999999,73.113091796875
+floor persist|regime+time,eval,shift|regime,4,trans:steady->off,229,0.0,1.8727183406113523,40.33937132232533
+floor persist|regime+time,eval,shift|regime,4,trans:recipe_change->steady,178,1.0,45.65265941011215,0.4396305736481741
+floor persist|regime+time,eval,shift|regime,4,trans:recipe_change->off,40,0.85,71.14425312499979,48.32283851757812
+floor persist|regime+time,eval,shift|regime,4,trans:startup->steady,190,0.9894736842105263,34.897999999999996,0.40080828947368413
+floor persist|regime+time,eval,shift|regime,4,trans:startup->recipe_change,83,0.9879518072289156,35.49897590361444,0.32405094126506084
+floor persist|regime+time,eval,shift|regime,4,trans:startup->off,43,0.6046511627906976,76.31616279069767,33.142871875000004
+floor persist|regime+time,eval,shift|regime,4,trans:off->startup,311,0.8167202572347267,127.88319895498387,69.79647913962019
+floor persist|regime+time,eval,shift|regime+time,4,trans:steady->recipe_change,135,0.08888888888888889,1.141000000000004,9.140414976851853
+floor persist|regime+time,eval,shift|regime+time,4,trans:steady->startup,4,0.0,1.1250000000000115,73.0872953125
+floor persist|regime+time,eval,shift|regime+time,4,trans:steady->off,229,0.0,3.796113537117907,40.30285619541485
+floor persist|regime+time,eval,shift|regime+time,4,trans:recipe_change->steady,178,1.0,36.870842696629204,0.35771716994382047
+floor persist|regime+time,eval,shift|regime+time,4,trans:recipe_change->off,40,0.725,65.76424999999998,48.87660421875
+floor persist|regime+time,eval,shift|regime+time,4,trans:startup->steady,190,0.9947368421052631,34.796947368421066,0.4445523684210527
+floor persist|regime+time,eval,shift|regime+time,4,trans:startup->recipe_change,83,0.963855421686747,35.39746987951808,0.3622036897590367
+floor persist|regime+time,eval,shift|regime+time,4,trans:startup->off,43,0.6046511627906976,71.8381976744186,32.77964128633721
+floor persist|regime+time,eval,shift|regime+time,4,trans:off->startup,311,0.7717041800643086,118.93749196141478,75.91907439710612
+floor persist|regime+time,eval,scale|regime,4,trans:steady->recipe_change,135,0.13333333333333333,3.5769467350445345,9.130802921645447
+floor persist|regime+time,eval,scale|regime,4,trans:steady->startup,4,0.0,8.454083222307768,73.11047127066871
+floor persist|regime+time,eval,scale|regime,4,trans:steady->off,229,0.0,2.1554342993957105,40.33529634850029
+floor persist|regime+time,eval,scale|regime,4,trans:recipe_change->steady,178,1.0,37.17561729991433,0.43026451623714335
+floor persist|regime+time,eval,scale|regime,4,trans:recipe_change->off,40,0.0,62.25764212945684,48.44207328449316
+floor persist|regime+time,eval,scale|regime,4,trans:startup->steady,190,0.9894736842105263,34.81879433065585,0.36743543116281907
+floor persist|regime+time,eval,scale|regime,4,trans:startup->recipe_change,83,0.9879518072289156,35.414989452475666,0.28625272774266686
+floor persist|regime+time,eval,scale|regime,4,trans:startup->off,43,0.0,75.90747436264984,33.50436419618463
+floor persist|regime+time,eval,scale|regime,4,trans:off->startup,311,0.7170418006430869,109.2869666185649,71.37633187484737
+floor persist|regime+time,eval,scale+shift|regime,4,trans:steady->recipe_change,135,0.13333333333333333,3.283310759646371,9.13311346516411
+floor persist|regime+time,eval,scale+shift|regime,4,trans:steady->startup,4,0.0,8.160447246909605,73.11306869310405
+floor persist|regime+time,eval,scale+shift|regime,4,trans:steady->off,229,0.0,1.8617983239975466,40.339679276839675
+floor persist|regime+time,eval,scale+shift|regime,4,trans:recipe_change->steady,178,1.0,45.72167630164503,0.43837143843771453
+floor persist|regime+time,eval,scale+shift|regime,4,trans:recipe_change->off,40,0.85,71.0696806531106,48.3545805551086
+floor persist|regime+time,eval,scale+shift|regime,4,trans:startup->steady,190,0.9894736842105263,35.03692364928821,0.4054056456989461
+floor persist|regime+time,eval,scale+shift|regime,4,trans:startup->recipe_change,83,0.9759036144578314,35.64457742058681,0.32584426195232247
+floor persist|regime+time,eval,scale+shift|regime,4,trans:startup->off,43,0.6046511627906976,76.10761472199935,33.149607180481496
+floor persist|regime+time,eval,scale+shift|regime,4,trans:off->startup,311,0.8167202572347267,128.84248835957965,71.26908587475168
+floor persist|regime+time,eval,aci(0.005),4,trans:steady->recipe_change,135,0.5481481481481482,18.42372222222222,8.819548090277776
+floor persist|regime+time,eval,aci(0.005),4,trans:steady->startup,4,0.0,17.92999999999999,72.66548125
+floor persist|regime+time,eval,aci(0.005),4,trans:steady->off,229,0.008733624454148471,14.842543668122268,39.83434005867904
+floor persist|regime+time,eval,aci(0.005),4,trans:recipe_change->steady,178,1.0,42.924494382022466,0.7050906250000001
+floor persist|regime+time,eval,aci(0.005),4,trans:recipe_change->off,40,0.275,64.52931249999999,47.710246601562496
+floor persist|regime+time,eval,aci(0.005),4,trans:startup->steady,190,0.9947368421052631,41.59323684210526,0.4619637993421054
+floor persist|regime+time,eval,aci(0.005),4,trans:startup->recipe_change,83,0.9879518072289156,38.87620481927712,0.3671793298192778
+floor persist|regime+time,eval,aci(0.005),4,trans:startup->off,43,0.6046511627906976,78.06116279069767,33.29237645348837
+floor persist|regime+time,eval,aci(0.005),4,trans:off->startup,311,0.797427652733119,122.89044212218647,68.74017961716238
+floor persist|regime+time,eval,aci(0.02),4,trans:steady->recipe_change,135,0.6962962962962963,38.60287037037036,8.692627025462963
+floor persist|regime+time,eval,aci(0.02),4,trans:steady->startup,4,0.0,34.31499999999999,72.14601875
+floor persist|regime+time,eval,aci(0.02),4,trans:steady->off,229,0.07423580786026202,46.47502183406113,39.34480695960699
+floor persist|regime+time,eval,aci(0.02),4,trans:recipe_change->steady,178,1.0,80.5166151685393,0.9364484813904496
+floor persist|regime+time,eval,aci(0.02),4,trans:recipe_change->off,40,0.3,73.3355625,46.9434827734375
+floor persist|regime+time,eval,aci(0.02),4,trans:startup->steady,190,0.9947368421052631,148.98573684210527,0.6779922039473686
+floor persist|regime+time,eval,aci(0.02),4,trans:startup->recipe_change,83,1.0,94.73996987951807,0.5232864646084344
+floor persist|regime+time,eval,aci(0.02),4,trans:startup->off,43,0.627906976744186,116.11453488372094,33.15559338662791
+floor persist|regime+time,eval,aci(0.02),4,trans:off->startup,311,0.8488745980707395,193.19623794212214,67.9664413585209
+floor persist|regime,eval,none,5,trans:steady->recipe_change,161,0.062111801242236024,0.9000000000000126,9.269696040372672
+floor persist|regime,eval,none,5,trans:steady->off,248,0.0,0.9000000000000129,35.68539717741936
+floor persist|regime,eval,none,5,trans:recipe_change->steady,166,1.0,48.231927710843316,0.4731801957831332
+floor persist|regime,eval,none,5,trans:recipe_change->off,37,0.7297297297297297,56.169121621621564,47.899812457770274
+floor persist|regime,eval,none,5,trans:startup->steady,240,1.0,64.26458333333335,4.263363802083332
+floor persist|regime,eval,none,5,trans:startup->recipe_change,45,1.0,58.837777777777774,3.9103791666666665
+floor persist|regime,eval,none,5,trans:startup->off,66,0.8636363636363636,90.11515151515152,42.7705018939394
+floor persist|regime,eval,none,5,trans:off->startup,351,0.8034188034188035,114.63750000000003,79.03440502581908
+floor persist|regime,eval,cqr,5,trans:steady->recipe_change,161,0.062111801242236024,0.9000000000000126,9.269696040372672
+floor persist|regime,eval,cqr,5,trans:steady->off,248,0.0,0.9000000000000129,35.68539717741936
+floor persist|regime,eval,cqr,5,trans:recipe_change->steady,166,1.0,48.231927710843316,0.4731801957831332
+floor persist|regime,eval,cqr,5,trans:recipe_change->off,37,0.7297297297297297,56.169121621621564,47.899812457770274
+floor persist|regime,eval,cqr,5,trans:startup->steady,240,1.0,64.26458333333335,4.263363802083332
+floor persist|regime,eval,cqr,5,trans:startup->recipe_change,45,1.0,58.837777777777774,3.9103791666666665
+floor persist|regime,eval,cqr,5,trans:startup->off,66,0.8636363636363636,90.11515151515152,42.7705018939394
+floor persist|regime,eval,cqr,5,trans:off->startup,351,0.8034188034188035,114.63750000000003,79.03440502581908
+floor persist|regime,eval,cqr|regime,5,trans:steady->recipe_change,161,0.062111801242236024,0.8999999999999844,9.269696040372672
+floor persist|regime,eval,cqr|regime,5,trans:steady->off,248,0.0,0.8999999999999846,35.68539717741936
+floor persist|regime,eval,cqr|regime,5,trans:recipe_change->steady,166,1.0,48.231927710843316,0.4671079066265067
+floor persist|regime,eval,cqr|regime,5,trans:recipe_change->off,37,0.7297297297297297,56.169121621621564,47.94181245777026
+floor persist|regime,eval,cqr|regime,5,trans:startup->steady,240,1.0,64.26458333333335,4.255013802083333
+floor persist|regime,eval,cqr|regime,5,trans:startup->recipe_change,45,1.0,58.837777777777774,3.9009902777777774
+floor persist|regime,eval,cqr|regime,5,trans:startup->off,66,0.8636363636363636,90.11515151515152,42.79366098484848
+floor persist|regime,eval,cqr|regime,5,trans:off->startup,351,0.8034188034188035,114.63750000000003,79.03440502581908
+floor persist|regime,eval,shift,5,trans:steady->recipe_change,161,0.062111801242236024,0.8999999999999985,9.269696040372672
+floor persist|regime,eval,shift,5,trans:steady->off,248,0.0,0.8999999999999988,35.68539717741936
+floor persist|regime,eval,shift,5,trans:recipe_change->steady,166,1.0,48.2319277108433,0.4731801957831332
+floor persist|regime,eval,shift,5,trans:recipe_change->off,37,0.7297297297297297,56.16912162162155,47.899812457770274
+floor persist|regime,eval,shift,5,trans:startup->steady,240,1.0,64.26458333333333,4.263363802083332
+floor persist|regime,eval,shift,5,trans:startup->recipe_change,45,1.0,58.83777777777775,3.9103791666666665
+floor persist|regime,eval,shift,5,trans:startup->off,66,0.8636363636363636,90.11515151515152,42.7705018939394
+floor persist|regime,eval,shift,5,trans:off->startup,351,0.8034188034188035,114.63750000000003,79.03440502581908
+floor persist|regime,eval,shift|regime,5,trans:steady->recipe_change,161,0.062111801242236024,0.7000000000000098,9.273654891304346
+floor persist|regime,eval,shift|regime,5,trans:steady->off,248,0.0,0.7000000000000102,35.69777217741936
+floor persist|regime,eval,shift|regime,5,trans:recipe_change->steady,166,1.0,43.41442771084336,0.47259681852409696
+floor persist|regime,eval,shift|regime,5,trans:recipe_change->off,37,0.7297297297297297,51.35162162162162,47.59165557432432
+floor persist|regime,eval,shift|regime,5,trans:startup->steady,240,1.0,55.264583333333334,4.026790885416667
+floor persist|regime,eval,shift|regime,5,trans:startup->recipe_change,45,1.0,49.83777777777775,3.670448611111111
+floor persist|regime,eval,shift|regime,5,trans:startup->off,66,0.8636363636363636,81.11515151515152,43.251126893939386
+floor persist|regime,eval,shift|regime,5,trans:off->startup,351,0.7977207977207977,112.955,79.25642869480058
+floor persist|regime,eval,shift|regime+time,5,trans:steady->recipe_change,161,0.18633540372670807,5.712965838509316,9.272078289984472
+floor persist|regime,eval,shift|regime+time,5,trans:steady->off,248,0.08870967741935484,4.124294354838707,35.61309431703629
+floor persist|regime,eval,shift|regime+time,5,trans:recipe_change->steady,166,1.0,40.133102409638525,0.32162889683734985
+floor persist|regime,eval,shift|regime+time,5,trans:recipe_change->off,37,0.6216216216216216,46.54689189189187,46.059717989864865
+floor persist|regime,eval,shift|regime+time,5,trans:startup->steady,240,0.9958333333333333,44.98041666666667,1.3379492187500002
+floor persist|regime,eval,shift|regime+time,5,trans:startup->recipe_change,45,1.0,40.13111111111111,0.9687958333333333
+floor persist|regime,eval,shift|regime+time,5,trans:startup->off,66,0.9393939393939394,81.9622727272727,34.414402746212126
+floor persist|regime,eval,shift|regime+time,5,trans:off->startup,351,0.7663817663817664,120.91575498575497,70.67045667735043
+floor persist|regime,eval,scale|regime,5,trans:steady->recipe_change,161,0.062111801242236024,0.8928404723229455,9.270051987853106
+floor persist|regime,eval,scale|regime,5,trans:steady->off,248,0.0,0.8928404723229452,35.685846139467436
+floor persist|regime,eval,scale|regime,5,trans:recipe_change->steady,166,1.0,53.63339039135291,0.6078126773714093
+floor persist|regime,eval,scale|regime,5,trans:recipe_change->off,37,0.9459459459459459,62.516872397330545,46.426193493770086
+floor persist|regime,eval,scale|regime,5,trans:startup->steady,240,1.0,83.78231622860717,5.5564479292517035
+floor persist|regime,eval,scale|regime,5,trans:startup->recipe_change,45,1.0,78.35551067305163,4.949324355094186
+floor persist|regime,eval,scale|regime,5,trans:startup->off,66,1.0,112.64197531951625,34.405729711846504
+floor persist|regime,eval,scale|regime,5,trans:off->startup,351,0.7977207977207977,113.72555516213342,79.10149581205562
+floor persist|regime,eval,scale+shift|regime,5,trans:steady->recipe_change,161,0.062111801242236024,0.7000000000000035,9.273654891304346
+floor persist|regime,eval,scale+shift|regime,5,trans:steady->off,248,0.0,0.7000000000000033,35.69777217741936
+floor persist|regime,eval,scale+shift|regime,5,trans:recipe_change->steady,166,1.0,44.8534939759036,0.484115749245877
+floor persist|regime,eval,scale+shift|regime,5,trans:recipe_change->off,37,0.9459459459459459,53.73697598188126,47.196134919741375
+floor persist|regime,eval,scale+shift|regime,5,trans:startup->steady,240,1.0,55.264583333333334,1.7837431279114369
+floor persist|regime,eval,scale+shift|regime,5,trans:startup->recipe_change,45,1.0,49.83777777777777,0.9938122364066188
+floor persist|regime,eval,scale+shift|regime,5,trans:startup->off,66,1.0,84.12424242424244,48.17749058518265
+floor persist|regime,eval,scale+shift|regime,5,trans:off->startup,351,0.7977207977207977,112.955,79.25642869480058
+floor persist|regime,eval,aci(0.005),5,trans:steady->recipe_change,161,0.11801242236024845,2.0473602484472093,9.235577969720497
+floor persist|regime,eval,aci(0.005),5,trans:steady->off,248,0.0,3.2491935483871006,35.618553931451615
+floor persist|regime,eval,aci(0.005),5,trans:recipe_change->steady,166,1.0,49.295120481927654,0.5264776920180729
+floor persist|regime,eval,aci(0.005),5,trans:recipe_change->off,37,0.3783783783783784,57.426283783783724,47.865780616554055
+floor persist|regime,eval,aci(0.005),5,trans:startup->steady,240,1.0,73.34609375,4.293750631510417
+floor persist|regime,eval,aci(0.005),5,trans:startup->recipe_change,45,1.0,62.02444444444444,3.9230462499999987
+floor persist|regime,eval,aci(0.005),5,trans:startup->off,66,0.8787878787878788,93.26515151515153,42.76752746212121
+floor persist|regime,eval,aci(0.005),5,trans:off->startup,351,0.8205128205128205,121.15991452991454,78.80445676638178
+floor persist|regime,eval,aci(0.02),5,trans:steady->recipe_change,161,0.36645962732919257,57.927639751552796,9.161214868012422
+floor persist|regime,eval,aci(0.02),5,trans:steady->off,248,0.06048387096774194,25.00104838709678,35.34707827620968
+floor persist|regime,eval,aci(0.02),5,trans:recipe_change->steady,166,1.0,115.66968373493971,0.7391902767319285
+floor persist|regime,eval,aci(0.02),5,trans:recipe_change->off,37,0.6486486486486487,140.4639189189188,47.90235726351351
+floor persist|regime,eval,aci(0.02),5,trans:startup->steady,240,1.0,141.72382291666665,4.565485540364583
+floor persist|regime,eval,aci(0.02),5,trans:startup->recipe_change,45,1.0,89.90944444444443,3.932496597222222
+floor persist|regime,eval,aci(0.02),5,trans:startup->off,66,0.8939393939393939,134.68352272727273,42.769655610795446
+floor persist|regime,eval,aci(0.02),5,trans:off->startup,351,0.8660968660968661,170.72617521367522,77.9311396412037
+floor persist|regime+time,eval,none,5,trans:steady->recipe_change,161,0.22981366459627328,2.00133540372671,9.264174747670806
+floor persist|regime+time,eval,none,5,trans:steady->off,248,0.0,1.1181451612903262,35.67820388104839
+floor persist|regime+time,eval,none,5,trans:recipe_change->steady,166,1.0,37.309533132530106,0.3403692112198799
+floor persist|regime+time,eval,none,5,trans:recipe_change->off,37,0.6216216216216216,55.73513513513513,46.807234121621626
+floor persist|regime+time,eval,none,5,trans:startup->steady,240,0.9958333333333333,33.84291666666666,0.5405118229166669
+floor persist|regime+time,eval,none,5,trans:startup->recipe_change,45,1.0,31.641333333333332,0.3225658333333335
+floor persist|regime+time,eval,none,5,trans:startup->off,66,0.7727272727272727,86.11401515151513,34.95619635416667
+floor persist|regime+time,eval,none,5,trans:off->startup,351,0.7692307692307693,119.57532763532758,69.83536876780626
+floor persist|regime+time,eval,cqr,5,trans:steady->recipe_change,161,0.22981366459627328,2.00133540372671,9.264174747670806
+floor persist|regime+time,eval,cqr,5,trans:steady->off,248,0.0,1.1181451612903262,35.67820388104839
+floor persist|regime+time,eval,cqr,5,trans:recipe_change->steady,166,1.0,37.309533132530106,0.3403692112198799
+floor persist|regime+time,eval,cqr,5,trans:recipe_change->off,37,0.6216216216216216,55.73513513513513,46.807234121621626
+floor persist|regime+time,eval,cqr,5,trans:startup->steady,240,0.9958333333333333,33.84291666666666,0.5405118229166669
+floor persist|regime+time,eval,cqr,5,trans:startup->recipe_change,45,1.0,31.641333333333332,0.3225658333333335
+floor persist|regime+time,eval,cqr,5,trans:startup->off,66,0.7727272727272727,86.11401515151513,34.95619635416667
+floor persist|regime+time,eval,cqr,5,trans:off->startup,351,0.7692307692307693,119.57532763532758,69.83536876780626
+floor persist|regime+time,eval,cqr|regime,5,trans:steady->recipe_change,161,0.2111801242236025,1.8013354037267213,9.266021797360247
+floor persist|regime+time,eval,cqr|regime,5,trans:steady->off,248,0.0,0.9181451612903374,35.68057888104838
+floor persist|regime+time,eval,cqr|regime,5,trans:recipe_change->steady,166,1.0,37.309533132530106,0.3373165003765064
+floor persist|regime+time,eval,cqr|regime,5,trans:recipe_change->off,37,0.6216216216216216,55.73513513513513,46.83558547297297
+floor persist|regime+time,eval,cqr|regime,5,trans:startup->steady,240,0.9958333333333333,33.84291666666666,0.5398514062500002
+floor persist|regime+time,eval,cqr|regime,5,trans:startup->recipe_change,45,1.0,31.641333333333332,0.3216325
+floor persist|regime+time,eval,cqr|regime,5,trans:startup->off,66,0.7727272727272727,86.11401515151513,34.963946354166666
+floor persist|regime+time,eval,cqr|regime,5,trans:off->startup,351,0.7692307692307693,119.57532763532758,69.83536876780626
+floor persist|regime+time,eval,shift,5,trans:steady->recipe_change,161,0.22981366459627328,2.00133540372671,9.264174747670806
+floor persist|regime+time,eval,shift,5,trans:steady->off,248,0.0,1.1181451612903262,35.67820388104839
+floor persist|regime+time,eval,shift,5,trans:recipe_change->steady,166,1.0,37.309533132530106,0.3403692112198799
+floor persist|regime+time,eval,shift,5,trans:recipe_change->off,37,0.6216216216216216,55.73513513513513,46.807234121621626
+floor persist|regime+time,eval,shift,5,trans:startup->steady,240,0.9958333333333333,33.84291666666666,0.5405118229166669
+floor persist|regime+time,eval,shift,5,trans:startup->recipe_change,45,1.0,31.641333333333332,0.3225658333333335
+floor persist|regime+time,eval,shift,5,trans:startup->off,66,0.7727272727272727,86.11401515151513,34.95619635416667
+floor persist|regime+time,eval,shift,5,trans:off->startup,351,0.7692307692307693,119.57532763532758,69.83536876780626
+floor persist|regime+time,eval,shift|regime,5,trans:steady->recipe_change,161,0.2111801242236025,1.801335403726718,9.267919312888198
+floor persist|regime+time,eval,shift|regime,5,trans:steady->off,248,0.0,0.9181451612903342,35.68807888104838
+floor persist|regime+time,eval,shift|regime,5,trans:recipe_change->steady,166,1.0,35.978123493975865,0.3347665982680728
+floor persist|regime+time,eval,shift|regime,5,trans:recipe_change->off,37,0.6216216216216216,54.39078378378375,46.83979660472971
+floor persist|regime+time,eval,shift|regime,5,trans:startup->steady,240,0.9916666666666667,33.642916666666665,0.5396264062500002
+floor persist|regime+time,eval,shift|regime,5,trans:startup->recipe_change,45,1.0,31.441333333333326,0.3207325000000001
+floor persist|regime+time,eval,shift|regime,5,trans:startup->off,66,0.7727272727272727,85.91401515151513,34.957946354166666
+floor persist|regime+time,eval,shift|regime,5,trans:off->startup,351,0.7692307692307693,119.57532763532758,69.83536876780626
+floor persist|regime+time,eval,shift|regime+time,5,trans:steady->recipe_change,161,0.19875776397515527,5.728586956521735,9.271761966226707
+floor persist|regime+time,eval,shift|regime+time,5,trans:steady->off,248,0.08870967741935484,4.124294354838701,35.61309431703629
+floor persist|regime+time,eval,shift|regime+time,5,trans:recipe_change->steady,166,1.0,35.25981927710842,0.27168166415662687
+floor persist|regime+time,eval,shift|regime+time,5,trans:recipe_change->off,37,0.43243243243243246,44.98459459459458,46.46863935810811
+floor persist|regime+time,eval,shift|regime+time,5,trans:startup->steady,240,0.9916666666666667,33.763916666666674,0.5159701562500003
+floor persist|regime+time,eval,shift|regime+time,5,trans:startup->recipe_change,45,1.0,31.492888888888892,0.2890941666666669
+floor persist|regime+time,eval,shift|regime+time,5,trans:startup->off,66,0.7727272727272727,78.75348484848483,35.16467253787879
+floor persist|regime+time,eval,shift|regime+time,5,trans:off->startup,351,0.7663817663817664,120.91575498575497,70.67045667735043
+floor persist|regime+time,eval,scale|regime,5,trans:steady->recipe_change,161,0.2111801242236025,1.9854147190444014,9.264536200829262
+floor persist|regime+time,eval,scale|regime,5,trans:steady->off,248,0.0,1.1092502821467283,35.678710065990316
+floor persist|regime+time,eval,scale|regime,5,trans:recipe_change->steady,166,1.0,44.02540704627204,0.43880000337351516
+floor persist|regime+time,eval,scale|regime,5,trans:recipe_change->off,37,0.9459459459459459,64.77824409372009,45.047351991760976
+floor persist|regime+time,eval,scale|regime,5,trans:startup->steady,240,0.9916666666666667,33.57369522383587,0.5399071465278265
+floor persist|regime+time,eval,scale|regime,5,trans:startup->recipe_change,45,1.0,31.389625553622945,0.32186394108248106
+floor persist|regime+time,eval,scale|regime,5,trans:startup->off,66,0.015151515151515152,85.42897551278097,35.03841774895744
+floor persist|regime+time,eval,scale|regime,5,trans:off->startup,351,0.7663817663817664,118.62410222677237,69.92741755487533
+floor persist|regime+time,eval,scale+shift|regime,5,trans:steady->recipe_change,161,0.2111801242236025,1.7929918858359675,9.26793413090865
+floor persist|regime+time,eval,scale+shift|regime,5,trans:steady->off,248,0.0,0.9168274489382938,35.688156252543564
+floor persist|regime+time,eval,scale+shift|regime,5,trans:recipe_change->steady,166,0.9819277108433735,41.22066115878509,0.41887607686418526
+floor persist|regime+time,eval,scale+shift|regime,5,trans:recipe_change->off,37,0.9459459459459459,62.003230466569086,45.13749712404362
+floor persist|regime+time,eval,scale+shift|regime,5,trans:startup->steady,240,0.9916666666666667,33.730939081940846,0.5410832920823238
+floor persist|regime+time,eval,scale+shift|regime,5,trans:startup->recipe_change,45,1.0,31.46645178487987,0.3215281178402077
+floor persist|regime+time,eval,scale+shift|regime,5,trans:startup->off,66,0.5454545454545454,85.57030659743904,34.99686448433474
+floor persist|regime+time,eval,scale+shift|regime,5,trans:off->startup,351,0.7663817663817664,118.62410222677237,69.92741755487533
+floor persist|regime+time,eval,aci(0.005),5,trans:steady->recipe_change,161,0.4658385093167702,12.066552795031058,9.030248039596273
+floor persist|regime+time,eval,aci(0.005),5,trans:steady->off,248,0.0,13.823024193548392,35.20193056955645
+floor persist|regime+time,eval,aci(0.005),5,trans:recipe_change->steady,166,1.0,43.33399096385542,0.5682485786897594
+floor persist|regime+time,eval,aci(0.005),5,trans:recipe_change->off,37,0.4864864864864865,57.69439189189188,46.47060561655405
+floor persist|regime+time,eval,aci(0.005),5,trans:startup->steady,240,0.9958333333333333,46.1301875,0.6815775390625002
+floor persist|regime+time,eval,aci(0.005),5,trans:startup->recipe_change,45,1.0,40.7768888888889,0.3543284722222225
+floor persist|regime+time,eval,aci(0.005),5,trans:startup->off,66,0.7727272727272727,87.5065909090909,34.900242376893935
+floor persist|regime+time,eval,aci(0.005),5,trans:off->startup,351,0.7692307692307693,124.31009259259255,68.69918410345443
+floor persist|regime+time,eval,aci(0.02),5,trans:steady->recipe_change,161,0.7080745341614907,32.70540372670807,8.805859122670807
+floor persist|regime+time,eval,aci(0.02),5,trans:steady->off,248,0.06451612903225806,40.50713709677419,34.69059095262097
+floor persist|regime+time,eval,aci(0.02),5,trans:recipe_change->steady,166,1.0,89.48793674698794,0.8441071253765065
+floor persist|regime+time,eval,aci(0.02),5,trans:recipe_change->off,37,0.6216216216216216,106.86628378378379,46.19365950168919
+floor persist|regime+time,eval,aci(0.02),5,trans:startup->steady,240,1.0,115.44070833333335,1.0411886718750003
+floor persist|regime+time,eval,aci(0.02),5,trans:startup->recipe_change,45,1.0,94.3605,0.5067319791666669
+floor persist|regime+time,eval,aci(0.02),5,trans:startup->off,66,0.803030303030303,131.51265151515148,34.98642589962121
+floor persist|regime+time,eval,aci(0.02),5,trans:off->startup,351,0.8091168091168092,170.47243589743584,67.90941434294871

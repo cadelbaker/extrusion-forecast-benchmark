@@ -1,0 +1,89 @@
+{
+  "script": "s8_horizon.py",
+  "utc": "2026-12-18T19:08:57+00:00",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "seed": 42,
+  "taus": [
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+  ],
+  "levels": [
+    0.5,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "bootstrap": {
+    "block_rows": 200,
+    "n_boot": 1000,
+    "seed": 42,
+    "blocks": "fixed, non-overlapping, time order",
+    "interval": "percentile"
+  },
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "ngboost": "0.5.11",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "extra": {
+    "horizons": [
+      2,
+      5,
+      10,
+      15,
+      20
+    ],
+    "tolerance_min": 2.0,
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "cell": "lgb__0__all+state__default",
+    "rows_kept": 225956,
+    "median_lag_min": {
+      "2": 2.0,
+      "5": 6.0,
+      "10": 11.0,
+      "15": 15.0,
+      "20": 21.0
+    },
+    "rule_check": {
+      "rows_with_target": 226192,
+      "rows": 226321,
+      "missing_share": 0.0005699868770463468,
+      "matches_stored_target": true
+    },
+    "mix": "mixture floor/lgb, weight per regime x time cell chosen on cal",
+    "quick": false
+  }
+}

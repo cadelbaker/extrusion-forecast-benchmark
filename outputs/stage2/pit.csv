@@ -1,0 +1,2281 @@
+model,fold,part,group,n,bin_lo,bin_hi,density
+persist|regime,0,cal,all,22612,0.0,0.1,0.6987440297187335
+persist|regime,0,cal,all,22612,0.1,0.2,0.10436936140102601
+persist|regime,0,cal,all,22612,0.2,0.30000000000000004,1.411639837254555
+persist|regime,0,cal,all,22612,0.30000000000000004,0.4,0.05572262515478507
+persist|regime,0,cal,all,22612,0.4,0.5,0.09862020166283389
+persist|regime,0,cal,all,22612,0.5,0.6000000000000001,0.06898991685830533
+persist|regime,0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.09773571554926587
+persist|regime,0,cal,all,22612,0.7000000000000001,0.8,4.332212984256147
+persist|regime,0,cal,all,22612,0.8,0.9,1.250221121528392
+persist|regime,0,cal,all,22612,0.9,1.0,1.8817442066159562
+persist|regime,0,cal,running,20115,0.0,0.1,0.6174496644295302
+persist|regime,0,cal,running,20115,0.1,0.2,0.11036539895600299
+persist|regime,0,cal,running,20115,0.2,0.30000000000000004,1.5769326373353219
+persist|regime,0,cal,running,20115,0.30000000000000004,0.4,0.06263982102908278
+persist|regime,0,cal,running,20115,0.4,0.5,0.11086254039274172
+persist|regime,0,cal,running,20115,0.5,0.6000000000000001,0.07755406413124534
+persist|regime,0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.10986825751926423
+persist|regime,0,cal,running,20115,0.7000000000000001,0.8,4.869997514292816
+persist|regime,0,cal,running,20115,0.8,0.9,0.34899328859060397
+persist|regime,0,cal,running,20115,0.9,1.0,2.1153368133233905
+persist|regime,0,cal,now:steady,18054,0.0,0.1,0.7776669990029911
+persist|regime,0,cal,now:steady,18054,0.1,0.2,0.0
+persist|regime,0,cal,now:steady,18054,0.2,0.30000000000000004,1.6522654259443892
+persist|regime,0,cal,now:steady,18054,0.30000000000000004,0.4,0.0
+persist|regime,0,cal,now:steady,18054,0.4,0.5,0.0
+persist|regime,0,cal,now:steady,18054,0.5,0.6000000000000001,0.0
+persist|regime,0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,0,cal,now:steady,18054,0.7000000000000001,0.8,5.27140799822754
+persist|regime,0,cal,now:steady,18054,0.8,0.9,0.2182341863298992
+persist|regime,0,cal,now:steady,18054,0.9,1.0,2.080425390495181
+persist|regime,0,cal,now:recipe_change,684,0.0,0.1,0.7456140350877193
+persist|regime,0,cal,now:recipe_change,684,0.1,0.2,1.1111111111111112
+persist|regime,0,cal,now:recipe_change,684,0.2,0.30000000000000004,0.8479532163742689
+persist|regime,0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.0
+persist|regime,0,cal,now:recipe_change,684,0.4,0.5,1.5935672514619883
+persist|regime,0,cal,now:recipe_change,684,0.5,0.6000000000000001,0.0
+persist|regime,0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,3.230994152046784
+persist|regime,0,cal,now:recipe_change,684,0.7000000000000001,0.8,0.14619883040935672
+persist|regime,0,cal,now:recipe_change,684,0.8,0.9,1.7251461988304093
+persist|regime,0,cal,now:recipe_change,684,0.9,1.0,0.5994152046783625
+persist|regime,0,cal,now:startup,1377,0.0,0.1,0.9077705156136529
+persist|regime,0,cal,now:startup,1377,0.1,0.2,1.1619462599854757
+persist|regime,0,cal,now:startup,1377,0.2,0.30000000000000004,1.0965867828612927
+persist|regime,0,cal,now:startup,1377,0.30000000000000004,0.4,0.9150326797385621
+persist|regime,0,cal,now:startup,1377,0.4,0.5,0.8278867102396514
+persist|regime,0,cal,now:startup,1377,0.5,0.6000000000000001,1.1328976034858387
+persist|regime,0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,0,cal,now:startup,1377,0.7000000000000001,0.8,1.9535221496005808
+persist|regime,0,cal,now:startup,1377,0.8,0.9,1.0239651416122004
+persist|regime,0,cal,now:startup,1377,0.9,1.0,0.9803921568627451
+persist|regime,0,cal,now:off,2497,0.0,0.1,0.0
+persist|regime,0,cal,now:off,2497,0.1,0.2,0.0
+persist|regime,0,cal,now:off,2497,0.2,0.30000000000000004,0.0
+persist|regime,0,cal,now:off,2497,0.30000000000000004,0.4,0.0
+persist|regime,0,cal,now:off,2497,0.4,0.5,0.0
+persist|regime,0,cal,now:off,2497,0.5,0.6000000000000001,0.0
+persist|regime,0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,0,cal,now:off,2497,0.7000000000000001,0.8,0.0
+persist|regime,0,cal,now:off,2497,0.8,0.9,8.70644773728474
+persist|regime,0,cal,now:off,2497,0.9,1.0,1.2935522627152582
+setpoint|regime,0,cal,all,22612,0.0,0.1,0.5519193348664426
+setpoint|regime,0,cal,all,22612,0.1,0.2,0.9999115513886432
+setpoint|regime,0,cal,all,22612,0.2,0.30000000000000004,1.3488413231912257
+setpoint|regime,0,cal,all,22612,0.30000000000000004,0.4,0.08137272244825756
+setpoint|regime,0,cal,all,22612,0.4,0.5,0.051300194586944986
+setpoint|regime,0,cal,all,22612,0.5,0.6000000000000001,0.24721386874226076
+setpoint|regime,0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.2441181673447727
+setpoint|regime,0,cal,all,22612,0.7000000000000001,0.8,4.337519900937555
+setpoint|regime,0,cal,all,22612,0.8,0.9,0.7195294533875818
+setpoint|regime,0,cal,all,22612,0.9,1.0,1.418273483106315
+setpoint|regime,0,cal,running,20115,0.0,0.1,0.4235645041014169
+setpoint|regime,0,cal,running,20115,0.1,0.2,0.9415858811831966
+setpoint|regime,0,cal,running,20115,0.2,0.30000000000000004,1.2662192393736018
+setpoint|regime,0,cal,running,20115,0.30000000000000004,0.4,0.02535421327367636
+setpoint|regime,0,cal,running,20115,0.4,0.5,0.010439970171513796
+setpoint|regime,0,cal,running,20115,0.5,0.6000000000000001,0.1904051702709421
+setpoint|regime,0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.23266219239373603
+setpoint|regime,0,cal,running,20115,0.7000000000000001,0.8,4.76510067114094
+setpoint|regime,0,cal,running,20115,0.8,0.9,0.5503355704697986
+setpoint|regime,0,cal,running,20115,0.9,1.0,1.5943325876211785
+setpoint|regime,0,cal,now:steady,18054,0.0,0.1,0.5882352941176471
+setpoint|regime,0,cal,now:steady,18054,0.1,0.2,0.9560208264096599
+setpoint|regime,0,cal,now:steady,18054,0.2,0.30000000000000004,1.2601085631992912
+setpoint|regime,0,cal,now:steady,18054,0.30000000000000004,0.4,0.0
+setpoint|regime,0,cal,now:steady,18054,0.4,0.5,0.0
+setpoint|regime,0,cal,now:steady,18054,0.5,0.6000000000000001,0.0
+setpoint|regime,0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,0,cal,now:steady,18054,0.7000000000000001,0.8,5.239282153539381
+setpoint|regime,0,cal,now:steady,18054,0.8,0.9,0.47745651933089617
+setpoint|regime,0,cal,now:steady,18054,0.9,1.0,1.4788966434031239
+setpoint|regime,0,cal,now:recipe_change,684,0.0,0.1,0.7163742690058479
+setpoint|regime,0,cal,now:recipe_change,684,0.1,0.2,1.0818713450292397
+setpoint|regime,0,cal,now:recipe_change,684,0.2,0.30000000000000004,1.5935672514619883
+setpoint|regime,0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.6286549707602339
+setpoint|regime,0,cal,now:recipe_change,684,0.4,0.5,0.3070175438596491
+setpoint|regime,0,cal,now:recipe_change,684,0.5,0.6000000000000001,0.0
+setpoint|regime,0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,3.7280701754385963
+setpoint|regime,0,cal,now:recipe_change,684,0.7000000000000001,0.8,0.3216374269005848
+setpoint|regime,0,cal,now:recipe_change,684,0.8,0.9,1.1403508771929824
+setpoint|regime,0,cal,now:recipe_change,684,0.9,1.0,0.48245614035087714
+setpoint|regime,0,cal,now:startup,1377,0.0,0.1,0.8061002178649237
+setpoint|regime,0,cal,now:startup,1377,0.1,0.2,0.6971677559912854
+setpoint|regime,0,cal,now:startup,1377,0.2,0.30000000000000004,1.1764705882352942
+setpoint|regime,0,cal,now:startup,1377,0.30000000000000004,0.4,0.05809731299927379
+setpoint|regime,0,cal,now:startup,1377,0.4,0.5,0.0
+setpoint|regime,0,cal,now:startup,1377,0.5,0.6000000000000001,2.7814088598402327
+setpoint|regime,0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,1.539578794480755
+setpoint|regime,0,cal,now:startup,1377,0.7000000000000001,0.8,0.7552650689905592
+setpoint|regime,0,cal,now:startup,1377,0.8,0.9,0.9803921568627451
+setpoint|regime,0,cal,now:startup,1377,0.9,1.0,1.205519244734931
+setpoint|regime,0,cal,now:off,2497,0.0,0.1,0.10412494993992792
+setpoint|regime,0,cal,now:off,2497,0.1,0.2,1.461754104925911
+setpoint|regime,0,cal,now:off,2497,0.2,0.30000000000000004,2.0184221065278334
+setpoint|regime,0,cal,now:off,2497,0.30000000000000004,0.4,0.5326391670004005
+setpoint|regime,0,cal,now:off,2497,0.4,0.5,0.38045654785742894
+setpoint|regime,0,cal,now:off,2497,0.5,0.6000000000000001,0.7048458149779736
+setpoint|regime,0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.3404084901882259
+setpoint|regime,0,cal,now:off,2497,0.7000000000000001,0.8,0.8930716860232278
+setpoint|regime,0,cal,now:off,2497,0.8,0.9,2.210652783340008
+setpoint|regime,0,cal,now:off,2497,0.9,1.0,1.3536243492190627
+persist|regime+time,0,cal,all,22612,0.0,0.1,0.7013974880594375
+persist|regime+time,0,cal,all,22612,0.1,0.2,0.08446842384574563
+persist|regime+time,0,cal,all,22612,0.2,0.30000000000000004,1.3957190872103309
+persist|regime+time,0,cal,all,22612,0.30000000000000004,0.4,0.10658057668494605
+persist|regime+time,0,cal,all,22612,0.4,0.5,0.06014505572262516
+persist|regime+time,0,cal,all,22612,0.5,0.6000000000000001,0.03847514594020874
+persist|regime+time,0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.6983017866619494
+persist|regime+time,0,cal,all,22612,0.7000000000000001,0.8,4.079249955775694
+persist|regime+time,0,cal,all,22612,0.8,0.9,0.8154961967097117
+persist|regime+time,0,cal,all,22612,0.9,1.0,2.020166283389351
+persist|regime+time,0,cal,running,20115,0.0,0.1,0.6164553815560527
+persist|regime+time,0,cal,running,20115,0.1,0.2,0.08501118568232663
+persist|regime+time,0,cal,running,20115,0.2,0.30000000000000004,1.566492667163808
+persist|regime+time,0,cal,running,20115,0.30000000000000004,0.4,0.11981108625403927
+persist|regime+time,0,cal,running,20115,0.4,0.5,0.06761123539647029
+persist|regime+time,0,cal,running,20115,0.5,0.6000000000000001,0.04275416355953268
+persist|regime+time,0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.6244096445438727
+persist|regime+time,0,cal,running,20115,0.7000000000000001,0.8,4.49415858811832
+persist|regime+time,0,cal,running,20115,0.8,0.9,0.333084762614964
+persist|regime+time,0,cal,running,20115,0.9,1.0,2.050211285110614
+persist|regime+time,0,cal,now:steady,18054,0.0,0.1,0.7649274399025147
+persist|regime+time,0,cal,now:steady,18054,0.1,0.2,0.012739559100476349
+persist|regime+time,0,cal,now:steady,18054,0.2,0.30000000000000004,1.6522654259443892
+persist|regime+time,0,cal,now:steady,18054,0.30000000000000004,0.4,0.0
+persist|regime+time,0,cal,now:steady,18054,0.4,0.5,0.0
+persist|regime+time,0,cal,now:steady,18054,0.5,0.6000000000000001,0.0
+persist|regime+time,0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.4204054503157195
+persist|regime+time,0,cal,now:steady,18054,0.7000000000000001,0.8,4.914700343414202
+persist|regime+time,0,cal,now:steady,18054,0.8,0.9,0.16672205605406004
+persist|regime+time,0,cal,now:steady,18054,0.9,1.0,2.0682397252686386
+persist|regime+time,0,cal,now:recipe_change,684,0.0,0.1,0.7748538011695906
+persist|regime+time,0,cal,now:recipe_change,684,0.1,0.2,0.891812865497076
+persist|regime+time,0,cal,now:recipe_change,684,0.2,0.30000000000000004,1.0380116959064327
+persist|regime+time,0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.7309941520467835
+persist|regime+time,0,cal,now:recipe_change,684,0.4,0.5,0.8625730994152047
+persist|regime+time,0,cal,now:recipe_change,684,0.5,0.6000000000000001,0.0
+persist|regime+time,0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,3.230994152046784
+persist|regime+time,0,cal,now:recipe_change,684,0.7000000000000001,0.8,0.3070175438596491
+persist|regime+time,0,cal,now:recipe_change,684,0.8,0.9,1.461988304093567
+persist|regime+time,0,cal,now:recipe_change,684,0.9,1.0,0.7017543859649122
+persist|regime+time,0,cal,now:startup,1377,0.0,0.1,1.1038489469862018
+persist|regime+time,0,cal,now:startup,1377,0.1,0.2,0.7770515613652869
+persist|regime+time,0,cal,now:startup,1377,0.2,0.30000000000000004,0.7407407407407407
+persist|regime+time,0,cal,now:startup,1377,0.30000000000000004,0.4,1.3870733478576616
+persist|regime+time,0,cal,now:startup,1377,0.4,0.5,0.5591866376180101
+persist|regime+time,0,cal,now:startup,1377,0.5,0.6000000000000001,0.6318082788671024
+persist|regime+time,0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,1.9898329702251272
+persist|regime+time,0,cal,now:startup,1377,0.7000000000000001,0.8,0.7044299201161947
+persist|regime+time,0,cal,now:startup,1377,0.8,0.9,1.1328976034858387
+persist|regime+time,0,cal,now:startup,1377,0.9,1.0,0.9731299927378358
+persist|regime+time,0,cal,now:off,2497,0.0,0.1,0.0
+persist|regime+time,0,cal,now:off,2497,0.1,0.2,0.0
+persist|regime+time,0,cal,now:off,2497,0.2,0.30000000000000004,0.0
+persist|regime+time,0,cal,now:off,2497,0.30000000000000004,0.4,0.0
+persist|regime+time,0,cal,now:off,2497,0.4,0.5,0.0
+persist|regime+time,0,cal,now:off,2497,0.5,0.6000000000000001,0.0
+persist|regime+time,0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,1.3015618742490989
+persist|regime+time,0,cal,now:off,2497,0.7000000000000001,0.8,0.9331197436924309
+persist|regime+time,0,cal,now:off,2497,0.8,0.9,5.154185022026432
+persist|regime+time,0,cal,now:off,2497,0.9,1.0,2.6111333600320386
+setpoint|regime+time,0,cal,all,22612,0.0,0.1,0.5616486821156909
+setpoint|regime+time,0,cal,all,22612,0.1,0.2,0.9512648151424024
+setpoint|regime+time,0,cal,all,22612,0.2,0.30000000000000004,1.2807358924464887
+setpoint|regime+time,0,cal,all,22612,0.30000000000000004,0.4,0.14947815319299487
+setpoint|regime+time,0,cal,all,22612,0.4,0.5,0.08712188218644967
+setpoint|regime+time,0,cal,all,22612,0.5,0.6000000000000001,0.2520785423668848
+setpoint|regime+time,0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.3560056607111268
+setpoint|regime+time,0,cal,all,22612,0.7000000000000001,0.8,4.389262338581284
+setpoint|regime+time,0,cal,all,22612,0.8,0.9,0.6063152308508756
+setpoint|regime+time,0,cal,all,22612,0.9,1.0,1.3660888024058022
+setpoint|regime+time,0,cal,running,20115,0.0,0.1,0.4369873228933632
+setpoint|regime+time,0,cal,running,20115,0.1,0.2,0.8600546855580413
+setpoint|regime+time,0,cal,running,20115,0.2,0.30000000000000004,1.2955505841411883
+setpoint|regime+time,0,cal,running,20115,0.30000000000000004,0.4,0.061148396718866516
+setpoint|regime+time,0,cal,running,20115,0.4,0.5,0.036291324881928905
+setpoint|regime+time,0,cal,running,20115,0.5,0.6000000000000001,0.07556549838429033
+setpoint|regime+time,0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.32165050956997265
+setpoint|regime+time,0,cal,running,20115,0.7000000000000001,0.8,4.8267462092965445
+setpoint|regime+time,0,cal,running,20115,0.8,0.9,0.5692269450658712
+setpoint|regime+time,0,cal,running,20115,0.9,1.0,1.5167785234899327
+setpoint|regime+time,0,cal,now:steady,18054,0.0,0.1,0.602082640965991
+setpoint|regime+time,0,cal,now:steady,18054,0.1,0.2,0.8784756840589343
+setpoint|regime+time,0,cal,now:steady,18054,0.2,0.30000000000000004,1.3238063587016726
+setpoint|regime+time,0,cal,now:steady,18054,0.30000000000000004,0.4,0.0
+setpoint|regime+time,0,cal,now:steady,18054,0.4,0.5,0.0
+setpoint|regime+time,0,cal,now:steady,18054,0.5,0.6000000000000001,0.0
+setpoint|regime+time,0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.11133266866068461
+setpoint|regime+time,0,cal,now:steady,18054,0.7000000000000001,0.8,5.203832945607622
+setpoint|regime+time,0,cal,now:steady,18054,0.8,0.9,0.41098925445884565
+setpoint|regime+time,0,cal,now:steady,18054,0.9,1.0,1.46948044754625
+setpoint|regime+time,0,cal,now:recipe_change,684,0.0,0.1,0.7456140350877193
+setpoint|regime+time,0,cal,now:recipe_change,684,0.1,0.2,0.9941520467836257
+setpoint|regime+time,0,cal,now:recipe_change,684,0.2,0.30000000000000004,1.154970760233918
+setpoint|regime+time,0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.6871345029239766
+setpoint|regime+time,0,cal,now:recipe_change,684,0.4,0.5,0.7456140350877193
+setpoint|regime+time,0,cal,now:recipe_change,684,0.5,0.6000000000000001,0.0
+setpoint|regime+time,0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,1.7982456140350878
+setpoint|regime+time,0,cal,now:recipe_change,684,0.7000000000000001,0.8,2.2076023391812867
+setpoint|regime+time,0,cal,now:recipe_change,684,0.8,0.9,1.2719298245614037
+setpoint|regime+time,0,cal,now:recipe_change,684,0.9,1.0,0.39473684210526316
+setpoint|regime+time,0,cal,now:startup,1377,0.0,0.1,0.7988380537400146
+setpoint|regime+time,0,cal,now:startup,1377,0.1,0.2,0.5737109658678287
+setpoint|regime+time,0,cal,now:startup,1377,0.2,0.30000000000000004,0.9949164851125636
+setpoint|regime+time,0,cal,now:startup,1377,0.30000000000000004,0.4,0.5446623093681917
+setpoint|regime+time,0,cal,now:startup,1377,0.4,0.5,0.15250544662309368
+setpoint|regime+time,0,cal,now:startup,1377,0.5,0.6000000000000001,1.1038489469862018
+setpoint|regime+time,0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,2.3456790123456788
+setpoint|regime+time,0,cal,now:startup,1377,0.7000000000000001,0.8,0.9803921568627451
+setpoint|regime+time,0,cal,now:startup,1377,0.8,0.9,1.4596949891067537
+setpoint|regime+time,0,cal,now:startup,1377,0.9,1.0,1.0457516339869282
+setpoint|regime+time,0,cal,now:off,2497,0.0,0.1,0.0881057268722467
+setpoint|regime+time,0,cal,now:off,2497,0.1,0.2,1.6740088105726871
+setpoint|regime+time,0,cal,now:off,2497,0.2,0.30000000000000004,1.1613936724068883
+setpoint|regime+time,0,cal,now:off,2497,0.30000000000000004,0.4,0.8650380456547857
+setpoint|regime+time,0,cal,now:off,2497,0.4,0.5,0.500600720865038
+setpoint|regime+time,0,cal,now:off,2497,0.5,0.6000000000000001,1.6740088105726871
+setpoint|regime+time,0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.6327593111734081
+setpoint|regime+time,0,cal,now:off,2497,0.7000000000000001,0.8,0.9771726071285542
+setpoint|regime+time,0,cal,now:off,2497,0.8,0.9,1.3656387665198237
+setpoint|regime+time,0,cal,now:off,2497,0.9,1.0,1.0612735282338805
+hybrid|regime+time,0,cal,all,22612,0.0,0.1,0.5505926056960906
+hybrid|regime+time,0,cal,all,22612,0.1,0.2,0.7655227312931188
+hybrid|regime+time,0,cal,all,22612,0.2,0.30000000000000004,1.14187157261631
+hybrid|regime+time,0,cal,all,22612,0.30000000000000004,0.4,0.05395365292764903
+hybrid|regime+time,0,cal,all,22612,0.4,0.5,0.03228374314523262
+hybrid|regime+time,0,cal,all,22612,0.5,0.6000000000000001,0.06722094463116929
+hybrid|regime+time,0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.5143286750398018
+hybrid|regime+time,0,cal,all,22612,0.7000000000000001,0.8,4.299486998054131
+hybrid|regime+time,0,cal,all,22612,0.8,0.9,1.0264461347956837
+hybrid|regime+time,0,cal,all,22612,0.9,1.0,1.5482929418008138
+hybrid|regime+time,0,cal,running,20115,0.0,0.1,0.4354958985831469
+hybrid|regime+time,0,cal,running,20115,0.1,0.2,0.8590604026845637
+hybrid|regime+time,0,cal,running,20115,0.2,0.30000000000000004,1.2836191896594582
+hybrid|regime+time,0,cal,running,20115,0.30000000000000004,0.4,0.06065125528212777
+hybrid|regime+time,0,cal,running,20115,0.4,0.5,0.036291324881928905
+hybrid|regime+time,0,cal,running,20115,0.5,0.6000000000000001,0.07556549838429033
+hybrid|regime+time,0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.41759880686055184
+hybrid|regime+time,0,cal,running,20115,0.7000000000000001,0.8,4.741735023614218
+hybrid|regime+time,0,cal,running,20115,0.8,0.9,0.5702212279393488
+hybrid|regime+time,0,cal,running,20115,0.9,1.0,1.5197613721103653
+hybrid|regime+time,0,cal,now:steady,18054,0.0,0.1,0.6004209593441896
+hybrid|regime+time,0,cal,now:steady,18054,0.1,0.2,0.8773678963110667
+hybrid|regime+time,0,cal,now:steady,18054,0.2,0.30000000000000004,1.3110667996011967
+hybrid|regime+time,0,cal,now:steady,18054,0.30000000000000004,0.4,0.0
+hybrid|regime+time,0,cal,now:steady,18054,0.4,0.5,0.0
+hybrid|regime+time,0,cal,now:steady,18054,0.5,0.6000000000000001,0.0
+hybrid|regime+time,0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.2182341863298992
+hybrid|regime+time,0,cal,now:steady,18054,0.7000000000000001,0.8,5.097485321812341
+hybrid|regime+time,0,cal,now:steady,18054,0.8,0.9,0.4120970422067132
+hybrid|regime+time,0,cal,now:steady,18054,0.9,1.0,1.4833277943945942
+hybrid|regime+time,0,cal,now:recipe_change,684,0.0,0.1,0.7456140350877193
+hybrid|regime+time,0,cal,now:recipe_change,684,0.1,0.2,0.9941520467836257
+hybrid|regime+time,0,cal,now:recipe_change,684,0.2,0.30000000000000004,1.1403508771929824
+hybrid|regime+time,0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.6871345029239766
+hybrid|regime+time,0,cal,now:recipe_change,684,0.4,0.5,0.7602339181286549
+hybrid|regime+time,0,cal,now:recipe_change,684,0.5,0.6000000000000001,0.0
+hybrid|regime+time,0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,1.7690058479532165
+hybrid|regime+time,0,cal,now:recipe_change,684,0.7000000000000001,0.8,2.2076023391812867
+hybrid|regime+time,0,cal,now:recipe_change,684,0.8,0.9,1.301169590643275
+hybrid|regime+time,0,cal,now:recipe_change,684,0.9,1.0,0.39473684210526316
+hybrid|regime+time,0,cal,now:startup,1377,0.0,0.1,0.7988380537400146
+hybrid|regime+time,0,cal,now:startup,1377,0.1,0.2,0.5737109658678287
+hybrid|regime+time,0,cal,now:startup,1377,0.2,0.30000000000000004,0.9949164851125636
+hybrid|regime+time,0,cal,now:startup,1377,0.30000000000000004,0.4,0.5446623093681917
+hybrid|regime+time,0,cal,now:startup,1377,0.4,0.5,0.15250544662309368
+hybrid|regime+time,0,cal,now:startup,1377,0.5,0.6000000000000001,1.1038489469862018
+hybrid|regime+time,0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,2.3456790123456788
+hybrid|regime+time,0,cal,now:startup,1377,0.7000000000000001,0.8,0.9803921568627451
+hybrid|regime+time,0,cal,now:startup,1377,0.8,0.9,1.4596949891067537
+hybrid|regime+time,0,cal,now:startup,1377,0.9,1.0,1.0457516339869282
+hybrid|regime+time,0,cal,now:off,2497,0.0,0.1,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.1,0.2,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.2,0.30000000000000004,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.30000000000000004,0.4,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.4,0.5,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.5,0.6000000000000001,0.0
+hybrid|regime+time,0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,1.3015618742490989
+hybrid|regime+time,0,cal,now:off,2497,0.7000000000000001,0.8,0.9331197436924309
+hybrid|regime+time,0,cal,now:off,2497,0.8,0.9,5.154185022026432
+hybrid|regime+time,0,cal,now:off,2497,0.9,1.0,2.6111333600320386
+linear quantile (state features),0,cal,all,22612,0.0,0.1,0.6673447726870687
+linear quantile (state features),0,cal,all,22612,0.1,0.2,1.3293826286927297
+linear quantile (state features),0,cal,all,22612,0.2,0.30000000000000004,0.20077834777993986
+linear quantile (state features),0,cal,all,22612,0.30000000000000004,0.4,0.11100300725278614
+linear quantile (state features),0,cal,all,22612,0.4,0.5,0.629754112860428
+linear quantile (state features),0,cal,all,22612,0.5,0.6000000000000001,2.2625154785069874
+linear quantile (state features),0,cal,all,22612,0.6000000000000001,0.7000000000000001,2.5216699097824162
+linear quantile (state features),0,cal,all,22612,0.7000000000000001,0.8,0.2693260215814612
+linear quantile (state features),0,cal,all,22612,0.8,0.9,1.2741022465947285
+linear quantile (state features),0,cal,all,22612,0.9,1.0,0.7341234742614542
+linear quantile (state features),0,cal,running,20115,0.0,0.1,0.5766840666169525
+linear quantile (state features),0,cal,running,20115,0.1,0.2,1.486452895848869
+linear quantile (state features),0,cal,running,20115,0.2,0.30000000000000004,0.2232165050956997
+linear quantile (state features),0,cal,running,20115,0.30000000000000004,0.4,0.11483967188665176
+linear quantile (state features),0,cal,running,20115,0.4,0.5,0.09644543872731792
+linear quantile (state features),0,cal,running,20115,0.5,0.6000000000000001,2.1073825503355708
+linear quantile (state features),0,cal,running,20115,0.6000000000000001,0.7000000000000001,2.834700472284365
+linear quantile (state features),0,cal,running,20115,0.7000000000000001,0.8,0.3027591349739001
+linear quantile (state features),0,cal,running,20115,0.8,0.9,1.432264479244345
+linear quantile (state features),0,cal,running,20115,0.9,1.0,0.8252547849863285
+linear quantile (state features),0,cal,now:steady,18054,0.0,0.1,0.7494184114323696
+linear quantile (state features),0,cal,now:steady,18054,0.1,0.2,1.5630885122410545
+linear quantile (state features),0,cal,now:steady,18054,0.2,0.30000000000000004,0.10634762379528082
+linear quantile (state features),0,cal,now:steady,18054,0.30000000000000004,0.4,0.0011077877478675086
+linear quantile (state features),0,cal,now:steady,18054,0.4,0.5,0.008862301982940069
+linear quantile (state features),0,cal,now:steady,18054,0.5,0.6000000000000001,2.2360695690705663
+linear quantile (state features),0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,2.9987814334773457
+linear quantile (state features),0,cal,now:steady,18054,0.7000000000000001,0.8,0.18389276614600644
+linear quantile (state features),0,cal,now:steady,18054,0.8,0.9,1.4212916805140137
+linear quantile (state features),0,cal,now:steady,18054,0.9,1.0,0.7311399135925557
+linear quantile (state features),0,cal,now:recipe_change,684,0.0,0.1,0.5847953216374269
+linear quantile (state features),0,cal,now:recipe_change,684,0.1,0.2,1.0087719298245614
+linear quantile (state features),0,cal,now:recipe_change,684,0.2,0.30000000000000004,1.0526315789473684
+linear quantile (state features),0,cal,now:recipe_change,684,0.30000000000000004,0.4,1.5058479532163744
+linear quantile (state features),0,cal,now:recipe_change,684,0.4,0.5,0.14619883040935672
+linear quantile (state features),0,cal,now:recipe_change,684,0.5,0.6000000000000001,1.2134502923976607
+linear quantile (state features),0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,2.017543859649123
+linear quantile (state features),0,cal,now:recipe_change,684,0.7000000000000001,0.8,0.7017543859649122
+linear quantile (state features),0,cal,now:recipe_change,684,0.8,0.9,1.2426900584795322
+linear quantile (state features),0,cal,now:recipe_change,684,0.9,1.0,0.5263157894736842
+linear quantile (state features),0,cal,now:startup,1377,0.0,0.1,0.8424110384894699
+linear quantile (state features),0,cal,now:startup,1377,0.1,0.2,0.8351488743645606
+linear quantile (state features),0,cal,now:startup,1377,0.2,0.30000000000000004,1.3798111837327522
+linear quantile (state features),0,cal,now:startup,1377,0.30000000000000004,0.4,0.9222948438634714
+linear quantile (state features),0,cal,now:startup,1377,0.4,0.5,1.2200435729847494
+linear quantile (state features),0,cal,now:startup,1377,0.5,0.6000000000000001,0.8714596949891068
+linear quantile (state features),0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,1.0893246187363834
+linear quantile (state features),0,cal,now:startup,1377,0.7000000000000001,0.8,1.6630355846042122
+linear quantile (state features),0,cal,now:startup,1377,0.8,0.9,0.6971677559912854
+linear quantile (state features),0,cal,now:startup,1377,0.9,1.0,0.4793028322440087
+linear quantile (state features),0,cal,now:off,2497,0.0,0.1,0.0
+linear quantile (state features),0,cal,now:off,2497,0.1,0.2,0.0
+linear quantile (state features),0,cal,now:off,2497,0.2,0.30000000000000004,0.0
+linear quantile (state features),0,cal,now:off,2497,0.30000000000000004,0.4,0.07609130957148579
+linear quantile (state features),0,cal,now:off,2497,0.4,0.5,4.925911093311974
+linear quantile (state features),0,cal,now:off,2497,0.5,0.6000000000000001,3.5082098518221865
+linear quantile (state features),0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.0
+linear quantile (state features),0,cal,now:off,2497,0.7000000000000001,0.8,0.0
+linear quantile (state features),0,cal,now:off,2497,0.8,0.9,0.5366439727673208
+linear quantile (state features),0,cal,now:off,2497,0.9,1.0,0.9531437725270324
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.0,0.1,0.24456041040155668
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.1,0.2,0.2074119936317
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.2,0.30000000000000004,0.13134618786485053
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.30000000000000004,0.4,0.26446134795683707
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.4,0.5,4.654165929594906
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.5,0.6000000000000001,3.6290465239695733
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.2803820980010614
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.7000000000000001,0.8,0.1773394657703874
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.8,0.9,0.1720325490889793
+NGBoost (frozen) [early-stopped on these rows],0,cal,all,22612,0.9,1.0,0.2392534937201486
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.0,0.1,0.039771314939100175
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.1,0.2,0.10638826746209296
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.2,0.30000000000000004,0.1009197116579667
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.30000000000000004,0.4,0.2038279890628884
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.4,0.5,4.699975142928164
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.5,0.6000000000000001,3.904051702709421
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.29828486204325133
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.7000000000000001,0.8,0.18443947303007704
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.8,0.9,0.1933880188913746
+NGBoost (frozen) [early-stopped on these rows],0,cal,running,20115,0.9,1.0,0.2689535172756649
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.0,0.1,0.17835382740666889
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.1,0.2,0.09305417082087071
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.2,0.30000000000000004,0.09526974631660573
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.30000000000000004,0.4,0.1755843580370001
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.4,0.5,4.912484767918467
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.5,0.6000000000000001,4.014068904397917
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.2741774675972084
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.7000000000000001,0.8,0.08142239946826188
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.8,0.9,0.09471585244267197
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.9,1.0,0.08086850559432812
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.0,0.1,0.7309941520467835
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.1,0.2,0.21929824561403508
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.2,0.30000000000000004,0.11695906432748537
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.3216374269005848
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.4,0.5,3.4941520467836256
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.5,0.6000000000000001,2.5146198830409356
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,0.29239766081871343
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.7000000000000001,0.8,1.301169590643275
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.8,0.9,0.9502923976608186
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.9,1.0,0.05847953216374269
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.0,0.1,0.5374001452432825
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.1,0.2,0.24691358024691357
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.2,0.30000000000000004,0.18155410312273057
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.30000000000000004,0.4,0.5010893246187363
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.4,0.5,2.512708787218591
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.5,0.6000000000000001,3.144517066085694
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,0.6027596223674655
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.7000000000000001,0.8,0.9150326797385621
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.8,0.9,0.9586056644880174
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.9,1.0,0.3994190268700073
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.0,0.1,0.42851421706047255
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.1,0.2,1.0092110532639167
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.2,0.30000000000000004,0.36844213055666797
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.30000000000000004,0.4,0.7609130957148579
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.4,0.5,4.2851421706047255
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.5,0.6000000000000001,1.4177012414897878
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.14417300760913096
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.7000000000000001,0.8,0.15618742490989188
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.8,0.9,0.0841009211053264
+NGBoost (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.9,1.0,1.3456147376852223
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.0,0.1,0.42013090394480807
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.1,0.2,0.9123474261454095
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.2,0.30000000000000004,0.38828940385635946
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.30000000000000004,0.4,0.6209092517247479
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.4,0.5,2.3284096939678047
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.5,0.6000000000000001,2.38192110383867
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.6000000000000001,0.7000000000000001,0.524500265345834
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.7000000000000001,0.8,0.9654165929594906
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.8,0.9,1.0697859543605164
+LightGBM (frozen) [early-stopped on these rows],0,cal,all,22612,0.9,1.0,0.38828940385635946
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.0,0.1,0.17300521998508578
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.1,0.2,0.8550832711906537
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.2,0.30000000000000004,0.20681083768332092
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.30000000000000004,0.4,0.5861297539149888
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.4,0.5,2.370867511807109
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.5,0.6000000000000001,2.4986328610489683
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.6000000000000001,0.7000000000000001,0.5851354710415113
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.7000000000000001,0.8,1.085259756400696
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.8,0.9,1.2025851354710415
+LightGBM (frozen) [early-stopped on these rows],0,cal,running,20115,0.9,1.0,0.4364901814566244
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.0,0.1,0.30851888778110115
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.1,0.2,0.8596432923451867
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.2,0.30000000000000004,0.18389276614600644
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.30000000000000004,0.4,0.5743879472693032
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.4,0.5,2.4426719840478563
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.5,0.6000000000000001,2.554004652708541
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.6000000000000001,0.7000000000000001,0.5616483881688269
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.7000000000000001,0.8,1.0374432258779218
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.8,0.9,1.1376980170599313
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:steady,18054,0.9,1.0,0.3400908385953251
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.0,0.1,0.672514619883041
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.1,0.2,1.4327485380116958
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.2,0.30000000000000004,0.42397660818713445
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.30000000000000004,0.4,0.5116959064327485
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.4,0.5,1.608187134502924
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.5,0.6000000000000001,2.5877192982456143
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.6000000000000001,0.7000000000000001,0.49707602339181284
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.7000000000000001,0.8,1.2280701754385963
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.8,0.9,0.8479532163742689
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:recipe_change,684,0.9,1.0,0.19005847953216373
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.0,0.1,0.6172839506172839
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.1,0.2,0.7334785766158315
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.2,0.30000000000000004,0.40668119099491645
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.30000000000000004,0.4,0.7770515613652869
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.4,0.5,1.7864923747276689
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.5,0.6000000000000001,1.728395061728395
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.6000000000000001,0.7000000000000001,0.7697893972403775
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.7000000000000001,0.8,1.2490922294843863
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.8,0.9,1.1982570806100217
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:startup,1377,0.9,1.0,0.7334785766158315
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.0,0.1,1.0492591109331197
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.1,0.2,1.249499399279135
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.2,0.30000000000000004,1.8462154585502601
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.30000000000000004,0.4,0.9010812975570686
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.4,0.5,1.998398077693232
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.5,0.6000000000000001,1.4417300760913097
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.6000000000000001,0.7000000000000001,0.12815378454144974
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.7000000000000001,0.8,0.21625951141369643
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.8,0.9,0.5686824189026832
+LightGBM (frozen) [early-stopped on these rows],0,cal,now:off,2497,0.9,1.0,0.6007208650380457
+persist|regime,1,eval,all,20302,0.0,0.1,0.5590582208649395
+persist|regime,1,eval,all,20302,0.1,0.2,0.09210915180770368
+persist|regime,1,eval,all,20302,0.2,0.30000000000000004,1.4476406265392572
+persist|regime,1,eval,all,20302,0.30000000000000004,0.4,0.11230420648212
+persist|regime,1,eval,all,20302,0.4,0.5,0.04580829474928578
+persist|regime,1,eval,all,20302,0.5,0.6000000000000001,0.06452566249630579
+persist|regime,1,eval,all,20302,0.6000000000000001,0.7000000000000001,0.15220175352182053
+persist|regime,1,eval,all,20302,0.7000000000000001,0.8,4.889173480445276
+persist|regime,1,eval,all,20302,0.8,0.9,0.8885824056743177
+persist|regime,1,eval,all,20302,0.9,1.0,1.7485961974189734
+persist|regime,1,eval,running,18570,0.0,0.1,0.45395799676898224
+persist|regime,1,eval,running,18570,0.1,0.2,0.09854604200323101
+persist|regime,1,eval,running,18570,0.2,0.30000000000000004,1.5772751750134626
+persist|regime,1,eval,running,18570,0.30000000000000004,0.4,0.12224017232094776
+persist|regime,1,eval,running,18570,0.4,0.5,0.05008077544426494
+persist|regime,1,eval,running,18570,0.5,0.6000000000000001,0.07054388799138395
+persist|regime,1,eval,running,18570,0.6000000000000001,0.7000000000000001,0.16639741518578355
+persist|regime,1,eval,running,18570,0.7000000000000001,0.8,5.345180398492192
+persist|regime,1,eval,running,18570,0.8,0.9,0.20409262250942378
+persist|regime,1,eval,running,18570,0.9,1.0,1.9116855142703284
+persist|regime,1,eval,now:steady,16631,0.0,0.1,0.5700198424628705
+persist|regime,1,eval,now:steady,16631,0.1,0.2,0.009019301304792254
+persist|regime,1,eval,now:steady,16631,0.2,0.30000000000000004,1.676387469184054
+persist|regime,1,eval,now:steady,16631,0.30000000000000004,0.4,0.0
+persist|regime,1,eval,now:steady,16631,0.4,0.5,0.0
+persist|regime,1,eval,now:steady,16631,0.5,0.6000000000000001,0.0
+persist|regime,1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,1,eval,now:steady,16631,0.7000000000000001,0.8,5.790391437676627
+persist|regime,1,eval,now:steady,16631,0.8,0.9,0.0
+persist|regime,1,eval,now:steady,16631,0.9,1.0,1.9541819493716552
+persist|regime,1,eval,now:recipe_change,756,0.0,0.1,0.9523809523809523
+persist|regime,1,eval,now:recipe_change,756,0.1,0.2,0.9126984126984127
+persist|regime,1,eval,now:recipe_change,756,0.2,0.30000000000000004,0.3571428571428571
+persist|regime,1,eval,now:recipe_change,756,0.30000000000000004,0.4,1.4947089947089949
+persist|regime,1,eval,now:recipe_change,756,0.4,0.5,0.03968253968253968
+persist|regime,1,eval,now:recipe_change,756,0.5,0.6000000000000001,0.0
+persist|regime,1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,4.087301587301587
+persist|regime,1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.09259259259259259
+persist|regime,1,eval,now:recipe_change,756,0.8,0.9,1.5476190476190477
+persist|regime,1,eval,now:recipe_change,756,0.9,1.0,0.5158730158730158
+persist|regime,1,eval,now:startup,1188,0.0,0.1,0.968013468013468
+persist|regime,1,eval,now:startup,1188,0.1,0.2,0.867003367003367
+persist|regime,1,eval,now:startup,1188,0.2,0.30000000000000004,1.0437710437710437
+persist|regime,1,eval,now:startup,1188,0.30000000000000004,0.4,0.968013468013468
+persist|regime,1,eval,now:startup,1188,0.4,0.5,0.7575757575757576
+persist|regime,1,eval,now:startup,1188,0.5,0.6000000000000001,1.1026936026936027
+persist|regime,1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,1,eval,now:startup,1188,0.7000000000000001,0.8,2.4326599326599325
+persist|regime,1,eval,now:startup,1188,0.8,0.9,1.3636363636363635
+persist|regime,1,eval,now:startup,1188,0.9,1.0,0.49663299663299665
+persist|regime,1,eval,now:off,1727,0.0,0.1,0.0
+persist|regime,1,eval,now:off,1727,0.1,0.2,0.0
+persist|regime,1,eval,now:off,1727,0.2,0.30000000000000004,0.0
+persist|regime,1,eval,now:off,1727,0.30000000000000004,0.4,0.0
+persist|regime,1,eval,now:off,1727,0.4,0.5,0.0
+persist|regime,1,eval,now:off,1727,0.5,0.6000000000000001,0.0
+persist|regime,1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,1,eval,now:off,1727,0.7000000000000001,0.8,0.0
+persist|regime,1,eval,now:off,1727,0.8,0.9,8.830341632889404
+persist|regime,1,eval,now:off,1727,0.9,1.0,1.1696583671105965
+setpoint|regime,1,eval,all,20302,0.0,0.1,0.547236725445769
+setpoint|regime,1,eval,all,20302,0.1,0.2,0.29110432469707415
+setpoint|regime,1,eval,all,20302,0.2,0.30000000000000004,1.3836075263520837
+setpoint|regime,1,eval,all,20302,0.30000000000000004,0.4,0.9989163629199094
+setpoint|regime,1,eval,all,20302,0.4,0.5,0.01773224312875579
+setpoint|regime,1,eval,all,20302,0.5,0.6000000000000001,0.19603979903457788
+setpoint|regime,1,eval,all,20302,0.6000000000000001,0.7000000000000001,0.34725642793813416
+setpoint|regime,1,eval,all,20302,0.7000000000000001,0.8,4.602009654221259
+setpoint|regime,1,eval,all,20302,0.8,0.9,0.48665156142252
+setpoint|regime,1,eval,all,20302,0.9,1.0,1.1294453748399171
+setpoint|regime,1,eval,running,18570,0.0,0.1,0.1308562197092084
+setpoint|regime,1,eval,running,18570,0.1,0.2,0.3171782444803446
+setpoint|regime,1,eval,running,18570,0.2,0.30000000000000004,1.3457189014539581
+setpoint|regime,1,eval,running,18570,0.30000000000000004,0.4,1.0920840064620356
+setpoint|regime,1,eval,running,18570,0.4,0.5,0.01938610662358643
+setpoint|regime,1,eval,running,18570,0.5,0.6000000000000001,0.21378567582121702
+setpoint|regime,1,eval,running,18570,0.6000000000000001,0.7000000000000001,0.27679052234787294
+setpoint|regime,1,eval,running,18570,0.7000000000000001,0.8,4.988152934841142
+setpoint|regime,1,eval,running,18570,0.8,0.9,0.3812600969305331
+setpoint|regime,1,eval,running,18570,0.9,1.0,1.2347872913301023
+setpoint|regime,1,eval,now:steady,16631,0.0,0.1,0.23029282664902892
+setpoint|regime,1,eval,now:steady,16631,0.1,0.2,0.2783957669412543
+setpoint|regime,1,eval,now:steady,16631,0.2,0.30000000000000004,1.3751428056039925
+setpoint|regime,1,eval,now:steady,16631,0.30000000000000004,0.4,1.1550718537670615
+setpoint|regime,1,eval,now:steady,16631,0.4,0.5,0.0
+setpoint|regime,1,eval,now:steady,16631,0.5,0.6000000000000001,0.0
+setpoint|regime,1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,1,eval,now:steady,16631,0.7000000000000001,0.8,5.519812398532861
+setpoint|regime,1,eval,now:steady,16631,0.8,0.9,0.27899705369490707
+setpoint|regime,1,eval,now:steady,16631,0.9,1.0,1.1622872948108953
+setpoint|regime,1,eval,now:recipe_change,756,0.0,0.1,0.9656084656084656
+setpoint|regime,1,eval,now:recipe_change,756,0.1,0.2,0.6481481481481481
+setpoint|regime,1,eval,now:recipe_change,756,0.2,0.30000000000000004,1.164021164021164
+setpoint|regime,1,eval,now:recipe_change,756,0.30000000000000004,0.4,0.2777777777777778
+setpoint|regime,1,eval,now:recipe_change,756,0.4,0.5,0.47619047619047616
+setpoint|regime,1,eval,now:recipe_change,756,0.5,0.6000000000000001,0.0
+setpoint|regime,1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,4.62962962962963
+setpoint|regime,1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.4365079365079365
+setpoint|regime,1,eval,now:recipe_change,756,0.8,0.9,0.8994708994708994
+setpoint|regime,1,eval,now:recipe_change,756,0.9,1.0,0.5026455026455026
+setpoint|regime,1,eval,now:startup,1188,0.0,0.1,0.7912457912457913
+setpoint|regime,1,eval,now:startup,1188,0.1,0.2,0.6481481481481481
+setpoint|regime,1,eval,now:startup,1188,0.2,0.30000000000000004,1.0437710437710437
+setpoint|regime,1,eval,now:startup,1188,0.30000000000000004,0.4,0.7239057239057239
+setpoint|regime,1,eval,now:startup,1188,0.4,0.5,0.0
+setpoint|regime,1,eval,now:startup,1188,0.5,0.6000000000000001,3.3417508417508417
+setpoint|regime,1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,1.3804713804713806
+setpoint|regime,1,eval,now:startup,1188,0.7000000000000001,0.8,0.4208754208754209
+setpoint|regime,1,eval,now:startup,1188,0.8,0.9,0.8585858585858586
+setpoint|regime,1,eval,now:startup,1188,0.9,1.0,0.7912457912457913
+setpoint|regime,1,eval,now:off,1727,0.0,0.1,3.2484076433121016
+setpoint|regime,1,eval,now:off,1727,0.1,0.2,0.011580775911986103
+setpoint|regime,1,eval,now:off,1727,0.2,0.30000000000000004,1.795020266357846
+setpoint|regime,1,eval,now:off,1727,0.30000000000000004,0.4,0.0
+setpoint|regime,1,eval,now:off,1727,0.4,0.5,0.0
+setpoint|regime,1,eval,now:off,1727,0.5,0.6000000000000001,0.005790387955993051
+setpoint|regime,1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,1.105964099594673
+setpoint|regime,1,eval,now:off,1727,0.7000000000000001,0.8,0.4632310364794441
+setpoint|regime,1,eval,now:off,1727,0.8,0.9,2.0497973364215403
+setpoint|regime,1,eval,now:off,1727,0.9,1.0,1.3202084539664158
+persist|regime+time,1,eval,all,20302,0.0,0.1,0.5364003546448626
+persist|regime+time,1,eval,all,20302,0.1,0.2,0.0945719633533642
+persist|regime+time,1,eval,all,20302,0.2,0.30000000000000004,1.4515811250123138
+persist|regime+time,1,eval,all,20302,0.30000000000000004,0.4,0.11575214264604472
+persist|regime+time,1,eval,all,20302,0.4,0.5,0.04334548320362526
+persist|regime+time,1,eval,all,20302,0.5,0.6000000000000001,0.02265786622007684
+persist|regime+time,1,eval,all,20302,0.6000000000000001,0.7000000000000001,1.6949069057235742
+persist|regime+time,1,eval,all,20302,0.7000000000000001,0.8,3.623780908284898
+persist|regime+time,1,eval,all,20302,0.8,0.9,0.5487144123731652
+persist|regime+time,1,eval,all,20302,0.9,1.0,1.868288838538075
+persist|regime+time,1,eval,running,18570,0.0,0.1,0.4361873990306947
+persist|regime+time,1,eval,running,18570,0.1,0.2,0.09423801830910071
+persist|regime+time,1,eval,running,18570,0.2,0.30000000000000004,1.583198707592892
+persist|regime+time,1,eval,running,18570,0.30000000000000004,0.4,0.1254711900915455
+persist|regime+time,1,eval,running,18570,0.4,0.5,0.046849757673667204
+persist|regime+time,1,eval,running,18570,0.5,0.6000000000000001,0.024232633279483037
+persist|regime+time,1,eval,running,18570,0.6000000000000001,0.7000000000000001,1.6445880452342487
+persist|regime+time,1,eval,running,18570,0.7000000000000001,0.8,3.9617662897145935
+persist|regime+time,1,eval,running,18570,0.8,0.9,0.22294022617124393
+persist|regime+time,1,eval,running,18570,0.9,1.0,1.860527732902531
+persist|regime+time,1,eval,now:steady,16631,0.0,0.1,0.5561902471288558
+persist|regime+time,1,eval,now:steady,16631,0.1,0.2,0.02284889663880705
+persist|regime+time,1,eval,now:steady,16631,0.2,0.30000000000000004,1.676387469184054
+persist|regime+time,1,eval,now:steady,16631,0.30000000000000004,0.4,0.0
+persist|regime+time,1,eval,now:steady,16631,0.4,0.5,0.0
+persist|regime+time,1,eval,now:steady,16631,0.5,0.6000000000000001,0.0
+persist|regime+time,1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,1.4623293848836512
+persist|regime+time,1,eval,now:steady,16631,0.7000000000000001,0.8,4.328062052792977
+persist|regime+time,1,eval,now:steady,16631,0.8,0.9,0.03607720521916902
+persist|regime+time,1,eval,now:steady,16631,0.9,1.0,1.9181047441524863
+persist|regime+time,1,eval,now:recipe_change,756,0.0,0.1,0.6216931216931216
+persist|regime+time,1,eval,now:recipe_change,756,0.1,0.2,0.9391534391534391
+persist|regime+time,1,eval,now:recipe_change,756,0.2,0.30000000000000004,0.82010582010582
+persist|regime+time,1,eval,now:recipe_change,756,0.30000000000000004,0.4,1.0052910052910051
+persist|regime+time,1,eval,now:recipe_change,756,0.4,0.5,0.37037037037037035
+persist|regime+time,1,eval,now:recipe_change,756,0.5,0.6000000000000001,0.0
+persist|regime+time,1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,4.087301587301587
+persist|regime+time,1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.09259259259259259
+persist|regime+time,1,eval,now:recipe_change,756,0.8,0.9,1.5608465608465607
+persist|regime+time,1,eval,now:recipe_change,756,0.9,1.0,0.5026455026455026
+persist|regime+time,1,eval,now:startup,1188,0.0,0.1,0.9848484848484849
+persist|regime+time,1,eval,now:startup,1188,0.1,0.2,0.6986531986531986
+persist|regime+time,1,eval,now:startup,1188,0.2,0.30000000000000004,0.8164983164983165
+persist|regime+time,1,eval,now:startup,1188,0.30000000000000004,0.4,1.3383838383838385
+persist|regime+time,1,eval,now:startup,1188,0.4,0.5,0.5050505050505051
+persist|regime+time,1,eval,now:startup,1188,0.5,0.6000000000000001,0.38720538720538716
+persist|regime+time,1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,2.5084175084175087
+persist|regime+time,1,eval,now:startup,1188,0.7000000000000001,0.8,0.9006734006734007
+persist|regime+time,1,eval,now:startup,1188,0.8,0.9,1.2289562289562288
+persist|regime+time,1,eval,now:startup,1188,0.9,1.0,0.6313131313131314
+persist|regime+time,1,eval,now:off,1727,0.0,0.1,0.0
+persist|regime+time,1,eval,now:off,1727,0.1,0.2,0.0
+persist|regime+time,1,eval,now:off,1727,0.2,0.30000000000000004,0.0
+persist|regime+time,1,eval,now:off,1727,0.30000000000000004,0.4,0.0
+persist|regime+time,1,eval,now:off,1727,0.4,0.5,0.0
+persist|regime+time,1,eval,now:off,1727,0.5,0.6000000000000001,0.0
+persist|regime+time,1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,2.3277359583092068
+persist|regime+time,1,eval,now:off,1727,0.7000000000000001,0.8,0.2605674580196873
+persist|regime+time,1,eval,now:off,1727,0.8,0.9,4.574406485234511
+persist|regime+time,1,eval,now:off,1727,0.9,1.0,2.837290098436595
+setpoint|regime+time,1,eval,all,20302,0.0,0.1,0.4329622697271205
+setpoint|regime+time,1,eval,all,20302,0.1,0.2,0.39404984730568415
+setpoint|regime+time,1,eval,all,20302,0.2,0.30000000000000004,1.357501723968082
+setpoint|regime+time,1,eval,all,20302,0.30000000000000004,0.4,1.0008866121564377
+setpoint|regime+time,1,eval,all,20302,0.4,0.5,0.09801989951728894
+setpoint|regime+time,1,eval,all,20302,0.5,0.6000000000000001,0.13890257117525368
+setpoint|regime+time,1,eval,all,20302,0.6000000000000001,0.7000000000000001,1.3836075263520837
+setpoint|regime+time,1,eval,all,20302,0.7000000000000001,0.8,3.7183528716382623
+setpoint|regime+time,1,eval,all,20302,0.8,0.9,0.6048665156142252
+setpoint|regime+time,1,eval,all,20302,0.9,1.0,0.870850162545562
+setpoint|regime+time,1,eval,running,18570,0.0,0.1,0.12816370490037696
+setpoint|regime+time,1,eval,running,18570,0.1,0.2,0.308562197092084
+setpoint|regime+time,1,eval,running,18570,0.2,0.30000000000000004,1.4345718901453957
+setpoint|regime+time,1,eval,running,18570,0.30000000000000004,0.4,1.022078621432418
+setpoint|regime+time,1,eval,running,18570,0.4,0.5,0.03823371028540657
+setpoint|regime+time,1,eval,running,18570,0.5,0.6000000000000001,0.06408185245018848
+setpoint|regime+time,1,eval,running,18570,0.6000000000000001,0.7000000000000001,1.4168012924071083
+setpoint|regime+time,1,eval,running,18570,0.7000000000000001,0.8,4.018309100700054
+setpoint|regime+time,1,eval,running,18570,0.8,0.9,0.617124394184168
+setpoint|regime+time,1,eval,running,18570,0.9,1.0,0.9520732364028002
+setpoint|regime+time,1,eval,now:steady,16631,0.0,0.1,0.24051470146112683
+setpoint|regime+time,1,eval,now:steady,16631,0.1,0.2,0.26817389212915643
+setpoint|regime+time,1,eval,now:steady,16631,0.2,0.30000000000000004,1.4545126570861644
+setpoint|regime+time,1,eval,now:steady,16631,0.30000000000000004,0.4,1.0757020022848898
+setpoint|regime+time,1,eval,now:steady,16631,0.4,0.5,0.0
+setpoint|regime+time,1,eval,now:steady,16631,0.5,0.6000000000000001,0.0
+setpoint|regime+time,1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,1.1640911550718538
+setpoint|regime+time,1,eval,now:steady,16631,0.7000000000000001,0.8,4.397811316216703
+setpoint|regime+time,1,eval,now:steady,16631,0.8,0.9,0.4882448439660874
+setpoint|regime+time,1,eval,now:steady,16631,0.9,1.0,0.9109494317840178
+setpoint|regime+time,1,eval,now:recipe_change,756,0.0,0.1,0.6349206349206349
+setpoint|regime+time,1,eval,now:recipe_change,756,0.1,0.2,0.7936507936507936
+setpoint|regime+time,1,eval,now:recipe_change,756,0.2,0.30000000000000004,1.1111111111111112
+setpoint|regime+time,1,eval,now:recipe_change,756,0.30000000000000004,0.4,0.41005291005291
+setpoint|regime+time,1,eval,now:recipe_change,756,0.4,0.5,0.5291005291005291
+setpoint|regime+time,1,eval,now:recipe_change,756,0.5,0.6000000000000001,0.05291005291005291
+setpoint|regime+time,1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,4.814814814814815
+setpoint|regime+time,1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.2513227513227513
+setpoint|regime+time,1,eval,now:recipe_change,756,0.8,0.9,1.0449735449735449
+setpoint|regime+time,1,eval,now:recipe_change,756,0.9,1.0,0.3571428571428571
+setpoint|regime+time,1,eval,now:startup,1188,0.0,0.1,0.6313131313131314
+setpoint|regime+time,1,eval,now:startup,1188,0.1,0.2,0.7491582491582492
+setpoint|regime+time,1,eval,now:startup,1188,0.2,0.30000000000000004,1.355218855218855
+setpoint|regime+time,1,eval,now:startup,1188,0.30000000000000004,0.4,0.6565656565656566
+setpoint|regime+time,1,eval,now:startup,1188,0.4,0.5,0.2609427609427609
+setpoint|regime+time,1,eval,now:startup,1188,0.5,0.6000000000000001,0.968013468013468
+setpoint|regime+time,1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,2.7020202020202024
+setpoint|regime+time,1,eval,now:startup,1188,0.7000000000000001,0.8,0.765993265993266
+setpoint|regime+time,1,eval,now:startup,1188,0.8,0.9,1.3973063973063973
+setpoint|regime+time,1,eval,now:startup,1188,0.9,1.0,0.5134680134680135
+setpoint|regime+time,1,eval,now:off,1727,0.0,0.1,2.0613781123335264
+setpoint|regime+time,1,eval,now:off,1727,0.1,0.2,1.1870295309785757
+setpoint|regime+time,1,eval,now:off,1727,0.2,0.30000000000000004,0.5327156919513607
+setpoint|regime+time,1,eval,now:off,1727,0.30000000000000004,0.4,0.7759119861030689
+setpoint|regime+time,1,eval,now:off,1727,0.4,0.5,0.7411696583671106
+setpoint|regime+time,1,eval,now:off,1727,0.5,0.6000000000000001,0.9438332368268675
+setpoint|regime+time,1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,1.0885929357266937
+setpoint|regime+time,1,eval,now:off,1727,0.7000000000000001,0.8,0.7237984944991315
+setpoint|regime+time,1,eval,now:off,1727,0.8,0.9,0.9901563404748117
+setpoint|regime+time,1,eval,now:off,1727,0.9,1.0,0.9554140127388535
+hybrid|regime+time,1,eval,all,20302,0.0,0.1,0.47729287754900995
+hybrid|regime+time,1,eval,all,20302,0.1,0.2,0.11230420648212
+hybrid|regime+time,1,eval,all,20302,0.2,0.30000000000000004,1.507733228253374
+hybrid|regime+time,1,eval,all,20302,0.30000000000000004,0.4,0.1226480149738942
+hybrid|regime+time,1,eval,all,20302,0.4,0.5,0.030046300857058415
+hybrid|regime+time,1,eval,all,20302,0.5,0.6000000000000001,0.058614914786720526
+hybrid|regime+time,1,eval,all,20302,0.6000000000000001,0.7000000000000001,1.7244606442715005
+hybrid|regime+time,1,eval,all,20302,0.7000000000000001,0.8,3.6902768200177323
+hybrid|regime+time,1,eval,all,20302,0.8,0.9,0.6753029258201162
+hybrid|regime+time,1,eval,all,20302,0.9,1.0,1.6013200669884742
+hybrid|regime+time,1,eval,running,18570,0.0,0.1,0.3683360258481422
+hybrid|regime+time,1,eval,running,18570,0.1,0.2,0.11093161012385569
+hybrid|regime+time,1,eval,running,18570,0.2,0.30000000000000004,1.6483575659666128
+hybrid|regime+time,1,eval,running,18570,0.30000000000000004,0.4,0.13408723747980614
+hybrid|regime+time,1,eval,running,18570,0.4,0.5,0.03284868066774367
+hybrid|regime+time,1,eval,running,18570,0.5,0.6000000000000001,0.06408185245018848
+hybrid|regime+time,1,eval,running,18570,0.6000000000000001,0.7000000000000001,1.6768982229402263
+hybrid|regime+time,1,eval,running,18570,0.7000000000000001,0.8,4.034464189553042
+hybrid|regime+time,1,eval,running,18570,0.8,0.9,0.3613354873451804
+hybrid|regime+time,1,eval,running,18570,0.9,1.0,1.5686591276252018
+hybrid|regime+time,1,eval,now:steady,16631,0.0,0.1,0.5080873068366304
+hybrid|regime+time,1,eval,now:steady,16631,0.1,0.2,0.043292646263002825
+hybrid|regime+time,1,eval,now:steady,16631,0.2,0.30000000000000004,1.7124646744032228
+hybrid|regime+time,1,eval,now:steady,16631,0.30000000000000004,0.4,0.06072996211893452
+hybrid|regime+time,1,eval,now:steady,16631,0.4,0.5,0.0
+hybrid|regime+time,1,eval,now:steady,16631,0.5,0.6000000000000001,0.0
+hybrid|regime+time,1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,1.4677409656665263
+hybrid|regime+time,1,eval,now:steady,16631,0.7000000000000001,0.8,4.4182550658409
+hybrid|regime+time,1,eval,now:steady,16631,0.8,0.9,0.19722205519812397
+hybrid|regime+time,1,eval,now:steady,16631,0.9,1.0,1.5922073236726595
+hybrid|regime+time,1,eval,now:recipe_change,756,0.0,0.1,0.6349206349206349
+hybrid|regime+time,1,eval,now:recipe_change,756,0.1,0.2,0.8862433862433862
+hybrid|regime+time,1,eval,now:recipe_change,756,0.2,0.30000000000000004,0.6878306878306878
+hybrid|regime+time,1,eval,now:recipe_change,756,0.30000000000000004,0.4,0.9788359788359788
+hybrid|regime+time,1,eval,now:recipe_change,756,0.4,0.5,0.3968253968253968
+hybrid|regime+time,1,eval,now:recipe_change,756,0.5,0.6000000000000001,0.05291005291005291
+hybrid|regime+time,1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,4.457671957671957
+hybrid|regime+time,1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.09259259259259259
+hybrid|regime+time,1,eval,now:recipe_change,756,0.8,0.9,1.3624338624338626
+hybrid|regime+time,1,eval,now:recipe_change,756,0.9,1.0,0.4497354497354497
+hybrid|regime+time,1,eval,now:startup,1188,0.0,0.1,0.6397306397306397
+hybrid|regime+time,1,eval,now:startup,1188,0.1,0.2,0.7491582491582492
+hybrid|regime+time,1,eval,now:startup,1188,0.2,0.30000000000000004,1.355218855218855
+hybrid|regime+time,1,eval,now:startup,1188,0.30000000000000004,0.4,0.622895622895623
+hybrid|regime+time,1,eval,now:startup,1188,0.4,0.5,0.2609427609427609
+hybrid|regime+time,1,eval,now:startup,1188,0.5,0.6000000000000001,0.968013468013468
+hybrid|regime+time,1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,2.7020202020202024
+hybrid|regime+time,1,eval,now:startup,1188,0.7000000000000001,0.8,0.7744107744107743
+hybrid|regime+time,1,eval,now:startup,1188,0.8,0.9,1.2626262626262628
+hybrid|regime+time,1,eval,now:startup,1188,0.9,1.0,0.664983164983165
+hybrid|regime+time,1,eval,now:off,1727,0.0,0.1,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.1,0.2,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.2,0.30000000000000004,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.30000000000000004,0.4,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.4,0.5,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.5,0.6000000000000001,0.0
+hybrid|regime+time,1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,2.3277359583092068
+hybrid|regime+time,1,eval,now:off,1727,0.7000000000000001,0.8,0.2605674580196873
+hybrid|regime+time,1,eval,now:off,1727,0.8,0.9,4.574406485234511
+hybrid|regime+time,1,eval,now:off,1727,0.9,1.0,2.837290098436595
+linear quantile (state features),1,eval,all,20302,0.0,0.1,0.5132499261156536
+linear quantile (state features),1,eval,all,20302,0.1,0.2,0.3974977834696089
+linear quantile (state features),1,eval,all,20302,0.2,0.30000000000000004,1.513151413653827
+linear quantile (state features),1,eval,all,20302,0.30000000000000004,0.4,0.24234065609299577
+linear quantile (state features),1,eval,all,20302,0.4,0.5,0.28076051620529996
+linear quantile (state features),1,eval,all,20302,0.5,0.6000000000000001,4.80346763865629
+linear quantile (state features),1,eval,all,20302,0.6000000000000001,0.7000000000000001,0.10097527337208158
+linear quantile (state features),1,eval,all,20302,0.7000000000000001,0.8,0.5058614914786721
+linear quantile (state features),1,eval,all,20302,0.8,0.9,1.0590089646340262
+linear quantile (state features),1,eval,all,20302,0.9,1.0,0.5836863363215448
+linear quantile (state features),1,eval,running,18570,0.0,0.1,0.40818524501884756
+linear quantile (state features),1,eval,running,18570,0.1,0.2,0.42757135164243404
+linear quantile (state features),1,eval,running,18570,0.2,0.30000000000000004,1.3026386645126546
+linear quantile (state features),1,eval,running,18570,0.30000000000000004,0.4,0.11200861604738827
+linear quantile (state features),1,eval,running,18570,0.4,0.5,0.09693053311793215
+linear quantile (state features),1,eval,running,18570,0.5,0.6000000000000001,5.193322563274098
+linear quantile (state features),1,eval,running,18570,0.6000000000000001,0.7000000000000001,0.11039310716208939
+linear quantile (state features),1,eval,running,18570,0.7000000000000001,0.8,0.5530425417339795
+linear quantile (state features),1,eval,running,18570,0.8,0.9,1.157781367797523
+linear quantile (state features),1,eval,running,18570,0.9,1.0,0.6381260096930532
+linear quantile (state features),1,eval,now:steady,16631,0.0,0.1,0.5447657988094522
+linear quantile (state features),1,eval,now:steady,16631,0.1,0.2,0.3866273825987614
+linear quantile (state features),1,eval,now:steady,16631,0.2,0.30000000000000004,1.3234321447898503
+linear quantile (state features),1,eval,now:steady,16631,0.30000000000000004,0.4,0.000601286753652817
+linear quantile (state features),1,eval,now:steady,16631,0.4,0.5,0.017437315855931692
+linear quantile (state features),1,eval,now:steady,16631,0.5,0.6000000000000001,5.545667728939931
+linear quantile (state features),1,eval,now:steady,16631,0.6000000000000001,0.7000000000000001,0.05050808730683663
+linear quantile (state features),1,eval,now:steady,16631,0.7000000000000001,0.8,0.3956466839035536
+linear quantile (state features),1,eval,now:steady,16631,0.8,0.9,1.1664963020864652
+linear quantile (state features),1,eval,now:steady,16631,0.9,1.0,0.568817268955565
+linear quantile (state features),1,eval,now:recipe_change,756,0.0,0.1,0.6746031746031745
+linear quantile (state features),1,eval,now:recipe_change,756,0.1,0.2,1.23015873015873
+linear quantile (state features),1,eval,now:recipe_change,756,0.2,0.30000000000000004,1.164021164021164
+linear quantile (state features),1,eval,now:recipe_change,756,0.30000000000000004,0.4,0.7936507936507936
+linear quantile (state features),1,eval,now:recipe_change,756,0.4,0.5,0.15873015873015872
+linear quantile (state features),1,eval,now:recipe_change,756,0.5,0.6000000000000001,3.7830687830687832
+linear quantile (state features),1,eval,now:recipe_change,756,0.6000000000000001,0.7000000000000001,0.13227513227513227
+linear quantile (state features),1,eval,now:recipe_change,756,0.7000000000000001,0.8,0.701058201058201
+linear quantile (state features),1,eval,now:recipe_change,756,0.8,0.9,0.9259259259259258
+linear quantile (state features),1,eval,now:recipe_change,756,0.9,1.0,0.4365079365079365
+linear quantile (state features),1,eval,now:startup,1188,0.0,0.1,0.7154882154882154
+linear quantile (state features),1,eval,now:startup,1188,0.1,0.2,0.5976430976430976
+linear quantile (state features),1,eval,now:startup,1188,0.2,0.30000000000000004,1.144781144781145
+linear quantile (state features),1,eval,now:startup,1188,0.30000000000000004,0.4,1.245791245791246
+linear quantile (state features),1,eval,now:startup,1188,0.4,0.5,1.1784511784511784
+linear quantile (state features),1,eval,now:startup,1188,0.5,0.6000000000000001,1.1531986531986531
+linear quantile (state features),1,eval,now:startup,1188,0.6000000000000001,0.7000000000000001,0.9343434343434344
+linear quantile (state features),1,eval,now:startup,1188,0.7000000000000001,0.8,2.491582491582492
+linear quantile (state features),1,eval,now:startup,1188,0.8,0.9,0.30303030303030304
+linear quantile (state features),1,eval,now:startup,1188,0.9,1.0,0.2356902356902357
+linear quantile (state features),1,eval,now:off,1727,0.0,0.1,0.0
+linear quantile (state features),1,eval,now:off,1727,0.1,0.2,0.0
+linear quantile (state features),1,eval,now:off,1727,0.2,0.30000000000000004,3.7463810075275044
+linear quantile (state features),1,eval,now:off,1727,0.30000000000000004,0.4,1.6386797915460336
+linear quantile (state features),1,eval,now:off,1727,0.4,0.5,2.252460914881297
+linear quantile (state features),1,eval,now:off,1727,0.5,0.6000000000000001,0.6137811233352635
+linear quantile (state features),1,eval,now:off,1727,0.6000000000000001,0.7000000000000001,0.0
+linear quantile (state features),1,eval,now:off,1727,0.7000000000000001,0.8,0.11580775911986102
+linear quantile (state features),1,eval,now:off,1727,0.8,0.9,0.6022003474232773
+linear quantile (state features),1,eval,now:off,1727,0.9,1.0,1.0306890561667632
+persist|regime,2,eval,all,20420,0.0,0.1,0.8192948090107738
+persist|regime,2,eval,all,20420,0.1,0.2,0.08765915768854064
+persist|regime,2,eval,all,20420,0.2,0.30000000000000004,1.405484818805093
+persist|regime,2,eval,all,20420,0.30000000000000004,0.4,0.09941234084231146
+persist|regime,2,eval,all,20420,0.4,0.5,0.05827619980411362
+persist|regime,2,eval,all,20420,0.5,0.6000000000000001,0.06072477962781587
+persist|regime,2,eval,all,20420,0.6000000000000001,0.7000000000000001,0.06856023506366307
+persist|regime,2,eval,all,20420,0.7000000000000001,0.8,3.7629774730656216
+persist|regime,2,eval,all,20420,0.8,0.9,1.6811949069539667
+persist|regime,2,eval,all,20420,0.9,1.0,1.9564152791380998
+persist|regime,2,eval,running,17014,0.0,0.1,0.8175620077583167
+persist|regime,2,eval,running,17014,0.1,0.2,0.09462795345009992
+persist|regime,2,eval,running,17014,0.2,0.30000000000000004,1.6762666039731986
+persist|regime,2,eval,running,17014,0.30000000000000004,0.4,0.11931350652403902
+persist|regime,2,eval,running,17014,0.4,0.5,0.06994240037616081
+persist|regime,2,eval,running,17014,0.5,0.6000000000000001,0.0728811566944869
+persist|regime,2,eval,running,17014,0.6000000000000001,0.7000000000000001,0.08228517691313036
+persist|regime,2,eval,running,17014,0.7000000000000001,0.8,4.516280710003526
+persist|regime,2,eval,running,17014,0.8,0.9,0.2027741859644998
+persist|regime,2,eval,running,17014,0.9,1.0,2.3480662983425415
+persist|regime,2,eval,now:steady,15107,0.0,0.1,0.9909313563248825
+persist|regime,2,eval,now:steady,15107,0.1,0.2,0.0
+persist|regime,2,eval,now:steady,15107,0.2,0.30000000000000004,1.7382670285298207
+persist|regime,2,eval,now:steady,15107,0.30000000000000004,0.4,0.0
+persist|regime,2,eval,now:steady,15107,0.4,0.5,0.0
+persist|regime,2,eval,now:steady,15107,0.5,0.6000000000000001,0.0
+persist|regime,2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,2,eval,now:steady,15107,0.7000000000000001,0.8,4.909644535645727
+persist|regime,2,eval,now:steady,15107,0.8,0.9,0.0
+persist|regime,2,eval,now:steady,15107,0.9,1.0,2.36115707949957
+persist|regime,2,eval,now:recipe_change,593,0.0,0.1,1.1973018549747048
+persist|regime,2,eval,now:recipe_change,593,0.1,0.2,0.9780775716694773
+persist|regime,2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.231028667790894
+persist|regime,2,eval,now:recipe_change,593,0.30000000000000004,0.4,0.8600337268128162
+persist|regime,2,eval,now:recipe_change,593,0.4,0.5,0.5059021922428331
+persist|regime,2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.0
+persist|regime,2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.360876897133221
+persist|regime,2,eval,now:recipe_change,593,0.7000000000000001,0.8,0.050590219224283306
+persist|regime,2,eval,now:recipe_change,593,0.8,0.9,1.8381112984822934
+persist|regime,2,eval,now:recipe_change,593,0.9,1.0,0.9780775716694773
+persist|regime,2,eval,now:startup,1304,0.0,0.1,0.8052147239263803
+persist|regime,2,eval,now:startup,1304,0.1,0.2,0.9279141104294479
+persist|regime,2,eval,now:startup,1304,0.2,0.30000000000000004,1.3113496932515336
+persist|regime,2,eval,now:startup,1304,0.30000000000000004,0.4,1.165644171779141
+persist|regime,2,eval,now:startup,1304,0.4,0.5,0.6825153374233128
+persist|regime,2,eval,now:startup,1304,0.5,0.6000000000000001,0.9509202453987731
+persist|regime,2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,2,eval,now:startup,1304,0.7000000000000001,0.8,2.0245398773006134
+persist|regime,2,eval,now:startup,1304,0.8,0.9,1.2576687116564416
+persist|regime,2,eval,now:startup,1304,0.9,1.0,0.8742331288343558
+persist|regime,2,eval,now:off,3416,0.0,0.1,0.0
+persist|regime,2,eval,now:off,3416,0.1,0.2,0.0
+persist|regime,2,eval,now:off,3416,0.2,0.30000000000000004,0.0
+persist|regime,2,eval,now:off,3416,0.30000000000000004,0.4,0.0
+persist|regime,2,eval,now:off,3416,0.4,0.5,0.0
+persist|regime,2,eval,now:off,3416,0.5,0.6000000000000001,0.0
+persist|regime,2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,2,eval,now:off,3416,0.7000000000000001,0.8,0.0
+persist|regime,2,eval,now:off,3416,0.8,0.9,9.250585480093678
+persist|regime,2,eval,now:off,3416,0.9,1.0,0.7494145199063231
+setpoint|regime,2,eval,all,20420,0.0,0.1,0.5235063663075417
+setpoint|regime,2,eval,all,20420,0.1,0.2,0.7198824681684624
+setpoint|regime,2,eval,all,20420,0.2,0.30000000000000004,1.7208619000979433
+setpoint|regime,2,eval,all,20420,0.30000000000000004,0.4,0.9926542605288933
+setpoint|regime,2,eval,all,20420,0.4,0.5,0.013222331047992166
+setpoint|regime,2,eval,all,20420,0.5,0.6000000000000001,0.2899118511263467
+setpoint|regime,2,eval,all,20420,0.6000000000000001,0.7000000000000001,0.3491674828599412
+setpoint|regime,2,eval,all,20420,0.7000000000000001,0.8,2.751224289911851
+setpoint|regime,2,eval,all,20420,0.8,0.9,0.9094025465230167
+setpoint|regime,2,eval,all,20420,0.9,1.0,1.7301665034280118
+setpoint|regime,2,eval,running,17014,0.0,0.1,0.417303397202304
+setpoint|regime,2,eval,running,17014,0.1,0.2,0.4126013870929823
+setpoint|regime,2,eval,running,17014,0.2,0.30000000000000004,1.2883507699541554
+setpoint|regime,2,eval,running,17014,0.30000000000000004,0.4,1.1913718114493945
+setpoint|regime,2,eval,running,17014,0.4,0.5,0.015869284118960856
+setpoint|regime,2,eval,running,17014,0.5,0.6000000000000001,0.19395791700952156
+setpoint|regime,2,eval,running,17014,0.6000000000000001,0.7000000000000001,0.1921946632185259
+setpoint|regime,2,eval,running,17014,0.7000000000000001,0.8,3.249088985541319
+setpoint|regime,2,eval,running,17014,0.8,0.9,0.9627365698836253
+setpoint|regime,2,eval,running,17014,0.9,1.0,2.0765252145292115
+setpoint|regime,2,eval,now:steady,15107,0.0,0.1,0.5646389091149798
+setpoint|regime,2,eval,now:steady,15107,0.1,0.2,0.3680413053551334
+setpoint|regime,2,eval,now:steady,15107,0.2,0.30000000000000004,1.295425961474813
+setpoint|regime,2,eval,now:steady,15107,0.30000000000000004,0.4,1.2570331634341696
+setpoint|regime,2,eval,now:steady,15107,0.4,0.5,0.0
+setpoint|regime,2,eval,now:steady,15107,0.5,0.6000000000000001,0.0
+setpoint|regime,2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,2,eval,now:steady,15107,0.7000000000000001,0.8,3.607599126232872
+setpoint|regime,2,eval,now:steady,15107,0.8,0.9,0.9161315946250083
+setpoint|regime,2,eval,now:steady,15107,0.9,1.0,1.9911299397630238
+setpoint|regime,2,eval,now:recipe_change,593,0.0,0.1,1.2141652613827993
+setpoint|regime,2,eval,now:recipe_change,593,0.1,0.2,0.7925801011804384
+setpoint|regime,2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.5851602023608768
+setpoint|regime,2,eval,now:recipe_change,593,0.30000000000000004,0.4,0.387858347386172
+setpoint|regime,2,eval,now:recipe_change,593,0.4,0.5,0.45531197301854975
+setpoint|regime,2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.0
+setpoint|regime,2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.6475548060708265
+setpoint|regime,2,eval,now:recipe_change,593,0.7000000000000001,0.8,0.25295109612141653
+setpoint|regime,2,eval,now:recipe_change,593,0.8,0.9,0.9949409780775718
+setpoint|regime,2,eval,now:recipe_change,593,0.9,1.0,1.669477234401349
+setpoint|regime,2,eval,now:startup,1304,0.0,0.1,0.7822085889570553
+setpoint|regime,2,eval,now:startup,1304,0.1,0.2,0.7592024539877301
+setpoint|regime,2,eval,now:startup,1304,0.2,0.30000000000000004,1.0736196319018405
+setpoint|regime,2,eval,now:startup,1304,0.30000000000000004,0.4,0.8052147239263803
+setpoint|regime,2,eval,now:startup,1304,0.4,0.5,0.0
+setpoint|regime,2,eval,now:startup,1304,0.5,0.6000000000000001,2.5306748466257667
+setpoint|regime,2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,1.2960122699386503
+setpoint|regime,2,eval,now:startup,1304,0.7000000000000001,0.8,0.4831288343558282
+setpoint|regime,2,eval,now:startup,1304,0.8,0.9,1.0966257668711656
+setpoint|regime,2,eval,now:startup,1304,0.9,1.0,1.1733128834355828
+setpoint|regime,2,eval,now:off,3416,0.0,0.1,0.12295081967213115
+setpoint|regime,2,eval,now:off,3416,0.1,0.2,2.2482435597189694
+setpoint|regime,2,eval,now:off,3416,0.2,0.30000000000000004,3.8729508196721314
+setpoint|regime,2,eval,now:off,3416,0.30000000000000004,0.4,0.0
+setpoint|regime,2,eval,now:off,3416,0.4,0.5,0.0
+setpoint|regime,2,eval,now:off,3416,0.5,0.6000000000000001,0.7669789227166277
+setpoint|regime,2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,1.132903981264637
+setpoint|regime,2,eval,now:off,3416,0.7000000000000001,0.8,0.26346604215456676
+setpoint|regime,2,eval,now:off,3416,0.8,0.9,0.7933255269320844
+setpoint|regime,2,eval,now:off,3416,0.9,1.0,0.7991803278688525
+persist|regime+time,2,eval,all,20420,0.0,0.1,0.7987267384916747
+persist|regime+time,2,eval,all,20420,0.1,0.2,0.09941234084231146
+persist|regime+time,2,eval,all,20420,0.2,0.30000000000000004,1.378060724779628
+persist|regime+time,2,eval,all,20420,0.30000000000000004,0.4,0.0881488736532811
+persist|regime+time,2,eval,all,20420,0.4,0.5,0.05631733594515181
+persist|regime+time,2,eval,all,20420,0.5,0.6000000000000001,0.039666993143976495
+persist|regime+time,2,eval,all,20420,0.6000000000000001,0.7000000000000001,0.9049951028403526
+persist|regime+time,2,eval,all,20420,0.7000000000000001,0.8,3.2497551420176296
+persist|regime+time,2,eval,all,20420,0.8,0.9,0.6846229187071498
+persist|regime+time,2,eval,all,20420,0.9,1.0,2.700293829578844
+persist|regime+time,2,eval,running,17014,0.0,0.1,0.7905254496297167
+persist|regime+time,2,eval,running,17014,0.1,0.2,0.10697072998706947
+persist|regime+time,2,eval,running,17014,0.2,0.30000000000000004,1.6474667920536028
+persist|regime+time,2,eval,running,17014,0.30000000000000004,0.4,0.10579522745973903
+persist|regime+time,2,eval,running,17014,0.4,0.5,0.06759139532149994
+persist|regime+time,2,eval,running,17014,0.5,0.6000000000000001,0.04760785235688257
+persist|regime+time,2,eval,running,17014,0.6000000000000001,0.7000000000000001,0.8205007640766427
+persist|regime+time,2,eval,running,17014,0.7000000000000001,0.8,3.900317385682379
+persist|regime+time,2,eval,running,17014,0.8,0.9,0.23333725167509112
+persist|regime+time,2,eval,running,17014,0.9,1.0,2.2798871517573764
+persist|regime+time,2,eval,now:steady,15107,0.0,0.1,0.9591580062222811
+persist|regime+time,2,eval,now:steady,15107,0.1,0.2,0.03177335010260144
+persist|regime+time,2,eval,now:steady,15107,0.2,0.30000000000000004,1.7382670285298207
+persist|regime+time,2,eval,now:steady,15107,0.30000000000000004,0.4,0.0
+persist|regime+time,2,eval,now:steady,15107,0.4,0.5,0.0
+persist|regime+time,2,eval,now:steady,15107,0.5,0.6000000000000001,0.0
+persist|regime+time,2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,0.6672403521546304
+persist|regime+time,2,eval,now:steady,15107,0.7000000000000001,0.8,4.242404183491097
+persist|regime+time,2,eval,now:steady,15107,0.8,0.9,0.029787515721188852
+persist|regime+time,2,eval,now:steady,15107,0.9,1.0,2.331369563778381
+persist|regime+time,2,eval,now:recipe_change,593,0.0,0.1,1.2647554806070826
+persist|regime+time,2,eval,now:recipe_change,593,0.1,0.2,0.775716694772344
+persist|regime+time,2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.281618887015177
+persist|regime+time,2,eval,now:recipe_change,593,0.30000000000000004,0.4,0.6745362563237773
+persist|regime+time,2,eval,now:recipe_change,593,0.4,0.5,0.775716694772344
+persist|regime+time,2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.0
+persist|regime+time,2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.3440134907251267
+persist|regime+time,2,eval,now:recipe_change,593,0.7000000000000001,0.8,0.26981450252951095
+persist|regime+time,2,eval,now:recipe_change,593,0.8,0.9,1.7537942664418213
+persist|regime+time,2,eval,now:recipe_change,593,0.9,1.0,0.8600337268128162
+persist|regime+time,2,eval,now:startup,1304,0.0,0.1,0.8205521472392638
+persist|regime+time,2,eval,now:startup,1304,0.1,0.2,0.8358895705521473
+persist|regime+time,2,eval,now:startup,1304,0.2,0.30000000000000004,0.8588957055214724
+persist|regime+time,2,eval,now:startup,1304,0.30000000000000004,0.4,1.0736196319018405
+persist|regime+time,2,eval,now:startup,1304,0.4,0.5,0.5291411042944785
+persist|regime+time,2,eval,now:startup,1304,0.5,0.6000000000000001,0.6211656441717792
+persist|regime+time,2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,1.8481595092024539
+persist|regime+time,2,eval,now:startup,1304,0.7000000000000001,0.8,1.0966257668711656
+persist|regime+time,2,eval,now:startup,1304,0.8,0.9,1.0966257668711656
+persist|regime+time,2,eval,now:startup,1304,0.9,1.0,1.219325153374233
+persist|regime+time,2,eval,now:off,3416,0.0,0.1,0.0
+persist|regime+time,2,eval,now:off,3416,0.1,0.2,0.0
+persist|regime+time,2,eval,now:off,3416,0.2,0.30000000000000004,0.0
+persist|regime+time,2,eval,now:off,3416,0.30000000000000004,0.4,0.0
+persist|regime+time,2,eval,now:off,3416,0.4,0.5,0.0
+persist|regime+time,2,eval,now:off,3416,0.5,0.6000000000000001,0.0
+persist|regime+time,2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,1.3466042154566746
+persist|regime+time,2,eval,now:off,3416,0.7000000000000001,0.8,0.1990632318501171
+persist|regime+time,2,eval,now:off,3416,0.8,0.9,3.237704918032787
+persist|regime+time,2,eval,now:off,3416,0.9,1.0,5.216627634660421
+setpoint|regime+time,2,eval,all,20420,0.0,0.1,0.7365328109696376
+setpoint|regime+time,2,eval,all,20420,0.1,0.2,0.8770812928501469
+setpoint|regime+time,2,eval,all,20420,0.2,0.30000000000000004,1.3383937316356516
+setpoint|regime+time,2,eval,all,20420,0.30000000000000004,0.4,0.896669931439765
+setpoint|regime+time,2,eval,all,20420,0.4,0.5,0.1821743388834476
+setpoint|regime+time,2,eval,all,20420,0.5,0.6000000000000001,0.17286973555337903
+setpoint|regime+time,2,eval,all,20420,0.6000000000000001,0.7000000000000001,1.0533790401567091
+setpoint|regime+time,2,eval,all,20420,0.7000000000000001,0.8,2.2086190009794318
+setpoint|regime+time,2,eval,all,20420,0.8,0.9,0.9534769833496571
+setpoint|regime+time,2,eval,all,20420,0.9,1.0,1.5808031341821742
+setpoint|regime+time,2,eval,running,17014,0.0,0.1,0.43493593511226053
+setpoint|regime+time,2,eval,running,17014,0.1,0.2,0.44257670153990836
+setpoint|regime+time,2,eval,running,17014,0.2,0.30000000000000004,1.4705536616903727
+setpoint|regime+time,2,eval,running,17014,0.30000000000000004,0.4,0.9586223110379688
+setpoint|regime+time,2,eval,running,17014,0.4,0.5,0.04231809098389562
+setpoint|regime+time,2,eval,running,17014,0.5,0.6000000000000001,0.06994240037616081
+setpoint|regime+time,2,eval,running,17014,0.6000000000000001,0.7000000000000001,1.0426707417420948
+setpoint|regime+time,2,eval,running,17014,0.7000000000000001,0.8,2.6213706359468674
+setpoint|regime+time,2,eval,running,17014,0.8,0.9,1.1067356294816035
+setpoint|regime+time,2,eval,running,17014,0.9,1.0,1.8102738920888681
+setpoint|regime+time,2,eval,now:steady,15107,0.0,0.1,0.5758919706096511
+setpoint|regime+time,2,eval,now:steady,15107,0.1,0.2,0.4309260607665321
+setpoint|regime+time,2,eval,now:steady,15107,0.2,0.30000000000000004,1.4787846693585753
+setpoint|regime+time,2,eval,now:steady,15107,0.30000000000000004,0.4,0.9995366386443371
+setpoint|regime+time,2,eval,now:steady,15107,0.4,0.5,0.0
+setpoint|regime+time,2,eval,now:steady,15107,0.5,0.6000000000000001,0.0
+setpoint|regime+time,2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,0.8850201893162111
+setpoint|regime+time,2,eval,now:steady,15107,0.7000000000000001,0.8,2.833123717481962
+setpoint|regime+time,2,eval,now:steady,15107,0.8,0.9,1.0121135897266167
+setpoint|regime+time,2,eval,now:steady,15107,0.9,1.0,1.7846031640961144
+setpoint|regime+time,2,eval,now:recipe_change,593,0.0,0.1,1.231028667790894
+setpoint|regime+time,2,eval,now:recipe_change,593,0.1,0.2,0.48903878583473864
+setpoint|regime+time,2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.399662731871838
+setpoint|regime+time,2,eval,now:recipe_change,593,0.30000000000000004,0.4,0.5902192242833052
+setpoint|regime+time,2,eval,now:recipe_change,593,0.4,0.5,0.5733558178752108
+setpoint|regime+time,2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.15177065767284992
+setpoint|regime+time,2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.6475548060708265
+setpoint|regime+time,2,eval,now:recipe_change,593,0.7000000000000001,0.8,0.25295109612141653
+setpoint|regime+time,2,eval,now:recipe_change,593,0.8,0.9,1.163575042158516
+setpoint|regime+time,2,eval,now:recipe_change,593,0.9,1.0,1.5008431703204048
+setpoint|regime+time,2,eval,now:startup,1304,0.0,0.1,0.8358895705521473
+setpoint|regime+time,2,eval,now:startup,1304,0.1,0.2,0.598159509202454
+setpoint|regime+time,2,eval,now:startup,1304,0.2,0.30000000000000004,1.418711656441718
+setpoint|regime+time,2,eval,now:startup,1304,0.30000000000000004,0.4,0.6595092024539877
+setpoint|regime+time,2,eval,now:startup,1304,0.4,0.5,0.28374233128834353
+setpoint|regime+time,2,eval,now:startup,1304,0.5,0.6000000000000001,0.8358895705521473
+setpoint|regime+time,2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,2.116564417177914
+setpoint|regime+time,2,eval,now:startup,1304,0.7000000000000001,0.8,0.7898773006134969
+setpoint|regime+time,2,eval,now:startup,1304,0.8,0.9,1.441717791411043
+setpoint|regime+time,2,eval,now:startup,1304,0.9,1.0,1.0199386503067485
+setpoint|regime+time,2,eval,now:off,3416,0.0,0.1,1.323185011709602
+setpoint|regime+time,2,eval,now:off,3416,0.1,0.2,3.024004683840749
+setpoint|regime+time,2,eval,now:off,3416,0.2,0.30000000000000004,0.6762295081967213
+setpoint|regime+time,2,eval,now:off,3416,0.30000000000000004,0.4,0.585480093676815
+setpoint|regime+time,2,eval,now:off,3416,0.4,0.5,0.8811475409836066
+setpoint|regime+time,2,eval,now:off,3416,0.5,0.6000000000000001,0.6879391100702575
+setpoint|regime+time,2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,1.1153395784543325
+setpoint|regime+time,2,eval,now:off,3416,0.7000000000000001,0.8,0.3278688524590164
+setpoint|regime+time,2,eval,now:off,3416,0.8,0.9,0.47131147540983603
+setpoint|regime+time,2,eval,now:off,3416,0.9,1.0,0.9074941451990632
+hybrid|regime+time,2,eval,all,20420,0.0,0.1,0.5455435847208618
+hybrid|regime+time,2,eval,all,20420,0.1,0.2,0.2997061704211557
+hybrid|regime+time,2,eval,all,20420,0.2,0.30000000000000004,1.2159647404505387
+hybrid|regime+time,2,eval,all,20420,0.30000000000000004,0.4,0.7668952007835456
+hybrid|regime+time,2,eval,all,20420,0.4,0.5,0.04015670910871695
+hybrid|regime+time,2,eval,all,20420,0.5,0.6000000000000001,0.05337904015670911
+hybrid|regime+time,2,eval,all,20420,0.6000000000000001,0.7000000000000001,0.737022526934378
+hybrid|regime+time,2,eval,all,20420,0.7000000000000001,0.8,2.6190009794319296
+hybrid|regime+time,2,eval,all,20420,0.8,0.9,1.2884427032321253
+hybrid|regime+time,2,eval,all,20420,0.9,1.0,2.4338883447600392
+hybrid|regime+time,2,eval,running,17014,0.0,0.1,0.47137651345950393
+hybrid|regime+time,2,eval,running,17014,0.1,0.2,0.3561772657811214
+hybrid|regime+time,2,eval,running,17014,0.2,0.30000000000000004,1.4593863876807336
+hybrid|regime+time,2,eval,running,17014,0.30000000000000004,0.4,0.9204184788997296
+hybrid|regime+time,2,eval,running,17014,0.4,0.5,0.04819560362054778
+hybrid|regime+time,2,eval,running,17014,0.5,0.6000000000000001,0.06406488773950864
+hybrid|regime+time,2,eval,running,17014,0.6000000000000001,0.7000000000000001,0.6189020806394734
+hybrid|regime+time,2,eval,running,17014,0.7000000000000001,0.8,3.14329375808158
+hybrid|regime+time,2,eval,running,17014,0.8,0.9,0.9580345597743035
+hybrid|regime+time,2,eval,running,17014,0.9,1.0,1.9601504643234982
+hybrid|regime+time,2,eval,now:steady,15107,0.0,0.1,0.6162706030317071
+hybrid|regime+time,2,eval,now:steady,15107,0.1,0.2,0.332958231283511
+hybrid|regime+time,2,eval,now:steady,15107,0.2,0.30000000000000004,1.4609121599258623
+hybrid|regime+time,2,eval,now:steady,15107,0.30000000000000004,0.4,0.965777454160323
+hybrid|regime+time,2,eval,now:steady,15107,0.4,0.5,0.0
+hybrid|regime+time,2,eval,now:steady,15107,0.5,0.6000000000000001,0.0
+hybrid|regime+time,2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,0.44085523267359505
+hybrid|regime+time,2,eval,now:steady,15107,0.7000000000000001,0.8,3.374594558813795
+hybrid|regime+time,2,eval,now:steady,15107,0.8,0.9,0.864499900708281
+hybrid|regime+time,2,eval,now:steady,15107,0.9,1.0,1.9441318594029258
+hybrid|regime+time,2,eval,now:recipe_change,593,0.0,0.1,1.281618887015177
+hybrid|regime+time,2,eval,now:recipe_change,593,0.1,0.2,0.48903878583473864
+hybrid|regime+time,2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.4671163575042159
+hybrid|regime+time,2,eval,now:recipe_change,593,0.30000000000000004,0.4,0.5733558178752108
+hybrid|regime+time,2,eval,now:recipe_change,593,0.4,0.5,0.7588532883642496
+hybrid|regime+time,2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.0
+hybrid|regime+time,2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.5969645868465427
+hybrid|regime+time,2,eval,now:recipe_change,593,0.7000000000000001,0.8,0.43844856661045534
+hybrid|regime+time,2,eval,now:recipe_change,593,0.8,0.9,0.9612141652613827
+hybrid|regime+time,2,eval,now:recipe_change,593,0.9,1.0,1.4333895446880272
+hybrid|regime+time,2,eval,now:startup,1304,0.0,0.1,0.8205521472392638
+hybrid|regime+time,2,eval,now:startup,1304,0.1,0.2,0.6134969325153374
+hybrid|regime+time,2,eval,now:startup,1304,0.2,0.30000000000000004,1.4493865030674846
+hybrid|regime+time,2,eval,now:startup,1304,0.30000000000000004,0.4,0.5598159509202454
+hybrid|regime+time,2,eval,now:startup,1304,0.4,0.5,0.28374233128834353
+hybrid|regime+time,2,eval,now:startup,1304,0.5,0.6000000000000001,0.8358895705521473
+hybrid|regime+time,2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,1.7254601226993866
+hybrid|regime+time,2,eval,now:startup,1304,0.7000000000000001,0.8,1.196319018404908
+hybrid|regime+time,2,eval,now:startup,1304,0.8,0.9,1.2423312883435584
+hybrid|regime+time,2,eval,now:startup,1304,0.9,1.0,1.2730061349693251
+hybrid|regime+time,2,eval,now:off,3416,0.0,0.1,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.1,0.2,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.2,0.30000000000000004,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.30000000000000004,0.4,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.4,0.5,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.5,0.6000000000000001,0.0
+hybrid|regime+time,2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,1.3466042154566746
+hybrid|regime+time,2,eval,now:off,3416,0.7000000000000001,0.8,0.1990632318501171
+hybrid|regime+time,2,eval,now:off,3416,0.8,0.9,3.237704918032787
+hybrid|regime+time,2,eval,now:off,3416,0.9,1.0,5.216627634660421
+linear quantile (state features),2,eval,all,20420,0.0,0.1,0.7722820763956905
+linear quantile (state features),2,eval,all,20420,0.1,0.2,0.7531831537708129
+linear quantile (state features),2,eval,all,20420,0.2,0.30000000000000004,0.8937316356513223
+linear quantile (state features),2,eval,all,20420,0.30000000000000004,0.4,0.7091087169441723
+linear quantile (state features),2,eval,all,20420,0.4,0.5,0.8320274240940255
+linear quantile (state features),2,eval,all,20420,0.5,0.6000000000000001,0.09794319294809012
+linear quantile (state features),2,eval,all,20420,0.6000000000000001,0.7000000000000001,3.212047012732615
+linear quantile (state features),2,eval,all,20420,0.7000000000000001,0.8,0.7629774730656219
+linear quantile (state features),2,eval,all,20420,0.8,0.9,0.9848188050930461
+linear quantile (state features),2,eval,all,20420,0.9,1.0,0.9818805093046034
+linear quantile (state features),2,eval,running,17014,0.0,0.1,0.7576113788644645
+linear quantile (state features),2,eval,running,17014,0.1,0.2,0.888679910661808
+linear quantile (state features),2,eval,running,17014,0.2,0.30000000000000004,0.8504760785235688
+linear quantile (state features),2,eval,running,17014,0.30000000000000004,0.4,0.1287175267426825
+linear quantile (state features),2,eval,running,17014,0.4,0.5,0.14164805454331728
+linear quantile (state features),2,eval,running,17014,0.5,0.6000000000000001,0.10638297872340426
+linear quantile (state features),2,eval,running,17014,0.6000000000000001,0.7000000000000001,3.850358528270836
+linear quantile (state features),2,eval,running,17014,0.7000000000000001,0.8,0.9157164687904079
+linear quantile (state features),2,eval,running,17014,0.8,0.9,1.1819677912307511
+linear quantile (state features),2,eval,running,17014,0.9,1.0,1.1784412836487599
+linear quantile (state features),2,eval,now:steady,15107,0.0,0.1,0.9512146686966306
+linear quantile (state features),2,eval,now:steady,15107,0.1,0.2,0.9234129873568544
+linear quantile (state features),2,eval,now:steady,15107,0.2,0.30000000000000004,0.8294168266366585
+linear quantile (state features),2,eval,now:steady,15107,0.30000000000000004,0.4,0.0066194479380419675
+linear quantile (state features),2,eval,now:steady,15107,0.4,0.5,0.01853445422651751
+linear quantile (state features),2,eval,now:steady,15107,0.5,0.6000000000000001,0.013900840669888132
+linear quantile (state features),2,eval,now:steady,15107,0.6000000000000001,0.7000000000000001,4.135169126894817
+linear quantile (state features),2,eval,now:steady,15107,0.7000000000000001,0.8,0.810882372410141
+linear quantile (state features),2,eval,now:steady,15107,0.8,0.9,1.1590653339511485
+linear quantile (state features),2,eval,now:steady,15107,0.9,1.0,1.1517839412193023
+linear quantile (state features),2,eval,now:recipe_change,593,0.0,0.1,1.129848229342327
+linear quantile (state features),2,eval,now:recipe_change,593,0.1,0.2,0.8094435075885329
+linear quantile (state features),2,eval,now:recipe_change,593,0.2,0.30000000000000004,1.315345699831366
+linear quantile (state features),2,eval,now:recipe_change,593,0.30000000000000004,0.4,1.1467116357504217
+linear quantile (state features),2,eval,now:recipe_change,593,0.4,0.5,0.3709949409780776
+linear quantile (state features),2,eval,now:recipe_change,593,0.5,0.6000000000000001,0.03372681281618887
+linear quantile (state features),2,eval,now:recipe_change,593,0.6000000000000001,0.7000000000000001,2.24283305227656
+linear quantile (state features),2,eval,now:recipe_change,593,0.7000000000000001,0.8,1.2478920741989883
+linear quantile (state features),2,eval,now:recipe_change,593,0.8,0.9,0.9443507588532883
+linear quantile (state features),2,eval,now:recipe_change,593,0.9,1.0,0.7588532883642496
+linear quantile (state features),2,eval,now:startup,1304,0.0,0.1,0.5598159509202454
+linear quantile (state features),2,eval,now:startup,1304,0.1,0.2,0.7285276073619631
+linear quantile (state features),2,eval,now:startup,1304,0.2,0.30000000000000004,0.9202453987730062
+linear quantile (state features),2,eval,now:startup,1304,0.30000000000000004,0.4,1.0812883435582823
+linear quantile (state features),2,eval,now:startup,1304,0.4,0.5,1.464723926380368
+linear quantile (state features),2,eval,now:startup,1304,0.5,0.6000000000000001,1.2116564417177913
+linear quantile (state features),2,eval,now:startup,1304,0.6000000000000001,0.7000000000000001,1.3113496932515336
+linear quantile (state features),2,eval,now:startup,1304,0.7000000000000001,0.8,1.978527607361963
+linear quantile (state features),2,eval,now:startup,1304,0.8,0.9,0.49079754601226994
+linear quantile (state features),2,eval,now:startup,1304,0.9,1.0,0.25306748466257667
+linear quantile (state features),2,eval,now:off,3416,0.0,0.1,0.0
+linear quantile (state features),2,eval,now:off,3416,0.1,0.2,0.0
+linear quantile (state features),2,eval,now:off,3416,0.2,0.30000000000000004,1.094847775175644
+linear quantile (state features),2,eval,now:off,3416,0.30000000000000004,0.4,3.5977751756440277
+linear quantile (state features),2,eval,now:off,3416,0.4,0.5,4.268149882903981
+linear quantile (state features),2,eval,now:off,3416,0.5,0.6000000000000001,0.05562060889929742
+linear quantile (state features),2,eval,now:off,3416,0.6000000000000001,0.7000000000000001,0.023419203747072598
+linear quantile (state features),2,eval,now:off,3416,0.7000000000000001,0.8,0.0029274004683840747
+linear quantile (state features),2,eval,now:off,3416,0.8,0.9,0.40983606557377045
+linear quantile (state features),2,eval,now:off,3416,0.9,1.0,0.547423887587822
+persist|regime,3,eval,all,20358,0.0,0.1,0.6046762943314667
+persist|regime,3,eval,all,20358,0.1,0.2,0.05845367914333432
+persist|regime,3,eval,all,20358,0.2,0.30000000000000004,1.567442774339326
+persist|regime,3,eval,all,20358,0.30000000000000004,0.4,0.10020630710285883
+persist|regime,3,eval,all,20358,0.4,0.5,0.03487572453089695
+persist|regime,3,eval,all,20358,0.5,0.6000000000000001,0.05305039787798408
+persist|regime,3,eval,all,20358,0.6000000000000001,0.7000000000000001,0.07368110816386679
+persist|regime,3,eval,all,20358,0.7000000000000001,0.8,4.404165438648197
+persist|regime,3,eval,all,20358,0.8,0.9,1.23342175066313
+persist|regime,3,eval,all,20358,0.9,1.0,1.870026525198939
+persist|regime,3,eval,running,17842,0.0,0.1,0.5408586481336173
+persist|regime,3,eval,running,17842,0.1,0.2,0.06109180585136195
+persist|regime,3,eval,running,17842,0.2,0.30000000000000004,1.778948548369017
+persist|regime,3,eval,running,17842,0.30000000000000004,0.4,0.11433695774016366
+persist|regime,3,eval,running,17842,0.4,0.5,0.03979374509584127
+persist|regime,3,eval,running,17842,0.5,0.6000000000000001,0.06053133056832194
+persist|regime,3,eval,running,17842,0.6000000000000001,0.7000000000000001,0.08407129245600269
+persist|regime,3,eval,running,17842,0.7000000000000001,0.8,5.025221387736801
+persist|regime,3,eval,running,17842,0.8,0.9,0.16141688151552513
+persist|regime,3,eval,running,17842,0.9,1.0,2.133729402533348
+persist|regime,3,eval,now:steady,16311,0.0,0.1,0.6700999325608485
+persist|regime,3,eval,now:steady,16311,0.1,0.2,0.0
+persist|regime,3,eval,now:steady,16311,0.2,0.30000000000000004,1.841088835755012
+persist|regime,3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+persist|regime,3,eval,now:steady,16311,0.4,0.5,0.0
+persist|regime,3,eval,now:steady,16311,0.5,0.6000000000000001,0.0
+persist|regime,3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,3,eval,now:steady,16311,0.7000000000000001,0.8,5.371834958003801
+persist|regime,3,eval,now:steady,16311,0.8,0.9,0.0
+persist|regime,3,eval,now:steady,16311,0.9,1.0,2.1169762736803386
+persist|regime,3,eval,now:recipe_change,487,0.0,0.1,0.944558521560575
+persist|regime,3,eval,now:recipe_change,487,0.1,0.2,0.7597535934291582
+persist|regime,3,eval,now:recipe_change,487,0.2,0.30000000000000004,0.6776180698151951
+persist|regime,3,eval,now:recipe_change,487,0.30000000000000004,0.4,1.0677618069815196
+persist|regime,3,eval,now:recipe_change,487,0.4,0.5,0.2669404517453799
+persist|regime,3,eval,now:recipe_change,487,0.5,0.6000000000000001,0.0
+persist|regime,3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,3.080082135523614
+persist|regime,3,eval,now:recipe_change,487,0.7000000000000001,0.8,0.04106776180698152
+persist|regime,3,eval,now:recipe_change,487,0.8,0.9,1.868583162217659
+persist|regime,3,eval,now:recipe_change,487,0.9,1.0,1.2936344969199178
+persist|regime,3,eval,now:startup,1046,0.0,0.1,0.8795411089866156
+persist|regime,3,eval,now:startup,1046,0.1,0.2,0.7839388145315487
+persist|regime,3,eval,now:startup,1046,0.2,0.30000000000000004,1.4818355640535372
+persist|regime,3,eval,now:startup,1046,0.30000000000000004,0.4,1.4531548757170174
+persist|regime,3,eval,now:startup,1046,0.4,0.5,0.5544933078393881
+persist|regime,3,eval,now:startup,1046,0.5,0.6000000000000001,1.0325047801147227
+persist|regime,3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,3,eval,now:startup,1046,0.7000000000000001,0.8,1.931166347992352
+persist|regime,3,eval,now:startup,1046,0.8,0.9,1.18546845124283
+persist|regime,3,eval,now:startup,1046,0.9,1.0,0.6978967495219885
+persist|regime,3,eval,now:off,2514,0.0,0.1,0.0
+persist|regime,3,eval,now:off,2514,0.1,0.2,0.0
+persist|regime,3,eval,now:off,2514,0.2,0.30000000000000004,0.0
+persist|regime,3,eval,now:off,2514,0.30000000000000004,0.4,0.0
+persist|regime,3,eval,now:off,2514,0.4,0.5,0.0
+persist|regime,3,eval,now:off,2514,0.5,0.6000000000000001,0.0
+persist|regime,3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,3,eval,now:off,2514,0.7000000000000001,0.8,0.0
+persist|regime,3,eval,now:off,2514,0.8,0.9,9.13285600636436
+persist|regime,3,eval,now:off,2514,0.9,1.0,0.8671439936356404
+setpoint|regime,3,eval,all,20358,0.0,0.1,0.5727478141271245
+setpoint|regime,3,eval,all,20358,0.1,0.2,0.4514195893506239
+setpoint|regime,3,eval,all,20358,0.2,0.30000000000000004,2.5311916691227037
+setpoint|regime,3,eval,all,20358,0.30000000000000004,0.4,0.11101286963355927
+setpoint|regime,3,eval,all,20358,0.4,0.5,0.0
+setpoint|regime,3,eval,all,20358,0.5,0.6000000000000001,0.15865998624619315
+setpoint|regime,3,eval,all,20358,0.6000000000000001,0.7000000000000001,0.28244424796148937
+setpoint|regime,3,eval,all,20358,0.7000000000000001,0.8,3.3785244130071717
+setpoint|regime,3,eval,all,20358,0.8,0.9,1.153846153846154
+setpoint|regime,3,eval,all,20358,0.9,1.0,1.360153256704981
+setpoint|regime,3,eval,running,17842,0.0,0.1,0.12386503755184396
+setpoint|regime,3,eval,running,17842,0.1,0.2,0.36599035982513173
+setpoint|regime,3,eval,running,17842,0.2,0.30000000000000004,2.646564286514965
+setpoint|regime,3,eval,running,17842,0.30000000000000004,0.4,0.06501513283264207
+setpoint|regime,3,eval,running,17842,0.4,0.5,0.0
+setpoint|regime,3,eval,running,17842,0.5,0.6000000000000001,0.1810335164219258
+setpoint|regime,3,eval,running,17842,0.6000000000000001,0.7000000000000001,0.17094496132720546
+setpoint|regime,3,eval,running,17842,0.7000000000000001,0.8,3.7703172290102005
+setpoint|regime,3,eval,running,17842,0.8,0.9,1.1243134177782759
+setpoint|regime,3,eval,running,17842,0.9,1.0,1.5519560587378098
+setpoint|regime,3,eval,now:steady,16311,0.0,0.1,0.23665011342039116
+setpoint|regime,3,eval,now:steady,16311,0.1,0.2,0.34332658941818406
+setpoint|regime,3,eval,now:steady,16311,0.2,0.30000000000000004,2.804242535712096
+setpoint|regime,3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+setpoint|regime,3,eval,now:steady,16311,0.4,0.5,0.0
+setpoint|regime,3,eval,now:steady,16311,0.5,0.6000000000000001,0.0
+setpoint|regime,3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,3,eval,now:steady,16311,0.7000000000000001,0.8,4.075163999754767
+setpoint|regime,3,eval,now:steady,16311,0.8,0.9,1.1084544172644228
+setpoint|regime,3,eval,now:steady,16311,0.9,1.0,1.4321623444301392
+setpoint|regime,3,eval,now:recipe_change,487,0.0,0.1,0.8418891170431211
+setpoint|regime,3,eval,now:recipe_change,487,0.1,0.2,0.5544147843942505
+setpoint|regime,3,eval,now:recipe_change,487,0.2,0.30000000000000004,0.9240246406570841
+setpoint|regime,3,eval,now:recipe_change,487,0.30000000000000004,0.4,0.9856262833675565
+setpoint|regime,3,eval,now:recipe_change,487,0.4,0.5,0.0
+setpoint|regime,3,eval,now:recipe_change,487,0.5,0.6000000000000001,0.0
+setpoint|regime,3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,3.5112936344969197
+setpoint|regime,3,eval,now:recipe_change,487,0.7000000000000001,0.8,0.5544147843942505
+setpoint|regime,3,eval,now:recipe_change,487,0.8,0.9,1.3347022587268995
+setpoint|regime,3,eval,now:recipe_change,487,0.9,1.0,1.2936344969199178
+setpoint|regime,3,eval,now:startup,1046,0.0,0.1,0.8317399617590822
+setpoint|regime,3,eval,now:startup,1046,0.1,0.2,0.6309751434034416
+setpoint|regime,3,eval,now:startup,1046,0.2,0.30000000000000004,0.9847036328871893
+setpoint|regime,3,eval,now:startup,1046,0.30000000000000004,0.4,0.6500956022944551
+setpoint|regime,3,eval,now:startup,1046,0.4,0.5,0.0
+setpoint|regime,3,eval,now:startup,1046,0.5,0.6000000000000001,3.0879541108986612
+setpoint|regime,3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,1.2810707456978967
+setpoint|regime,3,eval,now:startup,1046,0.7000000000000001,0.8,0.5066921606118547
+setpoint|regime,3,eval,now:startup,1046,0.8,0.9,0.6118546845124283
+setpoint|regime,3,eval,now:startup,1046,0.9,1.0,1.4149139579349903
+setpoint|regime,3,eval,now:off,2514,0.0,0.1,2.5934765314240256
+setpoint|regime,3,eval,now:off,2514,0.1,0.2,1.0580747812251392
+setpoint|regime,3,eval,now:off,2514,0.2,0.30000000000000004,1.7143993635640413
+setpoint|regime,3,eval,now:off,2514,0.30000000000000004,0.4,0.4375497215592681
+setpoint|regime,3,eval,now:off,2514,0.4,0.5,0.0
+setpoint|regime,3,eval,now:off,2514,0.5,0.6000000000000001,0.0
+setpoint|regime,3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,1.0739856801909307
+setpoint|regime,3,eval,now:off,2514,0.7000000000000001,0.8,0.6006364359586316
+setpoint|regime,3,eval,now:off,2514,0.8,0.9,1.6388225934765313
+setpoint|regime,3,eval,now:off,2514,0.9,1.0,0.883054892601432
+persist|regime+time,3,eval,all,20358,0.0,0.1,0.5933785244130072
+persist|regime+time,3,eval,all,20358,0.1,0.2,0.08006680420473525
+persist|regime+time,3,eval,all,20358,0.2,0.30000000000000004,1.5399351606248157
+persist|regime+time,3,eval,all,20358,0.30000000000000004,0.4,0.0781019746536988
+persist|regime+time,3,eval,all,20358,0.4,0.5,0.03634934669417428
+persist|regime+time,3,eval,all,20358,0.5,0.6000000000000001,0.032910894979860494
+persist|regime+time,3,eval,all,20358,0.6000000000000001,0.7000000000000001,0.6287454563316632
+persist|regime+time,3,eval,all,20358,0.7000000000000001,0.8,3.938500835052559
+persist|regime+time,3,eval,all,20358,0.8,0.9,0.9470478435995677
+persist|regime+time,3,eval,all,20358,0.9,1.0,2.124963159445918
+persist|regime+time,3,eval,running,17842,0.0,0.1,0.5296491424728169
+persist|regime+time,3,eval,running,17842,0.1,0.2,0.08238986660688263
+persist|regime+time,3,eval,running,17842,0.2,0.30000000000000004,1.7509247842170161
+persist|regime+time,3,eval,running,17842,0.30000000000000004,0.4,0.08855509472032284
+persist|regime+time,3,eval,running,17842,0.4,0.5,0.040354220378881284
+persist|regime+time,3,eval,running,17842,0.5,0.6000000000000001,0.0375518439636812
+persist|regime+time,3,eval,running,17842,0.6000000000000001,0.7000000000000001,0.4808877928483354
+persist|regime+time,3,eval,running,17842,0.7000000000000001,0.8,4.4938908194148635
+persist|regime+time,3,eval,running,17842,0.8,0.9,0.3917722228449726
+persist|regime+time,3,eval,running,17842,0.9,1.0,2.1040242125322273
+persist|regime+time,3,eval,now:steady,16311,0.0,0.1,0.65170743669916
+persist|regime+time,3,eval,now:steady,16311,0.1,0.2,0.01839249586168843
+persist|regime+time,3,eval,now:steady,16311,0.2,0.30000000000000004,1.841088835755012
+persist|regime+time,3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+persist|regime+time,3,eval,now:steady,16311,0.4,0.5,0.0
+persist|regime+time,3,eval,now:steady,16311,0.5,0.6000000000000001,0.0
+persist|regime+time,3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,0.2930537673962357
+persist|regime+time,3,eval,now:steady,16311,0.7000000000000001,0.8,4.842131077187174
+persist|regime+time,3,eval,now:steady,16311,0.8,0.9,0.23665011342039116
+persist|regime+time,3,eval,now:steady,16311,0.9,1.0,2.1169762736803386
+persist|regime+time,3,eval,now:recipe_change,487,0.0,0.1,0.6160164271047228
+persist|regime+time,3,eval,now:recipe_change,487,0.1,0.2,1.0061601642710474
+persist|regime+time,3,eval,now:recipe_change,487,0.2,0.30000000000000004,0.8008213552361396
+persist|regime+time,3,eval,now:recipe_change,487,0.30000000000000004,0.4,0.7597535934291582
+persist|regime+time,3,eval,now:recipe_change,487,0.4,0.5,0.49281314168377827
+persist|regime+time,3,eval,now:recipe_change,487,0.5,0.6000000000000001,0.04106776180698152
+persist|regime+time,3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,3.080082135523614
+persist|regime+time,3,eval,now:recipe_change,487,0.7000000000000001,0.8,0.04106776180698152
+persist|regime+time,3,eval,now:recipe_change,487,0.8,0.9,1.8275154004106775
+persist|regime+time,3,eval,now:recipe_change,487,0.9,1.0,1.3347022587268995
+persist|regime+time,3,eval,now:startup,1046,0.0,0.1,1.0994263862332696
+persist|regime+time,3,eval,now:startup,1046,0.1,0.2,0.8030592734225621
+persist|regime+time,3,eval,now:startup,1046,0.2,0.30000000000000004,0.8891013384321224
+persist|regime+time,3,eval,now:startup,1046,0.30000000000000004,0.4,1.1663479923518165
+persist|regime+time,3,eval,now:startup,1046,0.4,0.5,0.4780114722753346
+persist|regime+time,3,eval,now:startup,1046,0.5,0.6000000000000001,0.621414913957935
+persist|regime+time,3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,2.1606118546845123
+persist|regime+time,3,eval,now:startup,1046,0.7000000000000001,0.8,0.7265774378585087
+persist|regime+time,3,eval,now:startup,1046,0.8,0.9,1.2045889101338432
+persist|regime+time,3,eval,now:startup,1046,0.9,1.0,0.8508604206500956
+persist|regime+time,3,eval,now:off,2514,0.0,0.1,0.0
+persist|regime+time,3,eval,now:off,2514,0.1,0.2,0.0
+persist|regime+time,3,eval,now:off,2514,0.2,0.30000000000000004,0.0
+persist|regime+time,3,eval,now:off,2514,0.30000000000000004,0.4,0.0
+persist|regime+time,3,eval,now:off,2514,0.4,0.5,0.0
+persist|regime+time,3,eval,now:off,2514,0.5,0.6000000000000001,0.0
+persist|regime+time,3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,1.6945107398568018
+persist|regime+time,3,eval,now:off,2514,0.7000000000000001,0.8,0.16706443914081145
+persist|regime+time,3,eval,now:off,2514,0.8,0.9,5.278440731901353
+persist|regime+time,3,eval,now:off,2514,0.9,1.0,2.859984089101034
+setpoint|regime+time,3,eval,all,20358,0.0,0.1,0.5796247175557521
+setpoint|regime+time,3,eval,all,20358,0.1,0.2,0.4985754985754986
+setpoint|regime+time,3,eval,all,20358,0.2,0.30000000000000004,2.393162393162393
+setpoint|regime+time,3,eval,all,20358,0.30000000000000004,0.4,0.10659200314372728
+setpoint|regime+time,3,eval,all,20358,0.4,0.5,0.10757441791924549
+setpoint|regime+time,3,eval,all,20358,0.5,0.6000000000000001,0.17634345220552117
+setpoint|regime+time,3,eval,all,20358,0.6000000000000001,0.7000000000000001,0.34335396404361923
+setpoint|regime+time,3,eval,all,20358,0.7000000000000001,0.8,3.4011199528440903
+setpoint|regime+time,3,eval,all,20358,0.8,0.9,1.0212201591511936
+setpoint|regime+time,3,eval,all,20358,0.9,1.0,1.3724334413989587
+setpoint|regime+time,3,eval,running,17842,0.0,0.1,0.15749355453424502
+setpoint|regime+time,3,eval,running,17842,0.1,0.2,0.3934536486940926
+setpoint|regime+time,3,eval,running,17842,0.2,0.30000000000000004,2.5938796099092034
+setpoint|regime+time,3,eval,running,17842,0.30000000000000004,0.4,0.04932182490752158
+setpoint|regime+time,3,eval,running,17842,0.4,0.5,0.020737585472480665
+setpoint|regime+time,3,eval,running,17842,0.5,0.6000000000000001,0.052684676605761684
+setpoint|regime+time,3,eval,running,17842,0.6000000000000001,0.7000000000000001,0.2931285730299294
+setpoint|regime+time,3,eval,running,17842,0.7000000000000001,0.8,3.8577513731644437
+setpoint|regime+time,3,eval,running,17842,0.8,0.9,1.1097410604192355
+setpoint|regime+time,3,eval,running,17842,0.9,1.0,1.471808093263087
+setpoint|regime+time,3,eval,now:steady,16311,0.0,0.1,0.2771136043161057
+setpoint|regime+time,3,eval,now:steady,16311,0.1,0.2,0.37704616516461287
+setpoint|regime+time,3,eval,now:steady,16311,0.2,0.30000000000000004,2.7300594690699524
+setpoint|regime+time,3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+setpoint|regime+time,3,eval,now:steady,16311,0.4,0.5,0.0
+setpoint|regime+time,3,eval,now:steady,16311,0.5,0.6000000000000001,0.0
+setpoint|regime+time,3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,0.04536815645883146
+setpoint|regime+time,3,eval,now:steady,16311,0.7000000000000001,0.8,4.126049904972104
+setpoint|regime+time,3,eval,now:steady,16311,0.8,0.9,1.0373367665992275
+setpoint|regime+time,3,eval,now:steady,16311,0.9,1.0,1.407025933419165
+setpoint|regime+time,3,eval,now:recipe_change,487,0.0,0.1,0.6365503080082136
+setpoint|regime+time,3,eval,now:recipe_change,487,0.1,0.2,0.6981519507186857
+setpoint|regime+time,3,eval,now:recipe_change,487,0.2,0.30000000000000004,0.9240246406570841
+setpoint|regime+time,3,eval,now:recipe_change,487,0.30000000000000004,0.4,0.8418891170431211
+setpoint|regime+time,3,eval,now:recipe_change,487,0.4,0.5,0.2053388090349076
+setpoint|regime+time,3,eval,now:recipe_change,487,0.5,0.6000000000000001,0.0
+setpoint|regime+time,3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,3.264887063655031
+setpoint|regime+time,3,eval,now:recipe_change,487,0.7000000000000001,0.8,0.7802874743326489
+setpoint|regime+time,3,eval,now:recipe_change,487,0.8,0.9,1.3347022587268995
+setpoint|regime+time,3,eval,now:recipe_change,487,0.9,1.0,1.3141683778234086
+setpoint|regime+time,3,eval,now:startup,1046,0.0,0.1,0.8317399617590822
+setpoint|regime+time,3,eval,now:startup,1046,0.1,0.2,0.5449330783938815
+setpoint|regime+time,3,eval,now:startup,1046,0.2,0.30000000000000004,1.24282982791587
+setpoint|regime+time,3,eval,now:startup,1046,0.30000000000000004,0.4,0.44933078393881454
+setpoint|regime+time,3,eval,now:startup,1046,0.4,0.5,0.25812619502868067
+setpoint|regime+time,3,eval,now:startup,1046,0.5,0.6000000000000001,0.8986615678776291
+setpoint|regime+time,3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,2.7151051625239004
+setpoint|regime+time,3,eval,now:startup,1046,0.7000000000000001,0.8,0.8317399617590822
+setpoint|regime+time,3,eval,now:startup,1046,0.8,0.9,1.2237093690248566
+setpoint|regime+time,3,eval,now:startup,1046,0.9,1.0,1.0038240917782026
+setpoint|regime+time,3,eval,now:off,2514,0.0,0.1,2.426412092283214
+setpoint|regime+time,3,eval,now:off,2514,0.1,0.2,1.2291169451073984
+setpoint|regime+time,3,eval,now:off,2514,0.2,0.30000000000000004,0.9705648369132857
+setpoint|regime+time,3,eval,now:off,2514,0.30000000000000004,0.4,0.513126491646778
+setpoint|regime+time,3,eval,now:off,2514,0.4,0.5,0.7239459029435164
+setpoint|regime+time,3,eval,now:off,2514,0.5,0.6000000000000001,1.0540970564836913
+setpoint|regime+time,3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,0.7239459029435164
+setpoint|regime+time,3,eval,now:off,2514,0.7000000000000001,0.8,0.27446300715990457
+setpoint|regime+time,3,eval,now:off,2514,0.8,0.9,0.771678599840891
+setpoint|regime+time,3,eval,now:off,2514,0.9,1.0,1.3126491646778042
+hybrid|regime+time,3,eval,all,20358,0.0,0.1,0.28293545534924847
+hybrid|regime+time,3,eval,all,20358,0.1,0.2,0.34973966008448765
+hybrid|regime+time,3,eval,all,20358,0.2,0.30000000000000004,2.272816583161411
+hybrid|regime+time,3,eval,all,20358,0.30000000000000004,0.4,0.043226250122801846
+hybrid|regime+time,3,eval,all,20358,0.4,0.5,0.01817467334708714
+hybrid|regime+time,3,eval,all,20358,0.5,0.6000000000000001,0.04617349444935651
+hybrid|regime+time,3,eval,all,20358,0.6000000000000001,0.7000000000000001,0.5206798310246586
+hybrid|regime+time,3,eval,all,20358,0.7000000000000001,0.8,3.3063169270065824
+hybrid|regime+time,3,eval,all,20358,0.8,0.9,1.5605658709106984
+hybrid|regime+time,3,eval,all,20358,0.9,1.0,1.5993712545436685
+hybrid|regime+time,3,eval,running,17842,0.0,0.1,0.16085640623248515
+hybrid|regime+time,3,eval,running,17842,0.1,0.2,0.3968165003923327
+hybrid|regime+time,3,eval,running,17842,0.2,0.30000000000000004,2.593319134626163
+hybrid|regime+time,3,eval,running,17842,0.30000000000000004,0.4,0.04932182490752158
+hybrid|regime+time,3,eval,running,17842,0.4,0.5,0.020737585472480665
+hybrid|regime+time,3,eval,running,17842,0.5,0.6000000000000001,0.052684676605761684
+hybrid|regime+time,3,eval,running,17842,0.6000000000000001,0.7000000000000001,0.35758323057953145
+hybrid|regime+time,3,eval,running,17842,0.7000000000000001,0.8,3.7725591301423607
+hybrid|regime+time,3,eval,running,17842,0.8,0.9,1.091805851361955
+hybrid|regime+time,3,eval,running,17842,0.9,1.0,1.504315659679408
+hybrid|regime+time,3,eval,now:steady,16311,0.0,0.1,0.281405186683833
+hybrid|regime+time,3,eval,now:steady,16311,0.1,0.2,0.3794984979461713
+hybrid|regime+time,3,eval,now:steady,16311,0.2,0.30000000000000004,2.7337379682422904
+hybrid|regime+time,3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+hybrid|regime+time,3,eval,now:steady,16311,0.4,0.5,0.0
+hybrid|regime+time,3,eval,now:steady,16311,0.5,0.6000000000000001,0.0
+hybrid|regime+time,3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,0.12200355588253325
+hybrid|regime+time,3,eval,now:steady,16311,0.7000000000000001,0.8,4.018147262583533
+hybrid|regime+time,3,eval,now:steady,16311,0.8,0.9,1.012813438783643
+hybrid|regime+time,3,eval,now:steady,16311,0.9,1.0,1.4523940898779963
+hybrid|regime+time,3,eval,now:recipe_change,487,0.0,0.1,0.6160164271047228
+hybrid|regime+time,3,eval,now:recipe_change,487,0.1,0.2,0.7392197125256673
+hybrid|regime+time,3,eval,now:recipe_change,487,0.2,0.30000000000000004,0.8008213552361396
+hybrid|regime+time,3,eval,now:recipe_change,487,0.30000000000000004,0.4,0.8418891170431211
+hybrid|regime+time,3,eval,now:recipe_change,487,0.4,0.5,0.2053388090349076
+hybrid|regime+time,3,eval,now:recipe_change,487,0.5,0.6000000000000001,0.0
+hybrid|regime+time,3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,3.593429158110883
+hybrid|regime+time,3,eval,now:recipe_change,487,0.7000000000000001,0.8,0.5338809034907598
+hybrid|regime+time,3,eval,now:recipe_change,487,0.8,0.9,1.4989733059548254
+hybrid|regime+time,3,eval,now:recipe_change,487,0.9,1.0,1.1704312114989732
+hybrid|regime+time,3,eval,now:startup,1046,0.0,0.1,0.8317399617590822
+hybrid|regime+time,3,eval,now:startup,1046,0.1,0.2,0.5449330783938815
+hybrid|regime+time,3,eval,now:startup,1046,0.2,0.30000000000000004,1.2332695984703632
+hybrid|regime+time,3,eval,now:startup,1046,0.30000000000000004,0.4,0.44933078393881454
+hybrid|regime+time,3,eval,now:startup,1046,0.4,0.5,0.25812619502868067
+hybrid|regime+time,3,eval,now:startup,1046,0.5,0.6000000000000001,0.8986615678776291
+hybrid|regime+time,3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,2.48565965583174
+hybrid|regime+time,3,eval,now:startup,1046,0.7000000000000001,0.8,1.0420650095602295
+hybrid|regime+time,3,eval,now:startup,1046,0.8,0.9,1.1950286806883366
+hybrid|regime+time,3,eval,now:startup,1046,0.9,1.0,1.0611854684512427
+hybrid|regime+time,3,eval,now:off,2514,0.0,0.1,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.1,0.2,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.2,0.30000000000000004,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.30000000000000004,0.4,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.4,0.5,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.5,0.6000000000000001,0.0
+hybrid|regime+time,3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,1.6945107398568018
+hybrid|regime+time,3,eval,now:off,2514,0.7000000000000001,0.8,0.16706443914081145
+hybrid|regime+time,3,eval,now:off,2514,0.8,0.9,5.278440731901353
+hybrid|regime+time,3,eval,now:off,2514,0.9,1.0,2.859984089101034
+linear quantile (state features),3,eval,all,20358,0.0,0.1,0.5855192062088614
+linear quantile (state features),3,eval,all,20358,0.1,0.2,1.3100501031535514
+linear quantile (state features),3,eval,all,20358,0.2,0.30000000000000004,0.4985754985754986
+linear quantile (state features),3,eval,all,20358,0.30000000000000004,0.4,0.2696728558797524
+linear quantile (state features),3,eval,all,20358,0.4,0.5,0.5418017486983004
+linear quantile (state features),3,eval,all,20358,0.5,0.6000000000000001,0.37577365163572063
+linear quantile (state features),3,eval,all,20358,0.6000000000000001,0.7000000000000001,4.14873759701346
+linear quantile (state features),3,eval,all,20358,0.7000000000000001,0.8,0.5698005698005698
+linear quantile (state features),3,eval,all,20358,0.8,0.9,0.5329600157186364
+linear quantile (state features),3,eval,all,20358,0.9,1.0,1.16710875331565
+linear quantile (state features),3,eval,running,17842,0.0,0.1,0.5190001120950566
+linear quantile (state features),3,eval,running,17842,0.1,0.2,1.4841385494899675
+linear quantile (state features),3,eval,running,17842,0.2,0.30000000000000004,0.3962560251092927
+linear quantile (state features),3,eval,running,17842,0.30000000000000004,0.4,0.0751036879273624
+linear quantile (state features),3,eval,running,17842,0.4,0.5,0.05828942943616186
+linear quantile (state features),3,eval,running,17842,0.5,0.6000000000000001,0.1434816724582446
+linear quantile (state features),3,eval,running,17842,0.6000000000000001,0.7000000000000001,4.7337742405559915
+linear quantile (state features),3,eval,running,17842,0.7000000000000001,0.8,0.6501513283264209
+linear quantile (state features),3,eval,running,17842,0.8,0.9,0.6081156820984195
+linear quantile (state features),3,eval,running,17842,0.9,1.0,1.3316892725030827
+linear quantile (state features),3,eval,now:steady,16311,0.0,0.1,0.6559990190668874
+linear quantile (state features),3,eval,now:steady,16311,0.1,0.2,1.5204463245662436
+linear quantile (state features),3,eval,now:steady,16311,0.2,0.30000000000000004,0.3335172582919502
+linear quantile (state features),3,eval,now:steady,16311,0.30000000000000004,0.4,0.0
+linear quantile (state features),3,eval,now:steady,16311,0.4,0.5,0.0006130831953896144
+linear quantile (state features),3,eval,now:steady,16311,0.5,0.6000000000000001,0.0006130831953896144
+linear quantile (state features),3,eval,now:steady,16311,0.6000000000000001,0.7000000000000001,5.093495187296916
+linear quantile (state features),3,eval,now:steady,16311,0.7000000000000001,0.8,0.5910122003555882
+linear quantile (state features),3,eval,now:steady,16311,0.8,0.9,0.516829133713445
+linear quantile (state features),3,eval,now:steady,16311,0.9,1.0,1.2874747103181903
+linear quantile (state features),3,eval,now:recipe_change,487,0.0,0.1,0.8624229979466119
+linear quantile (state features),3,eval,now:recipe_change,487,0.1,0.2,0.7597535934291582
+linear quantile (state features),3,eval,now:recipe_change,487,0.2,0.30000000000000004,1.457905544147844
+linear quantile (state features),3,eval,now:recipe_change,487,0.30000000000000004,0.4,0.49281314168377827
+linear quantile (state features),3,eval,now:recipe_change,487,0.4,0.5,0.16427104722792607
+linear quantile (state features),3,eval,now:recipe_change,487,0.5,0.6000000000000001,2.9979466119096507
+linear quantile (state features),3,eval,now:recipe_change,487,0.6000000000000001,0.7000000000000001,0.1437371663244353
+linear quantile (state features),3,eval,now:recipe_change,487,0.7000000000000001,0.8,1.3347022587268995
+linear quantile (state features),3,eval,now:recipe_change,487,0.8,0.9,0.6365503080082136
+linear quantile (state features),3,eval,now:recipe_change,487,0.9,1.0,1.1498973305954825
+linear quantile (state features),3,eval,now:startup,1046,0.0,0.1,0.7648183556405354
+linear quantile (state features),3,eval,now:startup,1046,0.1,0.2,1.434034416826004
+linear quantile (state features),3,eval,now:startup,1046,0.2,0.30000000000000004,0.9369024856596558
+linear quantile (state features),3,eval,now:startup,1046,0.30000000000000004,0.4,1.0516252390057361
+linear quantile (state features),3,eval,now:startup,1046,0.4,0.5,0.9273422562141491
+linear quantile (state features),3,eval,now:startup,1046,0.5,0.6000000000000001,1.0420650095602295
+linear quantile (state features),3,eval,now:startup,1046,0.6000000000000001,0.7000000000000001,1.2523900573613767
+linear quantile (state features),3,eval,now:startup,1046,0.7000000000000001,0.8,1.2523900573613767
+linear quantile (state features),3,eval,now:startup,1046,0.8,0.9,0.8891013384321224
+linear quantile (state features),3,eval,now:startup,1046,0.9,1.0,0.44933078393881454
+linear quantile (state features),3,eval,now:off,2514,0.0,0.1,0.0
+linear quantile (state features),3,eval,now:off,2514,0.1,0.2,0.0
+linear quantile (state features),3,eval,now:off,2514,0.2,0.30000000000000004,1.2012728719172632
+linear quantile (state features),3,eval,now:off,2514,0.30000000000000004,0.4,1.6507557677008753
+linear quantile (state features),3,eval,now:off,2514,0.4,0.5,3.9657915672235484
+linear quantile (state features),3,eval,now:off,2514,0.5,0.6000000000000001,2.024661893396977
+linear quantile (state features),3,eval,now:off,2514,0.6000000000000001,0.7000000000000001,0.0
+linear quantile (state features),3,eval,now:off,2514,0.7000000000000001,0.8,0.0
+linear quantile (state features),3,eval,now:off,2514,0.8,0.9,0.46937151949085126
+linear quantile (state features),3,eval,now:off,2514,0.9,1.0,0.6881463802704852
+persist|regime,4,eval,all,20363,0.0,0.1,0.6290821588174631
+persist|regime,4,eval,all,20363,0.1,0.2,0.08201149143053577
+persist|regime,4,eval,all,20363,0.2,0.30000000000000004,1.3490153710160584
+persist|regime,4,eval,all,20363,0.30000000000000004,0.4,0.08152040465550263
+persist|regime,4,eval,all,20363,0.4,0.5,0.08053823110543633
+persist|regime,4,eval,all,20363,0.5,0.6000000000000001,0.07464518980503855
+persist|regime,4,eval,all,20363,0.6000000000000001,0.7000000000000001,0.10656583018219319
+persist|regime,4,eval,all,20363,0.7000000000000001,0.8,4.477729214752247
+persist|regime,4,eval,all,20363,0.8,0.9,1.3657123213671856
+persist|regime,4,eval,all,20363,0.9,1.0,1.7531797868683396
+persist|regime,4,eval,running,17532,0.0,0.1,0.5663928815879535
+persist|regime,4,eval,running,17532,0.1,0.2,0.09069130732375086
+persist|regime,4,eval,running,17532,0.2,0.30000000000000004,1.5577230207620352
+persist|regime,4,eval,running,17532,0.30000000000000004,0.4,0.0946840063883185
+persist|regime,4,eval,running,17532,0.4,0.5,0.09354323522701347
+persist|regime,4,eval,running,17532,0.5,0.6000000000000001,0.08669860825918321
+persist|regime,4,eval,running,17532,0.6000000000000001,0.7000000000000001,0.12377367100159707
+persist|regime,4,eval,running,17532,0.7000000000000001,0.8,5.200775724389688
+persist|regime,4,eval,running,17532,0.8,0.9,0.14944102213096053
+persist|regime,4,eval,running,17532,0.9,1.0,2.0362765229295006
+persist|regime,4,eval,now:steady,15679,0.0,0.1,0.7079533133490656
+persist|regime,4,eval,now:steady,15679,0.1,0.2,0.0
+persist|regime,4,eval,now:steady,15679,0.2,0.30000000000000004,1.6302060080362268
+persist|regime,4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+persist|regime,4,eval,now:steady,15679,0.4,0.5,0.0
+persist|regime,4,eval,now:steady,15679,0.5,0.6000000000000001,0.0
+persist|regime,4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,4,eval,now:steady,15679,0.7000000000000001,0.8,5.645768225014351
+persist|regime,4,eval,now:steady,15679,0.8,0.9,0.0
+persist|regime,4,eval,now:steady,15679,0.9,1.0,2.016072453600357
+persist|regime,4,eval,now:recipe_change,648,0.0,0.1,1.0648148148148149
+persist|regime,4,eval,now:recipe_change,648,0.1,0.2,0.7870370370370371
+persist|regime,4,eval,now:recipe_change,648,0.2,0.30000000000000004,0.7716049382716049
+persist|regime,4,eval,now:recipe_change,648,0.30000000000000004,0.4,0.8024691358024691
+persist|regime,4,eval,now:recipe_change,648,0.4,0.5,0.9104938271604939
+persist|regime,4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.0
+persist|regime,4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,3.3487654320987654
+persist|regime,4,eval,now:recipe_change,648,0.7000000000000001,0.8,0.16975308641975306
+persist|regime,4,eval,now:recipe_change,648,0.8,0.9,1.4506172839506173
+persist|regime,4,eval,now:recipe_change,648,0.9,1.0,0.6944444444444444
+persist|regime,4,eval,now:startup,1206,0.0,0.1,0.845771144278607
+persist|regime,4,eval,now:startup,1206,0.1,0.2,0.9618573797678276
+persist|regime,4,eval,now:startup,1206,0.2,0.30000000000000004,1.1691542288557213
+persist|regime,4,eval,now:startup,1206,0.30000000000000004,0.4,0.945273631840796
+persist|regime,4,eval,now:startup,1206,0.4,0.5,0.8706467661691543
+persist|regime,4,eval,now:startup,1206,0.5,0.6000000000000001,1.2603648424543947
+persist|regime,4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,4,eval,now:startup,1206,0.7000000000000001,0.8,2.1144278606965177
+persist|regime,4,eval,now:startup,1206,0.8,0.9,1.0945273631840795
+persist|regime,4,eval,now:startup,1206,0.9,1.0,0.7379767827529021
+persist|regime,4,eval,now:off,2830,0.0,0.1,0.0
+persist|regime,4,eval,now:off,2830,0.1,0.2,0.0
+persist|regime,4,eval,now:off,2830,0.2,0.30000000000000004,0.0
+persist|regime,4,eval,now:off,2830,0.30000000000000004,0.4,0.0
+persist|regime,4,eval,now:off,2830,0.4,0.5,0.0
+persist|regime,4,eval,now:off,2830,0.5,0.6000000000000001,0.0
+persist|regime,4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,4,eval,now:off,2830,0.7000000000000001,0.8,0.0
+persist|regime,4,eval,now:off,2830,0.8,0.9,9.02826855123675
+persist|regime,4,eval,now:off,2830,0.9,1.0,0.9717314487632509
+setpoint|regime,4,eval,all,20363,0.0,0.1,0.4680056966065904
+setpoint|regime,4,eval,all,20363,0.1,0.2,0.5225163286352699
+setpoint|regime,4,eval,all,20363,0.2,0.30000000000000004,2.2722585080783775
+setpoint|regime,4,eval,all,20363,0.30000000000000004,0.4,0.15714776801060748
+setpoint|regime,4,eval,all,20363,0.4,0.5,0.011294995825762414
+setpoint|regime,4,eval,all,20363,0.5,0.6000000000000001,0.44885331238029763
+setpoint|regime,4,eval,all,20363,0.6000000000000001,0.7000000000000001,0.4905956882581152
+setpoint|regime,4,eval,all,20363,0.7000000000000001,0.8,3.6369886558954967
+setpoint|regime,4,eval,all,20363,0.8,0.9,0.8137307862299269
+setpoint|regime,4,eval,all,20363,0.9,1.0,1.1786082600795562
+setpoint|regime,4,eval,running,17532,0.0,0.1,0.15058179329226556
+setpoint|regime,4,eval,running,17532,0.1,0.2,0.432352270134611
+setpoint|regime,4,eval,running,17532,0.2,0.30000000000000004,2.5347935204198038
+setpoint|regime,4,eval,running,17532,0.30000000000000004,0.4,0.10323979009810633
+setpoint|regime,4,eval,running,17532,0.4,0.5,0.013118868355007985
+setpoint|regime,4,eval,running,17532,0.5,0.6000000000000001,0.17225644535706136
+setpoint|regime,4,eval,running,17532,0.6000000000000001,0.7000000000000001,0.2218799908738307
+setpoint|regime,4,eval,running,17532,0.7000000000000001,0.8,4.122746976956423
+setpoint|regime,4,eval,running,17532,0.8,0.9,0.88010495094684
+setpoint|regime,4,eval,running,17532,0.9,1.0,1.3689253935660506
+setpoint|regime,4,eval,now:steady,15679,0.0,0.1,0.2748899802283309
+setpoint|regime,4,eval,now:steady,15679,0.1,0.2,0.3814018751195867
+setpoint|regime,4,eval,now:steady,15679,0.2,0.30000000000000004,2.685120224504114
+setpoint|regime,4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+setpoint|regime,4,eval,now:steady,15679,0.4,0.5,0.0
+setpoint|regime,4,eval,now:steady,15679,0.5,0.6000000000000001,0.0
+setpoint|regime,4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,4,eval,now:steady,15679,0.7000000000000001,0.8,4.541743733656483
+setpoint|regime,4,eval,now:steady,15679,0.8,0.9,0.8635754831303016
+setpoint|regime,4,eval,now:steady,15679,0.9,1.0,1.2532687033611836
+setpoint|regime,4,eval,now:recipe_change,648,0.0,0.1,1.0030864197530864
+setpoint|regime,4,eval,now:recipe_change,648,0.1,0.2,0.8487654320987654
+setpoint|regime,4,eval,now:recipe_change,648,0.2,0.30000000000000004,1.5123456790123457
+setpoint|regime,4,eval,now:recipe_change,648,0.30000000000000004,0.4,0.7716049382716049
+setpoint|regime,4,eval,now:recipe_change,648,0.4,0.5,0.35493827160493824
+setpoint|regime,4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.0
+setpoint|regime,4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,3.1635802469135803
+setpoint|regime,4,eval,now:recipe_change,648,0.7000000000000001,0.8,0.8179012345679013
+setpoint|regime,4,eval,now:recipe_change,648,0.8,0.9,0.8487654320987654
+setpoint|regime,4,eval,now:recipe_change,648,0.9,1.0,0.6790123456790123
+setpoint|regime,4,eval,now:startup,1206,0.0,0.1,0.6384742951907131
+setpoint|regime,4,eval,now:startup,1206,0.1,0.2,0.8872305140961857
+setpoint|regime,4,eval,now:startup,1206,0.2,0.30000000000000004,1.1276948590381426
+setpoint|regime,4,eval,now:startup,1206,0.30000000000000004,0.4,1.086235489220564
+setpoint|regime,4,eval,now:startup,1206,0.4,0.5,0.0
+setpoint|regime,4,eval,now:startup,1206,0.5,0.6000000000000001,2.5041459369817582
+setpoint|regime,4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,1.5174129353233832
+setpoint|regime,4,eval,now:startup,1206,0.7000000000000001,0.8,0.4477611940298507
+setpoint|regime,4,eval,now:startup,1206,0.8,0.9,0.7545605306799337
+setpoint|regime,4,eval,now:startup,1206,0.9,1.0,1.0364842454394694
+setpoint|regime,4,eval,now:off,2830,0.0,0.1,1.3427561837455833
+setpoint|regime,4,eval,now:off,2830,0.1,0.2,1.0742049469964663
+setpoint|regime,4,eval,now:off,2830,0.2,0.30000000000000004,0.6466431095406361
+setpoint|regime,4,eval,now:off,2830,0.30000000000000004,0.4,0.49116607773851595
+setpoint|regime,4,eval,now:off,2830,0.4,0.5,0.0
+setpoint|regime,4,eval,now:off,2830,0.5,0.6000000000000001,2.1625441696113072
+setpoint|regime,4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,2.159010600706714
+setpoint|regime,4,eval,now:off,2830,0.7000000000000001,0.8,0.6289752650176679
+setpoint|regime,4,eval,now:off,2830,0.8,0.9,0.5547703180212015
+setpoint|regime,4,eval,now:off,2830,0.9,1.0,0.939929328621908
+persist|regime+time,4,eval,all,20363,0.0,0.1,0.6020723861906399
+persist|regime+time,4,eval,all,20363,0.1,0.2,0.10214604920689485
+persist|regime+time,4,eval,all,20363,0.2,0.30000000000000004,1.3298629867897658
+persist|regime+time,4,eval,all,20363,0.30000000000000004,0.4,0.09330648725629818
+persist|regime+time,4,eval,all,20363,0.4,0.5,0.06629671462947502
+persist|regime+time,4,eval,all,20363,0.5,0.6000000000000001,0.03977802877768502
+persist|regime+time,4,eval,all,20363,0.6000000000000001,0.7000000000000001,0.794578402003634
+persist|regime+time,4,eval,all,20363,0.7000000000000001,0.8,3.93851593576585
+persist|regime+time,4,eval,all,20363,0.8,0.9,0.774934931002308
+persist|regime+time,4,eval,all,20363,0.9,1.0,2.2585080783774494
+persist|regime+time,4,eval,running,17532,0.0,0.1,0.5333105179101073
+persist|regime+time,4,eval,running,17532,0.1,0.2,0.10894364590463153
+persist|regime+time,4,eval,running,17532,0.2,0.30000000000000004,1.542322610084417
+persist|regime+time,4,eval,running,17532,0.30000000000000004,0.4,0.10837326032397901
+persist|regime+time,4,eval,running,17532,0.4,0.5,0.07700205338809035
+persist|regime+time,4,eval,running,17532,0.5,0.6000000000000001,0.04620123203285421
+persist|regime+time,4,eval,running,17532,0.6000000000000001,0.7000000000000001,0.6787588409765001
+persist|regime+time,4,eval,running,17532,0.7000000000000001,0.8,4.574492356833219
+persist|regime+time,4,eval,running,17532,0.8,0.9,0.3542094455852156
+persist|regime+time,4,eval,running,17532,0.9,1.0,1.9763860369609856
+persist|regime+time,4,eval,now:steady,15679,0.0,0.1,0.6856304611263474
+persist|regime+time,4,eval,now:steady,15679,0.1,0.2,0.022322852222718285
+persist|regime+time,4,eval,now:steady,15679,0.2,0.30000000000000004,1.6302060080362268
+persist|regime+time,4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+persist|regime+time,4,eval,now:steady,15679,0.4,0.5,0.0
+persist|regime+time,4,eval,now:steady,15679,0.5,0.6000000000000001,0.0
+persist|regime+time,4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,0.430512150009567
+persist|regime+time,4,eval,now:steady,15679,0.7000000000000001,0.8,5.043689010778749
+persist|regime+time,4,eval,now:steady,15679,0.8,0.9,0.19006314178200143
+persist|regime+time,4,eval,now:steady,15679,0.9,1.0,1.9975763760443908
+persist|regime+time,4,eval,now:recipe_change,648,0.0,0.1,0.7098765432098765
+persist|regime+time,4,eval,now:recipe_change,648,0.1,0.2,0.9259259259259258
+persist|regime+time,4,eval,now:recipe_change,648,0.2,0.30000000000000004,0.9876543209876543
+persist|regime+time,4,eval,now:recipe_change,648,0.30000000000000004,0.4,0.8024691358024691
+persist|regime+time,4,eval,now:recipe_change,648,0.4,0.5,0.7870370370370371
+persist|regime+time,4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.12345679012345678
+persist|regime+time,4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,3.3487654320987654
+persist|regime+time,4,eval,now:recipe_change,648,0.7000000000000001,0.8,0.16975308641975306
+persist|regime+time,4,eval,now:recipe_change,648,0.8,0.9,1.3888888888888888
+persist|regime+time,4,eval,now:recipe_change,648,0.9,1.0,0.7561728395061729
+persist|regime+time,4,eval,now:startup,1206,0.0,0.1,0.8706467661691543
+persist|regime+time,4,eval,now:startup,1206,0.1,0.2,0.9369817578772803
+persist|regime+time,4,eval,now:startup,1206,0.2,0.30000000000000004,0.7296849087893864
+persist|regime+time,4,eval,now:startup,1206,0.30000000000000004,0.4,1.1442786069651742
+persist|regime+time,4,eval,now:startup,1206,0.4,0.5,0.6965174129353234
+persist|regime+time,4,eval,now:startup,1206,0.5,0.6000000000000001,0.6053067993366501
+persist|regime+time,4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,2.429519071310116
+persist|regime+time,4,eval,now:startup,1206,0.7000000000000001,0.8,0.5223880597014925
+persist|regime+time,4,eval,now:startup,1206,0.8,0.9,1.2023217247097844
+persist|regime+time,4,eval,now:startup,1206,0.9,1.0,0.8623548922056384
+persist|regime+time,4,eval,now:off,2830,0.0,0.1,0.0
+persist|regime+time,4,eval,now:off,2830,0.1,0.2,0.0
+persist|regime+time,4,eval,now:off,2830,0.2,0.30000000000000004,0.0
+persist|regime+time,4,eval,now:off,2830,0.30000000000000004,0.4,0.0
+persist|regime+time,4,eval,now:off,2830,0.4,0.5,0.0
+persist|regime+time,4,eval,now:off,2830,0.5,0.6000000000000001,0.0
+persist|regime+time,4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,1.530035335689046
+persist|regime+time,4,eval,now:off,2830,0.7000000000000001,0.8,0.1342756183745583
+persist|regime+time,4,eval,now:off,2830,0.8,0.9,3.6925795053003534
+persist|regime+time,4,eval,now:off,2830,0.9,1.0,4.6431095406360425
+setpoint|regime+time,4,eval,all,20363,0.0,0.1,0.549526101262093
+setpoint|regime+time,4,eval,all,20363,0.1,0.2,0.4817561263075185
+setpoint|regime+time,4,eval,all,20363,0.2,0.30000000000000004,2.267347640328046
+setpoint|regime+time,4,eval,all,20363,0.30000000000000004,0.4,0.0913421401561656
+setpoint|regime+time,4,eval,all,20363,0.4,0.5,0.08201149143053577
+setpoint|regime+time,4,eval,all,20363,0.5,0.6000000000000001,0.2509453420419388
+setpoint|regime+time,4,eval,all,20363,0.6000000000000001,0.7000000000000001,0.8716790256838383
+setpoint|regime+time,4,eval,all,20363,0.7000000000000001,0.8,3.4164906939056134
+setpoint|regime+time,4,eval,all,20363,0.8,0.9,0.7616755880764131
+setpoint|regime+time,4,eval,all,20363,0.9,1.0,1.2272258508078377
+setpoint|regime+time,4,eval,running,17532,0.0,0.1,0.18822724161533194
+setpoint|regime+time,4,eval,running,17532,0.1,0.2,0.4483230663928816
+setpoint|regime+time,4,eval,running,17532,0.2,0.30000000000000004,2.503992699064568
+setpoint|regime+time,4,eval,running,17532,0.30000000000000004,0.4,0.08726899383983572
+setpoint|regime+time,4,eval,running,17532,0.4,0.5,0.03251197809719371
+setpoint|regime+time,4,eval,running,17532,0.5,0.6000000000000001,0.06046087154916724
+setpoint|regime+time,4,eval,running,17532,0.6000000000000001,0.7000000000000001,0.9160392425279489
+setpoint|regime+time,4,eval,running,17532,0.7000000000000001,0.8,3.6441934747889575
+setpoint|regime+time,4,eval,running,17532,0.8,0.9,0.8458818161076888
+setpoint|regime+time,4,eval,running,17532,0.9,1.0,1.273100616016427
+setpoint|regime+time,4,eval,now:steady,15679,0.0,0.1,0.33675617067415015
+setpoint|regime+time,4,eval,now:steady,15679,0.1,0.2,0.4005357484533453
+setpoint|regime+time,4,eval,now:steady,15679,0.2,0.30000000000000004,2.6041201607245363
+setpoint|regime+time,4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+setpoint|regime+time,4,eval,now:steady,15679,0.4,0.5,0.0
+setpoint|regime+time,4,eval,now:steady,15679,0.5,0.6000000000000001,0.0
+setpoint|regime+time,4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,0.7525990177945021
+setpoint|regime+time,4,eval,now:steady,15679,0.7000000000000001,0.8,3.9001211811977803
+setpoint|regime+time,4,eval,now:steady,15679,0.8,0.9,0.7870399897952675
+setpoint|regime+time,4,eval,now:steady,15679,0.9,1.0,1.2188277313604186
+setpoint|regime+time,4,eval,now:recipe_change,648,0.0,0.1,0.6635802469135803
+setpoint|regime+time,4,eval,now:recipe_change,648,0.1,0.2,0.9259259259259258
+setpoint|regime+time,4,eval,now:recipe_change,648,0.2,0.30000000000000004,1.419753086419753
+setpoint|regime+time,4,eval,now:recipe_change,648,0.30000000000000004,0.4,1.1728395061728394
+setpoint|regime+time,4,eval,now:recipe_change,648,0.4,0.5,0.30864197530864196
+setpoint|regime+time,4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.0
+setpoint|regime+time,4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,1.5432098765432098
+setpoint|regime+time,4,eval,now:recipe_change,648,0.7000000000000001,0.8,2.4074074074074074
+setpoint|regime+time,4,eval,now:recipe_change,648,0.8,0.9,0.8024691358024691
+setpoint|regime+time,4,eval,now:recipe_change,648,0.9,1.0,0.7561728395061729
+setpoint|regime+time,4,eval,now:startup,1206,0.0,0.1,0.5140961857379768
+setpoint|regime+time,4,eval,now:startup,1206,0.1,0.2,0.8623548922056384
+setpoint|regime+time,4,eval,now:startup,1206,0.2,0.30000000000000004,1.7993366500829189
+setpoint|regime+time,4,eval,now:startup,1206,0.30000000000000004,0.4,0.6384742951907131
+setpoint|regime+time,4,eval,now:startup,1206,0.4,0.5,0.3067993366500829
+setpoint|regime+time,4,eval,now:startup,1206,0.5,0.6000000000000001,0.87893864013267
+setpoint|regime+time,4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,2.653399668325042
+setpoint|regime+time,4,eval,now:startup,1206,0.7000000000000001,0.8,0.6965174129353234
+setpoint|regime+time,4,eval,now:startup,1206,0.8,0.9,0.9286898839137645
+setpoint|regime+time,4,eval,now:startup,1206,0.9,1.0,0.7213930348258707
+setpoint|regime+time,4,eval,now:off,2830,0.0,0.1,1.7173144876325088
+setpoint|regime+time,4,eval,now:off,2830,0.1,0.2,0.6678445229681979
+setpoint|regime+time,4,eval,now:off,2830,0.2,0.30000000000000004,0.7950530035335689
+setpoint|regime+time,4,eval,now:off,2830,0.30000000000000004,0.4,0.11660777385159012
+setpoint|regime+time,4,eval,now:off,2830,0.4,0.5,0.38869257950530034
+setpoint|regime+time,4,eval,now:off,2830,0.5,0.6000000000000001,1.431095406360424
+setpoint|regime+time,4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,0.618374558303887
+setpoint|regime+time,4,eval,now:off,2830,0.7000000000000001,0.8,2.127208480565371
+setpoint|regime+time,4,eval,now:off,2830,0.8,0.9,0.5406360424028268
+setpoint|regime+time,4,eval,now:off,2830,0.9,1.0,1.5971731448763251
+hybrid|regime+time,4,eval,all,20363,0.0,0.1,0.31625988312134756
+hybrid|regime+time,4,eval,all,20363,0.1,0.2,0.32559053184697734
+hybrid|regime+time,4,eval,all,20363,0.2,0.30000000000000004,2.118057260717969
+hybrid|regime+time,4,eval,all,20363,0.30000000000000004,0.4,0.07120758237980651
+hybrid|regime+time,4,eval,all,20363,0.4,0.5,0.027991946176889458
+hybrid|regime+time,4,eval,all,20363,0.5,0.6000000000000001,0.052055198153513726
+hybrid|regime+time,4,eval,all,20363,0.6000000000000001,0.7000000000000001,0.5848843490644797
+hybrid|regime+time,4,eval,all,20363,0.7000000000000001,0.8,3.64681039139616
+hybrid|regime+time,4,eval,all,20363,0.8,0.9,1.1280263222511417
+hybrid|regime+time,4,eval,all,20363,0.9,1.0,1.7291165348917152
+hybrid|regime+time,4,eval,running,17532,0.0,0.1,0.1945014830025097
+hybrid|regime+time,4,eval,running,17532,0.1,0.2,0.37417294090805386
+hybrid|regime+time,4,eval,running,17532,0.2,0.30000000000000004,2.4589322381930185
+hybrid|regime+time,4,eval,running,17532,0.30000000000000004,0.4,0.08270590919461557
+hybrid|regime+time,4,eval,running,17532,0.4,0.5,0.03251197809719371
+hybrid|regime+time,4,eval,running,17532,0.5,0.6000000000000001,0.06046087154916724
+hybrid|regime+time,4,eval,running,17532,0.6000000000000001,0.7000000000000001,0.4352041980378736
+hybrid|regime+time,4,eval,running,17532,0.7000000000000001,0.8,4.235683321925622
+hybrid|regime+time,4,eval,running,17532,0.8,0.9,0.7643166780743783
+hybrid|regime+time,4,eval,running,17532,0.9,1.0,1.361510381017568
+hybrid|regime+time,4,eval,now:steady,15679,0.0,0.1,0.34058294534090183
+hybrid|regime+time,4,eval,now:steady,15679,0.1,0.2,0.3195356846737674
+hybrid|regime+time,4,eval,now:steady,15679,0.2,0.30000000000000004,2.5633012309458514
+hybrid|regime+time,4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+hybrid|regime+time,4,eval,now:steady,15679,0.4,0.5,0.0
+hybrid|regime+time,4,eval,now:steady,15679,0.5,0.6000000000000001,0.0
+hybrid|regime+time,4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,0.18496077555966578
+hybrid|regime+time,4,eval,now:steady,15679,0.7000000000000001,0.8,4.578735888768416
+hybrid|regime+time,4,eval,now:steady,15679,0.8,0.9,0.6881816442375153
+hybrid|regime+time,4,eval,now:steady,15679,0.9,1.0,1.3247018304738822
+hybrid|regime+time,4,eval,now:recipe_change,648,0.0,0.1,0.6635802469135803
+hybrid|regime+time,4,eval,now:recipe_change,648,0.1,0.2,0.9104938271604939
+hybrid|regime+time,4,eval,now:recipe_change,648,0.2,0.30000000000000004,1.3117283950617284
+hybrid|regime+time,4,eval,now:recipe_change,648,0.30000000000000004,0.4,1.0185185185185184
+hybrid|regime+time,4,eval,now:recipe_change,648,0.4,0.5,0.30864197530864196
+hybrid|regime+time,4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.0
+hybrid|regime+time,4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,2.2685185185185186
+hybrid|regime+time,4,eval,now:recipe_change,648,0.7000000000000001,0.8,1.9290123456790123
+hybrid|regime+time,4,eval,now:recipe_change,648,0.8,0.9,0.9876543209876543
+hybrid|regime+time,4,eval,now:recipe_change,648,0.9,1.0,0.6018518518518519
+hybrid|regime+time,4,eval,now:startup,1206,0.0,0.1,0.5555555555555556
+hybrid|regime+time,4,eval,now:startup,1206,0.1,0.2,0.8540630182421227
+hybrid|regime+time,4,eval,now:startup,1206,0.2,0.30000000000000004,1.7330016583747927
+hybrid|regime+time,4,eval,now:startup,1206,0.30000000000000004,0.4,0.6550580431177445
+hybrid|regime+time,4,eval,now:startup,1206,0.4,0.5,0.3067993366500829
+hybrid|regime+time,4,eval,now:startup,1206,0.5,0.6000000000000001,0.87893864013267
+hybrid|regime+time,4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,2.6616915422885574
+hybrid|regime+time,4,eval,now:startup,1206,0.7000000000000001,0.8,0.6965174129353234
+hybrid|regime+time,4,eval,now:startup,1206,0.8,0.9,0.9038142620232172
+hybrid|regime+time,4,eval,now:startup,1206,0.9,1.0,0.7545605306799337
+hybrid|regime+time,4,eval,now:off,2830,0.0,0.1,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.1,0.2,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.2,0.30000000000000004,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.30000000000000004,0.4,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.4,0.5,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.5,0.6000000000000001,0.0
+hybrid|regime+time,4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,1.530035335689046
+hybrid|regime+time,4,eval,now:off,2830,0.7000000000000001,0.8,0.1342756183745583
+hybrid|regime+time,4,eval,now:off,2830,0.8,0.9,3.6925795053003534
+hybrid|regime+time,4,eval,now:off,2830,0.9,1.0,4.6431095406360425
+linear quantile (state features),4,eval,all,20363,0.0,0.1,0.612385208466336
+linear quantile (state features),4,eval,all,20363,0.1,0.2,0.4424691843048667
+linear quantile (state features),4,eval,all,20363,0.2,0.30000000000000004,0.9807002897411974
+linear quantile (state features),4,eval,all,20363,0.30000000000000004,0.4,0.14290625153464617
+linear quantile (state features),4,eval,all,20363,0.4,0.5,0.4277365810538722
+linear quantile (state features),4,eval,all,20363,0.5,0.6000000000000001,1.844030840249472
+linear quantile (state features),4,eval,all,20363,0.6000000000000001,0.7000000000000001,1.1894121691302852
+linear quantile (state features),4,eval,all,20363,0.7000000000000001,0.8,2.892501104945244
+linear quantile (state features),4,eval,all,20363,0.8,0.9,0.8166773068801257
+linear quantile (state features),4,eval,all,20363,0.9,1.0,0.6511810636939547
+linear quantile (state features),4,eval,running,17532,0.0,0.1,0.54072553045859
+linear quantile (state features),4,eval,running,17532,0.1,0.2,0.5087839379420488
+linear quantile (state features),4,eval,running,17532,0.2,0.30000000000000004,1.137348847821127
+linear quantile (state features),4,eval,running,17532,0.30000000000000004,0.4,0.1266255989048597
+linear quantile (state features),4,eval,running,17532,0.4,0.5,0.11464750171115674
+linear quantile (state features),4,eval,running,17532,0.5,0.6000000000000001,1.1578827287246178
+linear quantile (state features),4,eval,running,17532,0.6000000000000001,0.7000000000000001,1.3495322838238648
+linear quantile (state features),4,eval,running,17532,0.7000000000000001,0.8,3.3595710700433496
+linear quantile (state features),4,eval,running,17532,0.8,0.9,0.9485512206251425
+linear quantile (state features),4,eval,running,17532,0.9,1.0,0.7563312799452431
+linear quantile (state features),4,eval,now:steady,15679,0.0,0.1,0.6926462146820588
+linear quantile (state features),4,eval,now:steady,15679,0.1,0.2,0.4879137700108426
+linear quantile (state features),4,eval,now:steady,15679,0.2,0.30000000000000004,1.1575993366923911
+linear quantile (state features),4,eval,now:steady,15679,0.30000000000000004,0.4,0.0
+linear quantile (state features),4,eval,now:steady,15679,0.4,0.5,0.003188978888959755
+linear quantile (state features),4,eval,now:steady,15679,0.5,0.6000000000000001,1.1914025129153645
+linear quantile (state features),4,eval,now:steady,15679,0.6000000000000001,0.7000000000000001,1.2845206964729894
+linear quantile (state features),4,eval,now:steady,15679,0.7000000000000001,0.8,3.585687862746348
+linear quantile (state features),4,eval,now:steady,15679,0.8,0.9,0.9260794693539129
+linear quantile (state features),4,eval,now:steady,15679,0.9,1.0,0.6709611582371324
+linear quantile (state features),4,eval,now:recipe_change,648,0.0,0.1,0.7407407407407407
+linear quantile (state features),4,eval,now:recipe_change,648,0.1,0.2,0.8796296296296297
+linear quantile (state features),4,eval,now:recipe_change,648,0.2,0.30000000000000004,1.25
+linear quantile (state features),4,eval,now:recipe_change,648,0.30000000000000004,0.4,1.1574074074074074
+linear quantile (state features),4,eval,now:recipe_change,648,0.4,0.5,0.30864197530864196
+linear quantile (state features),4,eval,now:recipe_change,648,0.5,0.6000000000000001,0.32407407407407407
+linear quantile (state features),4,eval,now:recipe_change,648,0.6000000000000001,0.7000000000000001,3.0401234567901234
+linear quantile (state features),4,eval,now:recipe_change,648,0.7000000000000001,0.8,0.8333333333333333
+linear quantile (state features),4,eval,now:recipe_change,648,0.8,0.9,0.9104938271604939
+linear quantile (state features),4,eval,now:recipe_change,648,0.9,1.0,0.5555555555555556
+linear quantile (state features),4,eval,now:startup,1206,0.0,0.1,0.9369817578772803
+linear quantile (state features),4,eval,now:startup,1206,0.1,0.2,0.6550580431177445
+linear quantile (state features),4,eval,now:startup,1206,0.2,0.30000000000000004,0.8374792703150912
+linear quantile (state features),4,eval,now:startup,1206,0.30000000000000004,0.4,1.2189054726368158
+linear quantile (state features),4,eval,now:startup,1206,0.4,0.5,1.4676616915422884
+linear quantile (state features),4,eval,now:startup,1206,0.5,0.6000000000000001,1.1691542288557213
+linear quantile (state features),4,eval,now:startup,1206,0.6000000000000001,0.7000000000000001,1.285240464344942
+linear quantile (state features),4,eval,now:startup,1206,0.7000000000000001,0.8,1.7661691542288558
+linear quantile (state features),4,eval,now:startup,1206,0.8,0.9,0.38971807628524047
+linear quantile (state features),4,eval,now:startup,1206,0.9,1.0,0.2736318407960199
+linear quantile (state features),4,eval,now:off,2830,0.0,0.1,0.0
+linear quantile (state features),4,eval,now:off,2830,0.1,0.2,0.0
+linear quantile (state features),4,eval,now:off,2830,0.2,0.30000000000000004,0.0
+linear quantile (state features),4,eval,now:off,2830,0.30000000000000004,0.4,0.24381625441696114
+linear quantile (state features),4,eval,now:off,2830,0.4,0.5,2.363957597173145
+linear quantile (state features),4,eval,now:off,2830,0.5,0.6000000000000001,6.095406360424028
+linear quantile (state features),4,eval,now:off,2830,0.6000000000000001,0.7000000000000001,0.19787985865724383
+linear quantile (state features),4,eval,now:off,2830,0.7000000000000001,0.8,0.0035335689045936395
+linear quantile (state features),4,eval,now:off,2830,0.8,0.9,0.3710247349823321
+linear quantile (state features),4,eval,now:off,2830,0.9,1.0,0.7243816254416962
+persist|regime,5,eval,all,20365,0.0,0.1,0.7365578197888534
+persist|regime,5,eval,all,20365,0.1,0.2,0.10753744168917259
+persist|regime,5,eval,all,20365,0.2,0.30000000000000004,1.411735821261969
+persist|regime,5,eval,all,20365,0.30000000000000004,0.4,0.05990670267616008
+persist|regime,5,eval,all,20365,0.4,0.5,0.1050822489565431
+persist|regime,5,eval,all,20365,0.5,0.6000000000000001,0.07120058924625583
+persist|regime,5,eval,all,20365,0.6000000000000001,0.7000000000000001,0.10213601767738767
+persist|regime,5,eval,all,20365,0.7000000000000001,0.8,4.195433341517309
+persist|regime,5,eval,all,20365,0.8,0.9,1.2693346427694574
+persist|regime,5,eval,all,20365,0.9,1.0,1.9410753744168918
+persist|regime,5,eval,running,18024,0.0,0.1,0.6546826453617399
+persist|regime,5,eval,running,18024,0.1,0.2,0.11429205503772746
+persist|regime,5,eval,running,18024,0.2,0.30000000000000004,1.5851087438970262
+persist|regime,5,eval,running,18024,0.30000000000000004,0.4,0.06768752774079007
+persist|regime,5,eval,running,18024,0.4,0.5,0.11873058144695961
+persist|regime,5,eval,running,18024,0.5,0.6000000000000001,0.08044829116733244
+persist|regime,5,eval,running,18024,0.6000000000000001,0.7000000000000001,0.1154016866400355
+persist|regime,5,eval,running,18024,0.7000000000000001,0.8,4.74034620505992
+persist|regime,5,eval,running,18024,0.8,0.9,0.33011540168664005
+persist|regime,5,eval,running,18024,0.9,1.0,2.1931868619618284
+persist|regime,5,eval,now:steady,16074,0.0,0.1,0.8348886400398159
+persist|regime,5,eval,now:steady,16074,0.1,0.2,0.0
+persist|regime,5,eval,now:steady,16074,0.2,0.30000000000000004,1.6629339305711086
+persist|regime,5,eval,now:steady,16074,0.30000000000000004,0.4,0.0
+persist|regime,5,eval,now:steady,16074,0.4,0.5,0.0
+persist|regime,5,eval,now:steady,16074,0.5,0.6000000000000001,0.0
+persist|regime,5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,5,eval,now:steady,16074,0.7000000000000001,0.8,5.151175811870101
+persist|regime,5,eval,now:steady,16074,0.8,0.9,0.18041557795197213
+persist|regime,5,eval,now:steady,16074,0.9,1.0,2.1705860395670027
+persist|regime,5,eval,now:recipe_change,656,0.0,0.1,0.7469512195121951
+persist|regime,5,eval,now:recipe_change,656,0.1,0.2,1.128048780487805
+persist|regime,5,eval,now:recipe_change,656,0.2,0.30000000000000004,0.8841463414634145
+persist|regime,5,eval,now:recipe_change,656,0.30000000000000004,0.4,0.0
+persist|regime,5,eval,now:recipe_change,656,0.4,0.5,1.5548780487804879
+persist|regime,5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.0
+persist|regime,5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,3.1707317073170733
+persist|regime,5,eval,now:recipe_change,656,0.7000000000000001,0.8,0.1524390243902439
+persist|regime,5,eval,now:recipe_change,656,0.8,0.9,1.7835365853658536
+persist|regime,5,eval,now:recipe_change,656,0.9,1.0,0.5792682926829269
+persist|regime,5,eval,now:startup,1294,0.0,0.1,0.8423493044822257
+persist|regime,5,eval,now:startup,1294,0.1,0.2,1.1205564142194744
+persist|regime,5,eval,now:startup,1294,0.2,0.30000000000000004,1.1128284389489953
+persist|regime,5,eval,now:startup,1294,0.30000000000000004,0.4,0.9428129829984544
+persist|regime,5,eval,now:startup,1294,0.4,0.5,0.865533230293663
+persist|regime,5,eval,now:startup,1294,0.5,0.6000000000000001,1.1205564142194744
+persist|regime,5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,5,eval,now:startup,1294,0.7000000000000001,0.8,1.9629057187017
+persist|regime,5,eval,now:startup,1294,0.8,0.9,1.0587326120556415
+persist|regime,5,eval,now:startup,1294,0.9,1.0,0.973724884080371
+persist|regime,5,eval,now:off,2341,0.0,0.1,0.0
+persist|regime,5,eval,now:off,2341,0.1,0.2,0.0
+persist|regime,5,eval,now:off,2341,0.2,0.30000000000000004,0.0
+persist|regime,5,eval,now:off,2341,0.30000000000000004,0.4,0.0
+persist|regime,5,eval,now:off,2341,0.4,0.5,0.0
+persist|regime,5,eval,now:off,2341,0.5,0.6000000000000001,0.0
+persist|regime,5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,0.0
+persist|regime,5,eval,now:off,2341,0.7000000000000001,0.8,0.0
+persist|regime,5,eval,now:off,2341,0.8,0.9,8.718496369073046
+persist|regime,5,eval,now:off,2341,0.9,1.0,1.2815036309269543
+setpoint|regime,5,eval,all,20365,0.0,0.1,0.5735330223422539
+setpoint|regime,5,eval,all,20365,0.1,0.2,1.035109256076602
+setpoint|regime,5,eval,all,20365,0.2,0.30000000000000004,1.0719371470660446
+setpoint|regime,5,eval,all,20365,0.30000000000000004,0.4,0.09329732383992144
+setpoint|regime,5,eval,all,20365,0.4,0.5,0.056960471397004664
+setpoint|regime,5,eval,all,20365,0.5,0.6000000000000001,0.1929781487846796
+setpoint|regime,5,eval,all,20365,0.6000000000000001,0.7000000000000001,0.396759145592929
+setpoint|regime,5,eval,all,20365,0.7000000000000001,0.8,4.368278909894427
+setpoint|regime,5,eval,all,20365,0.8,0.9,0.7061134299042475
+setpoint|regime,5,eval,all,20365,0.9,1.0,1.5050331451018906
+setpoint|regime,5,eval,running,18024,0.0,0.1,0.43885929871282736
+setpoint|regime,5,eval,running,18024,0.1,0.2,0.9670439414114513
+setpoint|regime,5,eval,running,18024,0.2,0.30000000000000004,0.9415224145583666
+setpoint|regime,5,eval,running,18024,0.30000000000000004,0.4,0.048823790501553485
+setpoint|regime,5,eval,running,18024,0.4,0.5,0.011651131824234355
+setpoint|regime,5,eval,running,18024,0.5,0.6000000000000001,0.21804260985352863
+setpoint|regime,5,eval,running,18024,0.6000000000000001,0.7000000000000001,0.230248557478917
+setpoint|regime,5,eval,running,18024,0.7000000000000001,0.8,4.907900577008434
+setpoint|regime,5,eval,running,18024,0.8,0.9,0.5353972481136262
+setpoint|regime,5,eval,running,18024,0.9,1.0,1.7005104305370615
+setpoint|regime,5,eval,now:steady,16074,0.0,0.1,0.6208784372278213
+setpoint|regime,5,eval,now:steady,16074,0.1,0.2,0.9841980838621377
+setpoint|regime,5,eval,now:steady,16074,0.2,0.30000000000000004,0.9207415702376509
+setpoint|regime,5,eval,now:steady,16074,0.30000000000000004,0.4,0.0
+setpoint|regime,5,eval,now:steady,16074,0.4,0.5,0.0
+setpoint|regime,5,eval,now:steady,16074,0.5,0.6000000000000001,0.0
+setpoint|regime,5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,0.0
+setpoint|regime,5,eval,now:steady,16074,0.7000000000000001,0.8,5.418688565385094
+setpoint|regime,5,eval,now:steady,16074,0.8,0.9,0.45539380365808135
+setpoint|regime,5,eval,now:steady,16074,0.9,1.0,1.6000995396292148
+setpoint|regime,5,eval,now:recipe_change,656,0.0,0.1,0.7164634146341463
+setpoint|regime,5,eval,now:recipe_change,656,0.1,0.2,1.1128048780487805
+setpoint|regime,5,eval,now:recipe_change,656,0.2,0.30000000000000004,1.6463414634146343
+setpoint|regime,5,eval,now:recipe_change,656,0.30000000000000004,0.4,0.6554878048780488
+setpoint|regime,5,eval,now:recipe_change,656,0.4,0.5,0.3201219512195122
+setpoint|regime,5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.0
+setpoint|regime,5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,3.597560975609756
+setpoint|regime,5,eval,now:recipe_change,656,0.7000000000000001,0.8,0.3353658536585366
+setpoint|regime,5,eval,now:recipe_change,656,0.8,0.9,1.1128048780487805
+setpoint|regime,5,eval,now:recipe_change,656,0.9,1.0,0.5030487804878049
+setpoint|regime,5,eval,now:startup,1294,0.0,0.1,0.7496136012364761
+setpoint|regime,5,eval,now:startup,1294,0.1,0.2,0.6800618238021638
+setpoint|regime,5,eval,now:startup,1294,0.2,0.30000000000000004,0.8346213292117466
+setpoint|regime,5,eval,now:startup,1294,0.30000000000000004,0.4,0.347758887171561
+setpoint|regime,5,eval,now:startup,1294,0.4,0.5,0.0
+setpoint|regime,5,eval,now:startup,1294,0.5,0.6000000000000001,3.0370942812983
+setpoint|regime,5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,1.3755795981452859
+setpoint|regime,5,eval,now:startup,1294,0.7000000000000001,0.8,0.8809891808346214
+setpoint|regime,5,eval,now:startup,1294,0.8,0.9,0.9659969088098919
+setpoint|regime,5,eval,now:startup,1294,0.9,1.0,1.1282843894899535
+setpoint|regime,5,eval,now:off,2341,0.0,0.1,0.11106364801366937
+setpoint|regime,5,eval,now:off,2341,0.1,0.2,1.5591627509611277
+setpoint|regime,5,eval,now:off,2341,0.2,0.30000000000000004,2.0803075608714225
+setpoint|regime,5,eval,now:off,2341,0.30000000000000004,0.4,0.43571123451516447
+setpoint|regime,5,eval,now:off,2341,0.4,0.5,0.4058094831268689
+setpoint|regime,5,eval,now:off,2341,0.5,0.6000000000000001,0.0
+setpoint|regime,5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,1.6830414352840668
+setpoint|regime,5,eval,now:off,2341,0.7000000000000001,0.8,0.21358393848782573
+setpoint|regime,5,eval,now:off,2341,0.8,0.9,2.1700128150363094
+setpoint|regime,5,eval,now:off,2341,0.9,1.0,1.3413071337035454
+persist|regime+time,5,eval,all,20365,0.0,0.1,0.7306653572305426
+persist|regime+time,5,eval,all,20365,0.1,0.2,0.09869874785170636
+persist|regime+time,5,eval,all,20365,0.2,0.30000000000000004,1.3935673950405105
+persist|regime+time,5,eval,all,20365,0.30000000000000004,0.4,0.10753744168917259
+persist|regime+time,5,eval,all,20365,0.4,0.5,0.0638350110483673
+persist|regime+time,5,eval,all,20365,0.5,0.6000000000000001,0.0427203535477535
+persist|regime+time,5,eval,all,20365,0.6000000000000001,0.7000000000000001,0.7395040510680089
+persist|regime+time,5,eval,all,20365,0.7000000000000001,0.8,3.924871102381537
+persist|regime+time,5,eval,all,20365,0.8,0.9,0.8283820279891972
+persist|regime+time,5,eval,all,20365,0.9,1.0,2.070218512153204
+persist|regime+time,5,eval,running,18024,0.0,0.1,0.6446959609409676
+persist|regime+time,5,eval,running,18024,0.1,0.2,0.10097647581003107
+persist|regime+time,5,eval,running,18024,0.2,0.30000000000000004,1.5717931646693297
+persist|regime+time,5,eval,running,18024,0.30000000000000004,0.4,0.1215046604527297
+persist|regime+time,5,eval,running,18024,0.4,0.5,0.0721260541500222
+persist|regime+time,5,eval,running,18024,0.5,0.6000000000000001,0.04771415889924545
+persist|regime+time,5,eval,running,18024,0.6000000000000001,0.7000000000000001,0.6646693297825123
+persist|regime+time,5,eval,running,18024,0.7000000000000001,0.8,4.336995117620949
+persist|regime+time,5,eval,running,18024,0.8,0.9,0.34675987572126055
+persist|regime+time,5,eval,running,18024,0.9,1.0,2.0927652019529517
+persist|regime+time,5,eval,now:steady,16074,0.0,0.1,0.8118701007838746
+persist|regime+time,5,eval,now:steady,16074,0.1,0.2,0.023018539255941273
+persist|regime+time,5,eval,now:steady,16074,0.2,0.30000000000000004,1.6629339305711086
+persist|regime+time,5,eval,now:steady,16074,0.30000000000000004,0.4,0.0
+persist|regime+time,5,eval,now:steady,16074,0.4,0.5,0.0
+persist|regime+time,5,eval,now:steady,16074,0.5,0.6000000000000001,0.0
+persist|regime+time,5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,0.4373522458628842
+persist|regime+time,5,eval,now:steady,16074,0.7000000000000001,0.8,4.777902202314296
+persist|regime+time,5,eval,now:steady,16074,0.8,0.9,0.1617518974741819
+persist|regime+time,5,eval,now:steady,16074,0.9,1.0,2.125171083737713
+persist|regime+time,5,eval,now:recipe_change,656,0.0,0.1,0.7774390243902439
+persist|regime+time,5,eval,now:recipe_change,656,0.1,0.2,0.9451219512195121
+persist|regime+time,5,eval,now:recipe_change,656,0.2,0.30000000000000004,1.0365853658536586
+persist|regime+time,5,eval,now:recipe_change,656,0.30000000000000004,0.4,0.701219512195122
+persist|regime+time,5,eval,now:recipe_change,656,0.4,0.5,0.853658536585366
+persist|regime+time,5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.0
+persist|regime+time,5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,3.1707317073170733
+persist|regime+time,5,eval,now:recipe_change,656,0.7000000000000001,0.8,0.3201219512195122
+persist|regime+time,5,eval,now:recipe_change,656,0.8,0.9,1.4939024390243902
+persist|regime+time,5,eval,now:recipe_change,656,0.9,1.0,0.701219512195122
+persist|regime+time,5,eval,now:startup,1294,0.0,0.1,1.0200927357032459
+persist|regime+time,5,eval,now:startup,1294,0.1,0.2,0.7882534775888717
+persist|regime+time,5,eval,now:startup,1294,0.2,0.30000000000000004,0.7496136012364761
+persist|regime+time,5,eval,now:startup,1294,0.30000000000000004,0.4,1.3369397217928902
+persist|regime+time,5,eval,now:startup,1294,0.4,0.5,0.5718701700154559
+persist|regime+time,5,eval,now:startup,1294,0.5,0.6000000000000001,0.6723338485316848
+persist|regime+time,5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,2.2024729520865534
+persist|regime+time,5,eval,now:startup,1294,0.7000000000000001,0.8,0.5332302936630603
+persist|regime+time,5,eval,now:startup,1294,0.8,0.9,1.1978361669242659
+persist|regime+time,5,eval,now:startup,1294,0.9,1.0,0.9273570324574962
+persist|regime+time,5,eval,now:off,2341,0.0,0.1,0.0
+persist|regime+time,5,eval,now:off,2341,0.1,0.2,0.0
+persist|regime+time,5,eval,now:off,2341,0.2,0.30000000000000004,0.0
+persist|regime+time,5,eval,now:off,2341,0.30000000000000004,0.4,0.0
+persist|regime+time,5,eval,now:off,2341,0.4,0.5,0.0
+persist|regime+time,5,eval,now:off,2341,0.5,0.6000000000000001,0.0
+persist|regime+time,5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,1.3242204186245194
+persist|regime+time,5,eval,now:off,2341,0.7000000000000001,0.8,0.9525843656557027
+persist|regime+time,5,eval,now:off,2341,0.8,0.9,5.014950875694147
+persist|regime+time,5,eval,now:off,2341,0.9,1.0,2.70824434002563
+setpoint|regime+time,5,eval,all,20365,0.0,0.1,0.5794254849005647
+setpoint|regime+time,5,eval,all,20365,0.1,0.2,0.9737294377608642
+setpoint|regime+time,5,eval,all,20365,0.2,0.30000000000000004,1.0277436778787135
+setpoint|regime+time,5,eval,all,20365,0.30000000000000004,0.4,0.1478026025042966
+setpoint|regime+time,5,eval,all,20365,0.4,0.5,0.11342990424748343
+setpoint|regime+time,5,eval,all,20365,0.5,0.6000000000000001,0.256322121286521
+setpoint|regime+time,5,eval,all,20365,0.6000000000000001,0.7000000000000001,0.4645224650135035
+setpoint|regime+time,5,eval,all,20365,0.7000000000000001,0.8,4.406579916523447
+setpoint|regime+time,5,eval,all,20365,0.8,0.9,0.567640559783943
+setpoint|regime+time,5,eval,all,20365,0.9,1.0,1.462803830100663
+setpoint|regime+time,5,eval,running,18024,0.0,0.1,0.4505104305370617
+setpoint|regime+time,5,eval,running,18024,0.1,0.2,0.8655126498002663
+setpoint|regime+time,5,eval,running,18024,0.2,0.30000000000000004,1.013093652907235
+setpoint|regime+time,5,eval,running,18024,0.30000000000000004,0.4,0.06990679094540612
+setpoint|regime+time,5,eval,running,18024,0.4,0.5,0.03384376387039503
+setpoint|regime+time,5,eval,running,18024,0.5,0.6000000000000001,0.08155792276964047
+setpoint|regime+time,5,eval,running,18024,0.6000000000000001,0.7000000000000001,0.4427430093209055
+setpoint|regime+time,5,eval,running,18024,0.7000000000000001,0.8,4.869063470927652
+setpoint|regime+time,5,eval,running,18024,0.8,0.9,0.5881047492232578
+setpoint|regime+time,5,eval,running,18024,0.9,1.0,1.5856635596981803
+setpoint|regime+time,5,eval,now:steady,16074,0.0,0.1,0.6308324001493094
+setpoint|regime+time,5,eval,now:steady,16074,0.1,0.2,0.8921239268383725
+setpoint|regime+time,5,eval,now:steady,16074,0.2,0.30000000000000004,1.0028617643399278
+setpoint|regime+time,5,eval,now:steady,16074,0.30000000000000004,0.4,0.0
+setpoint|regime+time,5,eval,now:steady,16074,0.4,0.5,0.0
+setpoint|regime+time,5,eval,now:steady,16074,0.5,0.6000000000000001,0.0
+setpoint|regime+time,5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,0.22209779768570362
+setpoint|regime+time,5,eval,now:steady,16074,0.7000000000000001,0.8,5.283687943262412
+setpoint|regime+time,5,eval,now:steady,16074,0.8,0.9,0.41931068806768695
+setpoint|regime+time,5,eval,now:steady,16074,0.9,1.0,1.5490854796565885
+setpoint|regime+time,5,eval,now:recipe_change,656,0.0,0.1,0.7621951219512195
+setpoint|regime+time,5,eval,now:recipe_change,656,0.1,0.2,1.0060975609756098
+setpoint|regime+time,5,eval,now:recipe_change,656,0.2,0.30000000000000004,1.2652439024390243
+setpoint|regime+time,5,eval,now:recipe_change,656,0.30000000000000004,0.4,0.8231707317073171
+setpoint|regime+time,5,eval,now:recipe_change,656,0.4,0.5,0.5945121951219512
+setpoint|regime+time,5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.0
+setpoint|regime+time,5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,1.722560975609756
+setpoint|regime+time,5,eval,now:recipe_change,656,0.7000000000000001,0.8,2.2103658536585367
+setpoint|regime+time,5,eval,now:recipe_change,656,0.8,0.9,1.2195121951219512
+setpoint|regime+time,5,eval,now:recipe_change,656,0.9,1.0,0.39634146341463417
+setpoint|regime+time,5,eval,now:startup,1294,0.0,0.1,0.7264296754250387
+setpoint|regime+time,5,eval,now:startup,1294,0.1,0.2,0.5023183925811437
+setpoint|regime+time,5,eval,now:startup,1294,0.2,0.30000000000000004,1.0123647604327666
+setpoint|regime+time,5,eval,now:startup,1294,0.30000000000000004,0.4,0.5486862442040186
+setpoint|regime+time,5,eval,now:startup,1294,0.4,0.5,0.16228748068006182
+setpoint|regime+time,5,eval,now:startup,1294,0.5,0.6000000000000001,1.1360123647604328
+setpoint|regime+time,5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,2.527047913446677
+setpoint|regime+time,5,eval,now:startup,1294,0.7000000000000001,0.8,0.8732612055641421
+setpoint|regime+time,5,eval,now:startup,1294,0.8,0.9,1.5378670788253477
+setpoint|regime+time,5,eval,now:startup,1294,0.9,1.0,0.973724884080371
+setpoint|regime+time,5,eval,now:off,2341,0.0,0.1,0.09397693293464332
+setpoint|regime+time,5,eval,now:off,2341,0.1,0.2,1.7855617257582228
+setpoint|regime+time,5,eval,now:off,2341,0.2,0.30000000000000004,1.1405382315249892
+setpoint|regime+time,5,eval,now:off,2341,0.30000000000000004,0.4,0.7518154634771466
+setpoint|regime+time,5,eval,now:off,2341,0.4,0.5,0.730457069628364
+setpoint|regime+time,5,eval,now:off,2341,0.5,0.6000000000000001,1.6018795386586928
+setpoint|regime+time,5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,0.6364801366937206
+setpoint|regime+time,5,eval,now:off,2341,0.7000000000000001,0.8,0.9525843656557027
+setpoint|regime+time,5,eval,now:off,2341,0.8,0.9,0.8671507902605724
+setpoint|regime+time,5,eval,now:off,2341,0.9,1.0,1.4395557454079453
+hybrid|regime+time,5,eval,all,20365,0.0,0.1,0.5951387183893936
+hybrid|regime+time,5,eval,all,20365,0.1,0.2,0.7134790081021359
+hybrid|regime+time,5,eval,all,20365,0.2,0.30000000000000004,0.9315001227596366
+hybrid|regime+time,5,eval,all,20365,0.30000000000000004,0.4,0.060888779769211886
+hybrid|regime+time,5,eval,all,20365,0.4,0.5,0.02946231279155414
+hybrid|regime+time,5,eval,all,20365,0.5,0.6000000000000001,0.07218266633930764
+hybrid|regime+time,5,eval,all,20365,0.6000000000000001,0.7000000000000001,0.5460348637368033
+hybrid|regime+time,5,eval,all,20365,0.7000000000000001,0.8,4.382027989197152
+hybrid|regime+time,5,eval,all,20365,0.8,0.9,1.0336361404370245
+hybrid|regime+time,5,eval,all,20365,0.9,1.0,1.6356493984777807
+hybrid|regime+time,5,eval,running,18024,0.0,0.1,0.48102529960053264
+hybrid|regime+time,5,eval,running,18024,0.1,0.2,0.8028184642698624
+hybrid|regime+time,5,eval,running,18024,0.2,0.30000000000000004,1.05248557478917
+hybrid|regime+time,5,eval,running,18024,0.30000000000000004,0.4,0.06879715934309809
+hybrid|regime+time,5,eval,running,18024,0.4,0.5,0.033288948069241014
+hybrid|regime+time,5,eval,running,18024,0.5,0.6000000000000001,0.08155792276964047
+hybrid|regime+time,5,eval,running,18024,0.6000000000000001,0.7000000000000001,0.4460719041278296
+hybrid|regime+time,5,eval,running,18024,0.7000000000000001,0.8,4.853528628495339
+hybrid|regime+time,5,eval,running,18024,0.8,0.9,0.5786728806036396
+hybrid|regime+time,5,eval,running,18024,0.9,1.0,1.601753217931647
+hybrid|regime+time,5,eval,now:steady,16074,0.0,0.1,0.6650491476919249
+hybrid|regime+time,5,eval,now:steady,16074,0.1,0.2,0.8199576956575837
+hybrid|regime+time,5,eval,now:steady,16074,0.2,0.30000000000000004,1.0501430882169964
+hybrid|regime+time,5,eval,now:steady,16074,0.30000000000000004,0.4,0.0
+hybrid|regime+time,5,eval,now:steady,16074,0.4,0.5,0.0
+hybrid|regime+time,5,eval,now:steady,16074,0.5,0.6000000000000001,0.0
+hybrid|regime+time,5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,0.22707477914644766
+hybrid|regime+time,5,eval,now:steady,16074,0.7000000000000001,0.8,5.24822695035461
+hybrid|regime+time,5,eval,now:steady,16074,0.8,0.9,0.41246733855916384
+hybrid|regime+time,5,eval,now:steady,16074,0.9,1.0,1.5770810003732736
+hybrid|regime+time,5,eval,now:recipe_change,656,0.0,0.1,0.7469512195121951
+hybrid|regime+time,5,eval,now:recipe_change,656,0.1,0.2,1.0365853658536586
+hybrid|regime+time,5,eval,now:recipe_change,656,0.2,0.30000000000000004,1.173780487804878
+hybrid|regime+time,5,eval,now:recipe_change,656,0.30000000000000004,0.4,0.8079268292682927
+hybrid|regime+time,5,eval,now:recipe_change,656,0.4,0.5,0.5945121951219512
+hybrid|regime+time,5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.0
+hybrid|regime+time,5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,1.6615853658536586
+hybrid|regime+time,5,eval,now:recipe_change,656,0.7000000000000001,0.8,2.3628048780487805
+hybrid|regime+time,5,eval,now:recipe_change,656,0.8,0.9,1.1890243902439024
+hybrid|regime+time,5,eval,now:recipe_change,656,0.9,1.0,0.426829268292683
+hybrid|regime+time,5,eval,now:startup,1294,0.0,0.1,0.7264296754250387
+hybrid|regime+time,5,eval,now:startup,1294,0.1,0.2,0.517774343122102
+hybrid|regime+time,5,eval,now:startup,1294,0.2,0.30000000000000004,1.0200927357032459
+hybrid|regime+time,5,eval,now:startup,1294,0.30000000000000004,0.4,0.5486862442040186
+hybrid|regime+time,5,eval,now:startup,1294,0.4,0.5,0.16228748068006182
+hybrid|regime+time,5,eval,now:startup,1294,0.5,0.6000000000000001,1.1360123647604328
+hybrid|regime+time,5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,2.534775888717156
+hybrid|regime+time,5,eval,now:startup,1294,0.7000000000000001,0.8,0.8500772797527048
+hybrid|regime+time,5,eval,now:startup,1294,0.8,0.9,1.4683153013910355
+hybrid|regime+time,5,eval,now:startup,1294,0.9,1.0,1.035548686244204
+hybrid|regime+time,5,eval,now:off,2341,0.0,0.1,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.1,0.2,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.2,0.30000000000000004,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.30000000000000004,0.4,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.4,0.5,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.5,0.6000000000000001,0.0
+hybrid|regime+time,5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,1.3242204186245194
+hybrid|regime+time,5,eval,now:off,2341,0.7000000000000001,0.8,0.9525843656557027
+hybrid|regime+time,5,eval,now:off,2341,0.8,0.9,5.014950875694147
+hybrid|regime+time,5,eval,now:off,2341,0.9,1.0,2.70824434002563
+linear quantile (state features),5,eval,all,20365,0.0,0.1,0.7306653572305426
+linear quantile (state features),5,eval,all,20365,0.1,0.2,1.301743186840167
+linear quantile (state features),5,eval,all,20365,0.2,0.30000000000000004,0.21261969064571568
+linear quantile (state features),5,eval,all,20365,0.30000000000000004,0.4,0.321630247974466
+linear quantile (state features),5,eval,all,20365,0.4,0.5,0.4669776577461331
+linear quantile (state features),5,eval,all,20365,0.5,0.6000000000000001,3.1264424257304197
+linear quantile (state features),5,eval,all,20365,0.6000000000000001,0.7000000000000001,1.5212374171372454
+linear quantile (state features),5,eval,all,20365,0.7000000000000001,0.8,0.14976675669040018
+linear quantile (state features),5,eval,all,20365,0.8,0.9,1.2742450282347164
+linear quantile (state features),5,eval,all,20365,0.9,1.0,0.894672231770194
+linear quantile (state features),5,eval,running,18024,0.0,0.1,0.6402574345317356
+linear quantile (state features),5,eval,running,18024,0.1,0.2,1.4641588992454504
+linear quantile (state features),5,eval,running,18024,0.2,0.30000000000000004,0.2141588992454505
+linear quantile (state features),5,eval,running,18024,0.30000000000000004,0.4,0.12427873945849977
+linear quantile (state features),5,eval,running,18024,0.4,0.5,0.08988015978695073
+linear quantile (state features),5,eval,running,18024,0.5,0.6000000000000001,3.1286063027075013
+linear quantile (state features),5,eval,running,18024,0.6000000000000001,0.7000000000000001,1.7188193519751445
+linear quantile (state features),5,eval,running,18024,0.7000000000000001,0.8,0.16921881935197514
+linear quantile (state features),5,eval,running,18024,0.8,0.9,1.4397470039946738
+linear quantile (state features),5,eval,running,18024,0.9,1.0,1.0108743897026187
+linear quantile (state features),5,eval,now:steady,16074,0.0,0.1,0.8236904317531417
+linear quantile (state features),5,eval,now:steady,16074,0.1,0.2,1.5577951972128903
+linear quantile (state features),5,eval,now:steady,16074,0.2,0.30000000000000004,0.11509269627970636
+linear quantile (state features),5,eval,now:steady,16074,0.30000000000000004,0.4,0.0012442453651860148
+linear quantile (state features),5,eval,now:steady,16074,0.4,0.5,0.0
+linear quantile (state features),5,eval,now:steady,16074,0.5,0.6000000000000001,3.4204305088963545
+linear quantile (state features),5,eval,now:steady,16074,0.6000000000000001,0.7000000000000001,1.7139479905437351
+linear quantile (state features),5,eval,now:steady,16074,0.7000000000000001,0.8,0.013686699017046163
+linear quantile (state features),5,eval,now:steady,16074,0.8,0.9,1.3972875451038944
+linear quantile (state features),5,eval,now:steady,16074,0.9,1.0,0.9568246858280454
+linear quantile (state features),5,eval,now:recipe_change,656,0.0,0.1,0.6554878048780488
+linear quantile (state features),5,eval,now:recipe_change,656,0.1,0.2,0.9603658536585367
+linear quantile (state features),5,eval,now:recipe_change,656,0.2,0.30000000000000004,1.0823170731707317
+linear quantile (state features),5,eval,now:recipe_change,656,0.30000000000000004,0.4,1.448170731707317
+linear quantile (state features),5,eval,now:recipe_change,656,0.4,0.5,0.1676829268292683
+linear quantile (state features),5,eval,now:recipe_change,656,0.5,0.6000000000000001,0.07621951219512195
+linear quantile (state features),5,eval,now:recipe_change,656,0.6000000000000001,0.7000000000000001,3.1554878048780486
+linear quantile (state features),5,eval,now:recipe_change,656,0.7000000000000001,0.8,0.5335365853658537
+linear quantile (state features),5,eval,now:recipe_change,656,0.8,0.9,1.7835365853658536
+linear quantile (state features),5,eval,now:recipe_change,656,0.9,1.0,0.13719512195121952
+linear quantile (state features),5,eval,now:startup,1294,0.0,0.1,0.9350850077279753
+linear quantile (state features),5,eval,now:startup,1294,0.1,0.2,0.6491499227202473
+linear quantile (state features),5,eval,now:startup,1294,0.2,0.30000000000000004,1.035548686244204
+linear quantile (state features),5,eval,now:startup,1294,0.30000000000000004,0.4,0.98145285935085
+linear quantile (state features),5,eval,now:startup,1294,0.4,0.5,1.1669242658423493
+linear quantile (state features),5,eval,now:startup,1294,0.5,0.6000000000000001,1.0587326120556415
+linear quantile (state features),5,eval,now:startup,1294,0.6000000000000001,0.7000000000000001,1.0510046367851624
+linear quantile (state features),5,eval,now:startup,1294,0.7000000000000001,0.8,1.9165378670788251
+linear quantile (state features),5,eval,now:startup,1294,0.8,0.9,0.9659969088098919
+linear quantile (state features),5,eval,now:startup,1294,0.9,1.0,0.23956723338485314
+linear quantile (state features),5,eval,now:off,2341,0.0,0.1,0.0
+linear quantile (state features),5,eval,now:off,2341,0.1,0.2,0.0
+linear quantile (state features),5,eval,now:off,2341,0.2,0.30000000000000004,0.1836821870995301
+linear quantile (state features),5,eval,now:off,2341,0.30000000000000004,0.4,1.8410935497650578
+linear quantile (state features),5,eval,now:off,2341,0.4,0.5,3.37035454933789
+linear quantile (state features),5,eval,now:off,2341,0.5,0.6000000000000001,3.105510465612986
+linear quantile (state features),5,eval,now:off,2341,0.6000000000000001,0.7000000000000001,0.0
+linear quantile (state features),5,eval,now:off,2341,0.7000000000000001,0.8,0.0
+linear quantile (state features),5,eval,now:off,2341,0.8,0.9,0.457069628363947
+linear quantile (state features),5,eval,now:off,2341,0.9,1.0,1.0422896198205893
