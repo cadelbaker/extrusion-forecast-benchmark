@@ -17,6 +17,10 @@ python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
+## Check the setup
+
+Stages 1-3 overwrite their output tables, so check in a scratch clone: copy `outputs` to `outputs_ref`, run `s1_folds.py`, `s2_floors.py` and `s3_conformal.py`, then `python tools\check_rerun.py outputs_ref`.
+
 ## Run order
 
 Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most scripts accept `--quick` for a fast layout check; see each script's docstring.
@@ -41,9 +45,11 @@ Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most s
 
 The test month (fold 0 evaluation block) is refused by `v2_common.load_fold` unless `final=True`, and every access is logged to `outputs\test_log.csv`. `s11_test.py` was run once, after `finalists.json` was committed; it refuses to run again. Anything scored on the test set after that is post hoc.
 
+The original freeze and test-run commits, and the earlier use of this month in a course project, are documented in `PROVENANCE.md`.
+
 ## Results
 
-`outputs\stage1` to `outputs\stage13` hold the result tables, run configurations, figures and the test log used in the paper.
+`outputs\stage1` to `outputs\stage13` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
 
 ## License
 
