@@ -1,0 +1,59 @@
+{
+  "script": "s24_classifier_skill.py",
+  "utc": "2026-12-24T05:46:21+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "seed": 42,
+  "taus": [
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+  ],
+  "levels": [
+    0.5,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "bootstrap": {
+    "block_rows": 200,
+    "n_boot": 1000,
+    "seed": 42,
+    "blocks": "fixed, non-overlapping, time order",
+    "interval": "percentile"
+  },
+  "libraries": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "ngboost": "0.6.1",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "extra": {
+    "post_hoc": true,
+    "draws": 500
+  }
+}

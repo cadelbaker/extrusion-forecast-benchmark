@@ -36,3 +36,12 @@ settings, weights or finalists here. They appear for context, unedited, in:
 
 Validation-block comparisons with the same earlier models are in the stage 2 and stage 3 tables.
 None of these rows is part of the journal results or of the tests H1 and H2.
+
+# Post hoc run on the test month
+
+One forecast was scored on the test month after the run recorded in `697d4f2`: the transition-table mixture (`mix|clf_regime`), by
+`src/s21_test_table.py`, on 2026-12-23 at 23:20 US Central (2026-12-24 05:20 UTC). The script, with its plan, was written before the score
+was seen and refuses to run twice; its hash is in the line it added to `outputs/test_log.csv`. The results of the six frozen finalists on
+this month were already known, so the score is post hoc and is not part of H1 or H2. The pre-specified forecast is unchanged.
+
+Stages 16, 21 (`s21b_where.py`) and 25 also read stored test forecasts to regroup scores or recompute intervals. They score no new forecast.

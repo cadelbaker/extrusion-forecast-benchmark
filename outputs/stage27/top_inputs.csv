@@ -1,0 +1,46 @@
+change,input,group,share,folds_top10
+recipe change,st_log_mins,"state at t (regime, thickness, time in regime)",0.04582398562278239,5
+recipe change,st_recipe,"state at t (regime, thickness, time in regime)",0.03295830749712207,4
+recipe change,ST114_VARRemainingTimeVis,winder stations ST113/ST114,0.02718879334542316,4
+recipe change,ST110_VAREx_0_RegelungEin,other process sensors,0.0253013393764898,5
+recipe change,dv_soll_changed_5,"derived changes (setpoint moves, process trends)",0.02349420723131209,2
+recipe change,ST113_VARRemainingLen,winder stations ST113/ST114,0.022035158099769754,4
+recipe change,ST110_VAREx_3_Dos_2_IstDurchsatz,other process sensors,0.02140490038980229,3
+recipe change,ST113_VARPrevLen,winder stations ST113/ST114,0.019254110983111472,1
+recipe change,st_startup,"state at t (regime, thickness, time in regime)",0.01820907642037207,2
+recipe change,ST110_VARTrichter_3_Vorwahl,other process sensors,0.018137677563558347,1
+recipe change,ST110_VARIBC_2_Ist_n_Calc,other process sensors,0.017271697458994047,2
+recipe change,ST112_VARHoursCntAbzugEin,other process sensors,0.01588487971630594,2
+recipe change,ST110_VAREx_1_Dos_2_IstDurchsatz,other process sensors,0.01516949706658539,1
+recipe change,ST112_VARHoursCntAbzugWartung,other process sensors,0.01499260134283965,1
+recipe change,ST113_VARRemainingTimeVis,winder stations ST113/ST114,0.014230428295630726,2
+start,ST110_VARIBC_1_Ist_n_Calc,other process sensors,0.18756687098144767,5
+start,ST110_VARIBC_3_Ist_n_Calc,other process sensors,0.07304624736397755,5
+start,ST110_VAREx_2_Dos_2_SollAnteil,setpoints,0.05937455310370134,5
+start,ST110_VARTrichter_10_Vorwahl,other process sensors,0.03460039041572395,4
+start,st_y_minus_sp,"state at t (regime, thickness, time in regime)",0.03141238421099517,3
+start,ST110_VARUSBRegelungPosKlappe,other process sensors,0.02681750697253866,3
+start,ST110_VARTrichter_8_Vorwahl,other process sensors,0.02396497428753135,4
+start,ST110_VARIBC_2_Ist_n_Calc,other process sensors,0.023336381192775424,3
+start,ST110_VAREx_2_Dos_1_IstFoerderrate,other process sensors,0.021553572503653685,2
+start,ST110_VAREx_2_GesamtDS,other process sensors,0.018455284099962315,2
+start,ST110_VARUSBRegelungIstwert,other process sensors,0.01804409846689548,1
+start,ST110_VAREx_2_Dos_2_IstDurchsatz,other process sensors,0.016389457685138654,2
+start,ST110_VARIBC_2_Soll_n_Visu,setpoints,0.016072882863452948,1
+start,ST110_VAREx_0_GesamtDS,other process sensors,0.014846040400304305,1
+start,ST110_VARTrichter_2_Vorwahl,other process sensors,0.014469837236462562,1
+stop,ST110_VARIBC_1_Ist_n_Calc,other process sensors,0.09791420392806252,5
+stop,ST110_VARIBC_3_Ist_n_Calc,other process sensors,0.03723786640750674,4
+stop,ST110_VARUSBRegelungPosKlappe,other process sensors,0.03215685485089907,5
+stop,ST110_VAREx_2_GesamtDS,other process sensors,0.028423502366032895,3
+stop,ST110_VARTrichter_10_Vorwahl,other process sensors,0.023257979806958838,4
+stop,st_y_minus_sp,"state at t (regime, thickness, time in regime)",0.021867882711829437,3
+stop,ST110_VARProfilCmdReglerEin,other process sensors,0.02139278648229841,2
+stop,dv_soll_changed_1,"derived changes (setpoint moves, process trends)",0.02053487338038625,2
+stop,st_log_mins,"state at t (regime, thickness, time in regime)",0.017861737502833545,2
+stop,ST110_VARTrichter_3_Vorwahl,other process sensors,0.01713504957441098,2
+stop,ST110_VAREx_2_Dos_2_SollAnteil,setpoints,0.015885289176857373,2
+stop,ST110_VAREx_0_GesamtDS,other process sensors,0.014183981843999865,2
+stop,ST110_VAREx_2_Dos_5_IstDurchsatz,other process sensors,0.013727545491507698,1
+stop,ST110_VARIBC_2_Ist_n_Calc,other process sensors,0.011879999981117786,1
+stop,ST110_VAREx_1_Dos_3_IstAnteil,other process sensors,0.011803200628465235,1

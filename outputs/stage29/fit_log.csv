@@ -1,0 +1,16 @@
+fold,model,minutes,settings,rounds
+1,qrf_tuned,24.9,"{""min_samples_leaf"": 10, ""max_features"": 0.5, ""max_samples"": 0.3}",200
+2,qrf_tuned,34.0,"{""min_samples_leaf"": 50, ""max_features"": 0.5, ""max_samples"": 0.8}",200
+3,qrf_tuned,38.9,"{""min_samples_leaf"": 50, ""max_features"": 0.5, ""max_samples"": 0.8}",200
+4,qrf_tuned,26.3,"{""min_samples_leaf"": 20, ""max_features"": 0.33, ""max_samples"": 0.3}",200
+5,qrf_tuned,50.8,"{""min_samples_leaf"": 50, ""max_features"": 0.5, ""max_samples"": 0.8}",200
+1,xgb_mq_tuned,14.0,"{""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_weight"": 100, ""subsample"": 0.8, ""colsample_bytree"": 0.3, ""reg_lambda"": 5.0}",446
+2,xgb_mq_tuned,20.8,"{""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_weight"": 100, ""subsample"": 0.8, ""colsample_bytree"": 0.3, ""reg_lambda"": 5.0}",725
+3,xgb_mq_tuned,21.8,"{""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_weight"": 100, ""subsample"": 0.8, ""colsample_bytree"": 0.3, ""reg_lambda"": 5.0}",696
+4,xgb_mq_tuned,12.8,"{""learning_rate"": 0.05, ""max_depth"": 8, ""min_child_weight"": 100, ""subsample"": 1.0, ""colsample_bytree"": 0.5, ""reg_lambda"": 20.0}",151
+5,xgb_mq_tuned,38.2,"{""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_weight"": 100, ""subsample"": 0.8, ""colsample_bytree"": 0.3, ""reg_lambda"": 5.0}",1093
+1,cat_mq_tuned,9.8,"{""learning_rate"": 0.03, ""depth"": 4, ""l2_leaf_reg"": 3.0, ""rsm"": 0.3}",305
+2,cat_mq_tuned,13.2,"{""learning_rate"": 0.03, ""depth"": 4, ""l2_leaf_reg"": 10.0, ""rsm"": 1.0}",398
+3,cat_mq_tuned,6.8,"{""learning_rate"": 0.1, ""depth"": 6, ""l2_leaf_reg"": 3.0, ""rsm"": 0.3}",40
+4,cat_mq_tuned,12.9,"{""learning_rate"": 0.03, ""depth"": 6, ""l2_leaf_reg"": 3.0, ""rsm"": 0.3}",183
+5,cat_mq_tuned,21.4,"{""learning_rate"": 0.03, ""depth"": 4, ""l2_leaf_reg"": 10.0, ""rsm"": 1.0}",572

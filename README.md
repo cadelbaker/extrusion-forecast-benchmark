@@ -41,14 +41,22 @@ Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most s
 | 12 | `s12_ops.py` | Out-of-tolerance alerts and SHAP |
 | 13 | `s13_figures.py`, `s13b_fig6_english.py` | Paper figures and tables |
 | 14 | `s14_target_formula.py` | Checks that a material balance reproduces the reported thickness (training rows only) |
-| 15 | `s15_classifier_floor.py`, `s15b_breakdown.py` | Post hoc, folds 1-5 only: mixtures driven by the change classifier with no learned thickness model |
+| 15 | `s15_classifier_floor.py`, `s15b_breakdown.py` | Post hoc, folds 1-5 only: mixtures driven by the change classifier with no learned thickness model (one of them was later scored on the test month, see stage 21) |
 | 16 | `s16_alerts_groups.py` | Post hoc: alerts without stops, starts and setpoint changes; results by groups known at the forecast time (stored test forecasts, no new test forecast) |
 | 17 | `s17_reliability_flag.py` | Post hoc: does the change classifier flag rows that are hard to forecast? |
 | 18 | `s18_roll_map.py`, `s18b` to `s18d` | Descriptive: where on each roll the reported thickness left its tolerance |
 | 19 | `s19_flag_rule.py`, `s19b_flag_tikz.py` | Post hoc example: flag film at a 25% estimated chance of leaving setpoint +/-0.5 um (folds only) |
 | 20 | `s20_paper_facts.py` | Facts quoted in Sections 2.1 and 3.2 |
-| 21 | `s21_test_table.py`, `s21b_where.py` | Post hoc: the recommended forecast (transition-table mixture, `mix\|clf_regime`) scored once on the test month; plan written in the script beforehand. Do not run again |
-| 22 | `s22_charts_tikz.py` | Fold chart and test chart with the recommended forecast, as LaTeX drawings |
+| 21 | `s21_test_table.py`, `s21b_where.py` | Post hoc: the transition-table mixture (`mix\|clf_regime`), which explains the gain of the pre-specified QRF mixture, scored once on the test month; plan written in the script beforehand. Do not run again |
+| 22 | `s22_charts_tikz.py` | Fold chart and test chart with the transition-table mixture added, as LaTeX drawings |
+| 23 | `s23_ablation.py`, `s23b_qrf_weights.py` | Post hoc, folds 1-5: the change classifier replaced by past transition rates, in the transition-table mixture and in the QRF mixture |
+| 24 | `s24_classifier_skill.py` | Post hoc, folds 1-5: classifier skill with physical changes and timer expirations separated |
+| 25 | `s25_block_length.py` | Post hoc: main intervals with 200-, 400- and 800-row bootstrap blocks (stored test forecasts, no new test forecast) |
+| 26 | `s26_equal_flags.py` | Post hoc, folds 1-5: film flagged by the mixtures and the floor at equal flagged share |
+| 27 | `s27_classifier_inputs.py` | Post hoc, folds 1-5: which inputs drive the change classifier, by kind of change |
+| 28 | `s28_ceiling.py` | Post hoc, folds 1-5: error if the next regime, or part of the schedule, were known (not a usable forecast) |
+| 29 | `s29_fair_models.py` | Post hoc, folds 1-5: QRF, XGBoost and CatBoost tuned with the budget LightGBM and NGBoost had; QRF with other seeds. Takes hours; `run_overnight.bat` starts it |
+| 30 | `s30_neural.py` | Post hoc, folds 1-5: feed-forward and recurrent quantile networks (needs PyTorch, which `requirements.txt` does not list) |
 
 ## Test-set rule
 
@@ -58,7 +66,7 @@ The original freeze and test-run commits, and the earlier use of this month in a
 
 ## Results
 
-`outputs\stage1` to `outputs\stage22` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
+`outputs\stage1` to `outputs\stage30` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
 
 ## Corrections after the test run
 
