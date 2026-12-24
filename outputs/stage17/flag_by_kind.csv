@@ -1,0 +1,12 @@
+kind,bad_rows,caught_classifier_top10,caught_table_top10
+off > startup,1582.0,0.8552465233881164,0.5638432364096081
+startup > startup,1360.0,0.08235294117647059,0.06470588235294118
+steady > off,1106.0,0.2640144665461121,0.0
+steady > recipe_change,416.0,0.3605769230769231,0.0
+startup > off,282.0,0.25177304964539005,0.3049645390070922
+recipe_change > recipe_change,270.0,0.3888888888888889,1.0
+recipe_change > off,192.0,0.8229166666666666,1.0
+steady > steady,119.0,0.2689075630252101,0.0
+steady > startup,5.0,0.6,0.0
+startup > steady,1.0,1.0,1.0
+recipe_change > steady,1.0,1.0,1.0

@@ -1,0 +1,11 @@
+steady_rows,158540.0
+steady_within_1pct,0.9519742651696733
+steady_dev_p2.5,-0.011577402196625286
+steady_dev_p97.5,0.006849288761471062
+steady_beyond_10pct,0.001305664185694462
+startups,787.0
+days,330.0
+startups_per_day,2.3848484848484848
+first_reading_median_ratio,2.1843219985909865
+first_speed_median,7.0
+steady_speed_median,77.0

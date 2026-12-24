@@ -43,6 +43,12 @@ Each stage writes to `outputs\stageN\` and `artifacts_v2\` (not tracked). Most s
 | 14 | `s14_target_formula.py` | Checks that a material balance reproduces the reported thickness (training rows only) |
 | 15 | `s15_classifier_floor.py`, `s15b_breakdown.py` | Post hoc, folds 1-5 only: mixtures driven by the change classifier with no learned thickness model |
 | 16 | `s16_alerts_groups.py` | Post hoc: alerts without stops, starts and setpoint changes; results by groups known at the forecast time (stored test forecasts, no new test forecast) |
+| 17 | `s17_reliability_flag.py` | Post hoc: does the change classifier flag rows that are hard to forecast? |
+| 18 | `s18_roll_map.py`, `s18b` to `s18d` | Descriptive: where on each roll the reported thickness left its tolerance |
+| 19 | `s19_flag_rule.py`, `s19b_flag_tikz.py` | Post hoc example: flag film at a 25% estimated chance of leaving setpoint +/-0.5 um (folds only) |
+| 20 | `s20_paper_facts.py` | Facts quoted in Sections 2.1 and 3.2 |
+| 21 | `s21_test_table.py`, `s21b_where.py` | Post hoc: the recommended forecast (transition-table mixture, `mix\|clf_regime`) scored once on the test month; plan written in the script beforehand. Do not run again |
+| 22 | `s22_charts_tikz.py` | Fold chart and test chart with the recommended forecast, as LaTeX drawings |
 
 ## Test-set rule
 
@@ -52,7 +58,7 @@ The original freeze and test-run commits, and the earlier use of this month in a
 
 ## Results
 
-`outputs\stage1` to `outputs\stage16` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
+`outputs\stage1` to `outputs\stage22` hold the result tables, run configurations, figures and the test log used in the paper. A few tables also list models of an earlier course project for context; see `PROVENANCE.md`.
 
 ## Corrections after the test run
 
